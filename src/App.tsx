@@ -9,7 +9,11 @@ import {
   SlidersHorizontal,
   X,
 } from "lucide-react";
-import { LabsView } from "./LabsView";
+import { ContributorLeaderboard } from "./ContributorLeaderboard";
+import { mathContributionRecords } from "./contributorScores";
+import { applyPageMetadata } from "./applyPageMetadata";
+import { pageMetadataForPath } from "./pageMetadata";
+import { useLeaderboardAttributions } from "./useLeaderboardAttributions";
 import type { MathRecord, Novelty, Outcome, RegistryResponse, VerificationTier } from "./types";
 
 const outcomeLabels: Record<Outcome, string> = {
@@ -56,7 +60,12 @@ function App() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [mobileFilters, setMobileFilters] = useState(false);
-  const [page, setPage] = useState<"registry" | "labs">(() => window.location.hash === "#labs" ? "labs" : "registry");
+  const [page, setPage] = useState<"registry" | "leaderboard">(() => (
+    window.location.pathname.replace(/\/+$/, "") === "/math/leaderboard" || window.location.hash === "#labs"
+      ? "leaderboard"
+      : "registry"
+  ));
+  const { data: attributionData, loading: attributionLoading, error: attributionError } = useLeaderboardAttributions();
 
   useEffect(() => {
     const controller = new AbortController();
@@ -78,15 +87,31 @@ function App() {
         if (reason instanceof DOMException && reason.name === "AbortError") return;
         setError(reason instanceof Error ? reason.message : "Could not load the registry");
       })
-      .finally(() => setLoading(false));
+      .finally(() => { if (!controller.signal.aborted) setLoading(false); });
     return () => controller.abort();
   }, []);
 
   useEffect(() => {
-    const syncPageToHash = () => setPage(window.location.hash === "#labs" ? "labs" : "registry");
-    window.addEventListener("hashchange", syncPageToHash);
-    return () => window.removeEventListener("hashchange", syncPageToHash);
-  }, []);
+    applyPageMetadata(pageMetadataForPath(page === "leaderboard" ? "/math/leaderboard" : "/math"));
+  }, [page]);
+
+  useEffect(() => {
+    const syncPageToLocation = () => {
+      const leaderboard = window.location.pathname.replace(/\/+$/, "") === "/math/leaderboard"
+        || window.location.hash === "#labs";
+      setPage(leaderboard ? "leaderboard" : "registry");
+      if (!leaderboard && window.location.hash.startsWith("#result/")) {
+        const slug = decodeURIComponent(window.location.hash.replace(/^#result\//, ""));
+        if (records.some((record) => record.slug === slug)) setSelectedSlug(slug);
+      }
+    };
+    window.addEventListener("hashchange", syncPageToLocation);
+    window.addEventListener("popstate", syncPageToLocation);
+    return () => {
+      window.removeEventListener("hashchange", syncPageToLocation);
+      window.removeEventListener("popstate", syncPageToLocation);
+    };
+  }, [records]);
 
   const domains = useMemo(() => ["All fields", ...Array.from(new Set(records.map((record) => record.domain))).sort()], [records]);
   const filtered = useMemo(() => {
@@ -104,6 +129,10 @@ function App() {
   }, [domain, novelties, outcomes, query, records, verification]);
 
   const selected = records.find((record) => record.slug === selectedSlug) ?? null;
+  const contributionRecords = useMemo(
+    () => mathContributionRecords(records, attributionData?.attributions ?? []),
+    [attributionData, records],
+  );
   const activeFilterCount = outcomes.length + novelties.length + verification.length + (domain === "All fields" ? 0 : 1);
 
   function toggleValue<T>(value: T, values: T[], setter: (next: T[]) => void) {
@@ -114,19 +143,19 @@ function App() {
     const isChangingPage = page !== "registry";
     setPage("registry");
     setSelectedSlug(record.slug);
-    window.history.replaceState(null, "", `#result/${record.slug}`);
+    window.history.replaceState(null, "", `/math#result/${record.slug}`);
     if (isChangingPage) window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   function showRegistry() {
     setPage("registry");
-    window.history.replaceState(null, "", "#top");
+    window.history.pushState(null, "", "/math");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  function showLabs() {
-    setPage("labs");
-    window.history.replaceState(null, "", "#labs");
+  function showLeaderboard() {
+    setPage("leaderboard");
+    window.history.pushState(null, "", "/math/leaderboard");
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
@@ -173,20 +202,25 @@ function App() {
   return (
     <div className="site-shell">
       <header className="topbar">
-        <a className="brand" href="#top" onClick={showRegistry} aria-label="AIMathBase home"><span className="brand-mark">AI</span>MathBase</a>
+        <a className="brand" href="/math" onClick={(event) => { event.preventDefault(); showRegistry(); }} aria-label="Math Board home"><span className="brand-mark" aria-hidden="true" />Math Board</a>
         <nav className="desktop-nav" aria-label="Primary navigation">
-          <a href="#top" onClick={showRegistry} aria-current={page === "registry" ? "page" : undefined}>Home</a>
-          <a href="#labs" onClick={showLabs} aria-current={page === "labs" ? "page" : undefined}>Leaderboard</a>
+          <a href="/math" onClick={(event) => { event.preventDefault(); showRegistry(); }} aria-current={page === "registry" ? "page" : undefined}>Results</a>
+          <a href="/math/leaderboard" onClick={(event) => { event.preventDefault(); showLeaderboard(); }} aria-current={page === "leaderboard" ? "page" : undefined}>Leaderboard</a>
           <a href="https://github.com/muhammadsqlan/AIMathBase/issues/new?template=submit-a-result.yml" target="_blank" rel="noreferrer">Contribute</a>
         </nav>
         <nav className="mobile-nav" aria-label="Mobile navigation">
-          <a href="#labs" onClick={showLabs} aria-current={page === "labs" ? "page" : undefined}>Leaderboard</a>
+          <a href="/math/leaderboard" onClick={(event) => { event.preventDefault(); showLeaderboard(); }} aria-current={page === "leaderboard" ? "page" : undefined}>Leaderboard</a>
           <a href="https://github.com/muhammadsqlan/AIMathBase/issues/new?template=submit-a-result.yml" target="_blank" rel="noreferrer">Contribute</a>
         </nav>
       </header>
 
-      {page === "labs" ? (
-        <LabsView records={records} loading={loading} error={error} onOpenRecord={selectRecord} />
+      {page === "leaderboard" ? (
+        <ContributorLeaderboard
+          records={contributionRecords}
+          title="Math Board leaderboard"
+          loading={loading || attributionLoading}
+          error={error ?? attributionError}
+        />
       ) : (
       <main id="top">
         <section className="hero">

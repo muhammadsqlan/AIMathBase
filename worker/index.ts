@@ -1,13 +1,7 @@
-import type { ExportedHandler } from "@cloudflare/workers-types";
 import scienceArtifactJson from "../public/data/science-registry.json";
 import { pageMetadataForPath, type PageMetadata } from "../src/pageMetadata";
 import type { ScienceRecord, ScienceRegistryResponse, ScienceRegistrySummary } from "../src/scienceTypes";
 import type { LabRef, MathRecord, RegistryResponse, SourceLink } from "../src/types";
-
-interface Env {
-  DB: D1Database;
-  ASSETS: Fetcher;
-}
 
 interface RecordRow {
   id: number;
@@ -54,7 +48,7 @@ interface ScienceArtifact {
 
 const LEGACY_HOST = "aimathbase.sqlan.workers.dev";
 const SCIENCE_ORIGIN = "https://scienceboard.sqlan.workers.dev";
-const SCIENCE_UPDATED_AT = "2026-08-02";
+const SCIENCE_UPDATED_AT = "2026-08-12";
 const SCIENCE_SCOPE_NOTE = "Reviewed seed census, not a systematic review or a claim of completeness.";
 
 const BOARD_DISCIPLINES: Record<string, string> = {
@@ -173,7 +167,6 @@ async function loadRecords(db: D1Database, slug?: string): Promise<MathRecord[]>
     bucket.push({ slug: lab.slug, name: lab.name, kind: lab.kind });
     labMap.set(lab.record_id, bucket);
   }
-
   return rows.map((row) => mapRecord(row, sourceMap.get(row.id) ?? [], labMap.get(row.id) ?? []));
 }
 
@@ -224,15 +217,15 @@ export async function handleApi(request: Request, env: Env, url: URL): Promise<R
       total: count?.count ?? 0,
       latestEventDate: count?.latest ?? null,
       domains: domains.results,
-      methodologyVersion: "1.1",
+      methodologyVersion: "1.3",
     });
   }
 
   if (url.pathname === "/api/records" || url.pathname === "/api/export.json") {
     const records = await loadRecords(env.DB);
-    const payload: RegistryResponse = { records, total: records.length, updatedAt: "2026-08-02" };
+    const payload: RegistryResponse = { records, total: records.length, updatedAt: "2026-08-12" };
     const disposition: Record<string, string> = url.pathname.endsWith("export.json")
-      ? { "content-disposition": 'attachment; filename="aimathbase-export-2026-08-02.json"' }
+      ? { "content-disposition": 'attachment; filename="aimathbase-export-2026-08-12.json"' }
       : {};
     return json(payload, 200, disposition);
   }
@@ -255,11 +248,20 @@ export default {
         target.search = url.search;
         return Response.redirect(target.toString(), 308);
       }
+      const normalizedPath = url.pathname.replace(/\/+$/, "") || "/";
+      const mathAlias = normalizedPath === "/boards/mathematics"
+        ? "/math"
+        : normalizedPath === "/boards/mathematics/leaderboard"
+          ? "/math/leaderboard"
+          : null;
+      if (mathAlias) {
+        const target = new URL(mathAlias, url);
+        target.search = url.search;
+        return Response.redirect(target.toString(), 308);
+      }
       if (url.pathname.startsWith("/api/")) return await handleApi(request, env, url);
       const assetResponse = await env.ASSETS.fetch(request);
-      return url.pathname === "/math" || url.pathname === "/math/"
-        ? rewritePageMetadata(assetResponse, pageMetadataForPath("/math"))
-        : assetResponse;
+      return rewritePageMetadata(assetResponse, pageMetadataForPath(url.pathname));
     } catch (error) {
       console.error("Unhandled request error", { path: url.pathname, error });
       return url.pathname.startsWith("/api/")

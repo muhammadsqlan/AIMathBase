@@ -1,3 +1,5 @@
+import { boardBySlug } from "./scienceBoards";
+
 export interface PageMetadata {
   title: string;
   description: string;
@@ -13,18 +15,37 @@ function normalizePath(path: string): string {
   return normalized.startsWith("/") ? normalized : `/${normalized}`;
 }
 
-export function pageMetadataForPath(path: string, scienceTitle = "Science Board"): PageMetadata {
+function titleForSciencePath(path: string): string {
+  if (path === "/leaderboard") return "Global leaderboard — Science Board";
+  if (path === "/method") return "Data — Science Board";
+
+  const leaderboardMatch = path.match(/^\/boards\/([a-z0-9-]+)\/leaderboard$/);
+  if (leaderboardMatch) {
+    const board = boardBySlug(leaderboardMatch[1]);
+    if (board && !board.original) return `${board.name} leaderboard — Science Board`;
+  }
+
+  const boardMatch = path.match(/^\/boards\/([a-z0-9-]+)$/);
+  if (boardMatch) {
+    const board = boardBySlug(boardMatch[1]);
+    if (board && !board.original) return `${board.name} — Science Board`;
+  }
+
+  return "Science Board";
+}
+
+export function pageMetadataForPath(path: string, scienceTitle?: string): PageMetadata {
   const normalizedPath = normalizePath(path);
-  if (normalizedPath === "/math") {
+  if (normalizedPath === "/math" || normalizedPath === "/math/leaderboard") {
     return {
-      title: "AIMathBase",
+      title: normalizedPath === "/math" ? "Math Board" : "Math Board leaderboard",
       description: MATH_DESCRIPTION,
-      canonicalUrl: `${ORIGIN}/math`,
+      canonicalUrl: `${ORIGIN}${normalizedPath}`,
     };
   }
 
   return {
-    title: scienceTitle,
+    title: scienceTitle ?? titleForSciencePath(normalizedPath),
     description: SCIENCE_DESCRIPTION,
     canonicalUrl: `${ORIGIN}${normalizedPath === "/" ? "/" : normalizedPath}`,
   };

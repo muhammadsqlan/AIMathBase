@@ -6,10 +6,10 @@ import type { ScienceRecord } from "./scienceTypes";
 const records = scienceArtifact.snapshot.datasets.discoveries as ScienceRecord[];
 
 describe("Science Board registry", () => {
-  it("publishes the bounded 25-record reviewed seed census", () => {
-    expect(records).toHaveLength(25);
-    expect(records.filter((record) => record.validation_tier === "A")).toHaveLength(22);
-    expect(records.filter((record) => record.validation_tier === "B")).toHaveLength(3);
+  it("publishes the bounded 34-record reviewed seed census", () => {
+    expect(records).toHaveLength(34);
+    expect(records.filter((record) => record.validation_tier === "A")).toHaveLength(30);
+    expect(records.filter((record) => record.validation_tier === "B")).toHaveLength(4);
     expect(new Set(records.map((record) => record.id)).size).toBe(records.length);
   });
 
@@ -17,7 +17,6 @@ describe("Science Board registry", () => {
     for (const record of records) {
       const board = boardForDiscipline(record.discipline);
       expect(board, record.discipline).toBeDefined();
-      expect(board?.status).toBe("active");
     }
   });
 
@@ -32,15 +31,17 @@ describe("Science Board registry", () => {
     }
   });
 
-  it("keeps Mathematics as the original separate board", () => {
+  it("keeps Math Board as the original separate board", () => {
     const mathematics = SCIENCE_BOARDS.find((board) => board.slug === "mathematics");
     expect(mathematics?.original).toBe(true);
+    expect(mathematics?.name).toBe("Math Board");
     expect(mathematics?.discipline).toBeNull();
   });
 
-  it("keeps the published board totals reconciled", () => {
-    expect(SCIENCE_BOARDS).toHaveLength(15);
-    expect(SCIENCE_BOARDS.filter((board) => board.status === "active")).toHaveLength(9);
-    expect(SCIENCE_BOARDS.filter((board) => board.status === "researching")).toHaveLength(6);
+  it("publishes only boards that contain reviewed records", () => {
+    expect(SCIENCE_BOARDS).toHaveLength(9);
+    for (const board of SCIENCE_BOARDS.filter((item) => !item.original)) {
+      expect(records.some((record) => record.discipline === board.discipline), board.name).toBe(true);
+    }
   });
 });

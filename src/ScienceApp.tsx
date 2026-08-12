@@ -13,14 +13,18 @@ import {
   X,
 } from "lucide-react";
 import { SCIENCE_BOARDS, boardBySlug, boardForDiscipline } from "./scienceBoards";
+import { ContributorLeaderboard } from "./ContributorLeaderboard";
+import { mathContributionRecords, scienceContributionRecords } from "./contributorScores";
 import { applyPageMetadata } from "./applyPageMetadata";
 import { pageMetadataForPath } from "./pageMetadata";
+import { useLeaderboardAttributions } from "./useLeaderboardAttributions";
 import type {
   ScienceBoardDefinition,
   ScienceRecord,
   ScienceRegistryResponse,
   ScienceValidationTier,
 } from "./scienceTypes";
+import type { MathRecord, RegistryResponse } from "./types";
 
 const GITHUB_REPOSITORY = "https://github.com/muhammadsqlan/AIMathBase";
 const CONTRIBUTE_URL = `${GITHUB_REPOSITORY}/issues/new?template=submit-a-result.yml`;
@@ -42,11 +46,35 @@ function useScienceRegistry() {
         if (reason instanceof DOMException && reason.name === "AbortError") return;
         setError(reason instanceof Error ? reason.message : "Could not load the science registry");
       })
-      .finally(() => setLoading(false));
+      .finally(() => { if (!controller.signal.aborted) setLoading(false); });
     return () => controller.abort();
   }, []);
 
   return { registry, loading, error };
+}
+
+function useMathRegistry() {
+  const [records, setRecords] = useState<MathRecord[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch("/api/records", { cache: "no-cache", signal: controller.signal })
+      .then(async (response) => {
+        if (!response.ok) throw new Error(`Math registry request failed (${response.status})`);
+        return (await response.json()) as RegistryResponse;
+      })
+      .then((payload) => setRecords(payload.records))
+      .catch((reason: unknown) => {
+        if (reason instanceof DOMException && reason.name === "AbortError") return;
+        setError(reason instanceof Error ? reason.message : "Could not load the Math Board registry");
+      })
+      .finally(() => { if (!controller.signal.aborted) setLoading(false); });
+    return () => controller.abort();
+  }, []);
+
+  return { records, loading, error };
 }
 
 function usePageMetadata(title: string, path: string) {
@@ -80,7 +108,7 @@ function recordCountLabel(count: number): string {
   return `${count} ${count === 1 ? "record" : "records"}`;
 }
 
-function ScienceHeader() {
+function ScienceHeader({ current }: { current?: "boards" | "leaderboard" }) {
   const [menuOpen, setMenuOpen] = useState(false);
   return (
     <header className="science-topbar">
@@ -88,7 +116,8 @@ function ScienceHeader() {
         <span aria-hidden="true" />Science Board
       </a>
       <nav className="science-desktop-nav" aria-label="Primary navigation">
-        <a href="/" aria-current="page">Boards</a>
+        <a href="/" aria-current={current === "boards" ? "page" : undefined}>Boards</a>
+        <a href="/leaderboard" aria-current={current === "leaderboard" ? "page" : undefined}>Leaderboard</a>
         <a href={CONTRIBUTE_URL} target="_blank" rel="noreferrer">Contribute</a>
         <a href={GITHUB_REPOSITORY} target="_blank" rel="noreferrer">GitHub</a>
       </nav>
@@ -104,6 +133,7 @@ function ScienceHeader() {
       {menuOpen && (
         <nav className="science-mobile-nav" aria-label="Mobile navigation">
           <a href="/">Boards</a>
+          <a href="/leaderboard">Leaderboard</a>
           <a href={CONTRIBUTE_URL}>Contribute</a>
           <a href={GITHUB_REPOSITORY}>GitHub</a>
         </nav>
@@ -127,7 +157,7 @@ function BoardCard({
   index: number;
   count: number | null;
 }) {
-  const status = board.status === "active" && count !== null ? recordCountLabel(count) : "Researching";
+  const status = count !== null ? recordCountLabel(count) : "Loading";
   return (
     <a className={`science-board-card${board.original ? " science-board-card--original" : ""}`} href={routeForBoard(board)}>
       <span className="science-board-index">{index + 1}</span>
@@ -176,13 +206,17 @@ function ScienceHome() {
   }, [needle, records]);
 
   const visibleBoards = useMemo(() => {
-    if (!needle) return SCIENCE_BOARDS;
+    const populatedBoards = SCIENCE_BOARDS.filter((board) => {
+      if (board.original) return mathTotal === null || mathTotal > 0;
+      return registry === null || (board.discipline ? (countByDiscipline.get(board.discipline) ?? 0) > 0 : false);
+    });
+    if (!needle) return populatedBoards;
     const matchedDisciplines = new Set(matchedRecords.map((record) => record.discipline));
-    return SCIENCE_BOARDS.filter((board) =>
+    return populatedBoards.filter((board) =>
       [board.name, board.description, board.coverage].join(" ").toLocaleLowerCase().includes(needle)
       || (board.discipline ? matchedDisciplines.has(board.discipline) : false),
     );
-  }, [matchedRecords, needle]);
+  }, [countByDiscipline, matchedRecords, mathTotal, needle, registry]);
 
   const latest = useMemo(() => [...records]
     .sort((a, b) => b.publication_year - a.publication_year || a.title.localeCompare(b.title))
@@ -196,13 +230,13 @@ function ScienceHome() {
 
   return (
     <div className="science-shell">
-      <ScienceHeader />
+      <ScienceHeader current="boards" />
       <main>
         <section className="science-home-hero">
           <div className="science-home-metrics" aria-label="Registry totals">
             <span><strong>{registry?.total ?? "—"}</strong> science</span>
             <span><strong>{mathTotal ?? "—"}</strong> mathematics</span>
-            <span>{registry ? formatCutoff(registry.updatedAt) : "2 Aug 2026"}</span>
+            <span>{registry ? formatCutoff(registry.updatedAt) : "12 Aug 2026"}</span>
           </div>
           <label className="science-search">
             <Search size={20} aria-hidden="true" />
@@ -349,16 +383,18 @@ function BoardPage({ board }: { board: ScienceBoardDefinition }) {
     </>
   );
 
-  if (board.status === "researching") return <ResearchingBoard board={board} />;
-
   return (
     <div className="science-shell">
-      <ScienceHeader />
+      <ScienceHeader current="boards" />
       <main>
         <section className="science-board-hero">
           <p className="science-breadcrumb"><a href="/">Boards</a><span>/</span>{board.name}</p>
           <h1>{board.name}</h1>
-          <div className="science-board-status"><span>{loading ? "— records" : recordCountLabel(boardRecords.length)}</span><span>{registry ? formatCutoff(registry.updatedAt) : "2 Aug 2026"}</span></div>
+          <div className="science-board-status"><span>{loading ? "— records" : recordCountLabel(boardRecords.length)}</span><span>{registry ? formatCutoff(registry.updatedAt) : "12 Aug 2026"}</span></div>
+          <nav className="science-board-tabs" aria-label={`${board.name} views`}>
+            <a href={`/boards/${board.slug}`} aria-current="page">Records</a>
+            <a href={`/boards/${board.slug}/leaderboard`}>Leaderboard</a>
+          </nav>
           <div className="science-board-search-row">
             <label className="science-search">
               <Search size={19} aria-hidden="true" />
@@ -429,20 +465,56 @@ export function ScienceRecordDetail({ record, onClose }: { record: ScienceRecord
   );
 }
 
-function ResearchingBoard({ board }: { board: ScienceBoardDefinition }) {
-  usePageMetadata(`${board.name} — Science Board`, `/boards/${board.slug}`);
+function BoardLeaderboardPage({ board }: { board: ScienceBoardDefinition }) {
+  const { registry, loading: registryLoading, error: registryError } = useScienceRegistry();
+  const { data, loading: attributionLoading, error: attributionError } = useLeaderboardAttributions();
+  usePageMetadata(`${board.name} leaderboard — Science Board`, `/boards/${board.slug}/leaderboard`);
+  const boardRecords = useMemo(() => (registry?.records ?? []).filter((record) => record.discipline === board.discipline), [board.discipline, registry]);
+  const contributions = useMemo(
+    () => scienceContributionRecords(boardRecords, data?.attributions ?? []),
+    [boardRecords, data],
+  );
+
   return (
     <div className="science-shell">
-      <ScienceHeader />
-      <main className="science-researching-page">
-        <p className="science-breadcrumb"><a href="/">Boards</a><span>/</span>{board.name}</p>
-        <span className="science-researching-label">Researching</span>
-        <h1>{board.name}</h1>
-        <div className="science-researching-note">
-          <a href={CONTRIBUTE_URL} target="_blank" rel="noreferrer">Submit source <ArrowUpRight size={16} /></a>
-        </div>
-        <a className="science-back-link science-back-link--standalone" href="/"><ArrowLeft size={16} />Boards</a>
-      </main>
+      <ScienceHeader current="boards" />
+      <div className="science-leaderboard-context">
+        <p className="science-breadcrumb"><a href="/">Boards</a><span>/</span><a href={`/boards/${board.slug}`}>{board.name}</a><span>/</span>Leaderboard</p>
+        <nav className="science-board-tabs" aria-label={`${board.name} views`}>
+          <a href={`/boards/${board.slug}`}>Records</a>
+          <a href={`/boards/${board.slug}/leaderboard`} aria-current="page">Leaderboard</a>
+        </nav>
+      </div>
+      <ContributorLeaderboard
+        records={contributions}
+        title={`${board.name} leaderboard`}
+        loading={registryLoading || attributionLoading}
+        error={registryError ?? attributionError}
+      />
+    </div>
+  );
+}
+
+function GlobalLeaderboardPage() {
+  const { registry, loading: scienceLoading, error: scienceError } = useScienceRegistry();
+  const { records: mathRecords, loading: mathLoading, error: mathError } = useMathRegistry();
+  const { data, loading: attributionLoading, error: attributionError } = useLeaderboardAttributions();
+  usePageMetadata("Global leaderboard — Science Board", "/leaderboard");
+  const contributions = useMemo(() => [
+    ...scienceContributionRecords(registry?.records ?? [], data?.attributions ?? []),
+    ...mathContributionRecords(mathRecords, data?.attributions ?? []),
+  ], [data, mathRecords, registry]);
+
+  return (
+    <div className="science-shell">
+      <ScienceHeader current="leaderboard" />
+      <ContributorLeaderboard
+        records={contributions}
+        title="Global leaderboard"
+        loading={scienceLoading || mathLoading || attributionLoading}
+        error={scienceError ?? mathError ?? attributionError}
+        organizationScopeNote="Math coverage currently follows structured AI lab and research-team relations; science coverage includes institutions with a source-backed material role."
+      />
     </div>
   );
 }
@@ -474,7 +546,13 @@ function NotFoundPage() {
 export default function ScienceApp() {
   const path = window.location.pathname.replace(/\/+$/, "") || "/";
   if (path === "/" || path === "/boards") return <ScienceHome />;
+  if (path === "/leaderboard") return <GlobalLeaderboardPage />;
   if (path === "/method") return <MethodPage />;
+  const leaderboardMatch = path.match(/^\/boards\/([a-z0-9-]+)\/leaderboard$/);
+  if (leaderboardMatch) {
+    const board = boardBySlug(leaderboardMatch[1]);
+    return board && !board.original ? <BoardLeaderboardPage board={board} /> : <NotFoundPage />;
+  }
   const match = path.match(/^\/boards\/([a-z0-9-]+)$/);
   if (match) {
     const board = boardBySlug(match[1]);

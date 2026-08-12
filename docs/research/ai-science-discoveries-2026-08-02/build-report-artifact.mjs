@@ -1,9 +1,10 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { gunzipSync } from "node:zlib";
 
 const baseDir = dirname(fileURLToPath(import.meta.url));
-const generatedAt = "2026-08-02T07:21:56+05:00";
+const generatedAt = "2026-08-12T20:00:54+05:00";
 
 function parseCsv(text) {
   const rows = [];
@@ -64,11 +65,11 @@ const tierBCases = discoveries.filter((row) => row.validation_tier === "B").leng
 const disciplines = [...new Set(discoveries.map((row) => row.discipline))];
 const coverageTotal = coverage.reduce((sum, row) => sum + row.included_cases, 0);
 
-if (discoveries.length !== 25 || uniqueIds.size !== discoveries.length) {
-  throw new Error(`Expected 25 unique discovery cases; found ${discoveries.length} rows and ${uniqueIds.size} unique ids.`);
+if (discoveries.length !== 34 || uniqueIds.size !== discoveries.length) {
+  throw new Error(`Expected 34 unique discovery cases; found ${discoveries.length} rows and ${uniqueIds.size} unique ids.`);
 }
-if (tierACases !== 22 || tierBCases !== 3) {
-  throw new Error(`Expected Tier A/B counts of 22/3; found ${tierACases}/${tierBCases}.`);
+if (tierACases !== 30 || tierBCases !== 4) {
+  throw new Error(`Expected Tier A/B counts of 30/4; found ${tierACases}/${tierBCases}.`);
 }
 if (disciplines.length !== 8 || coverageTotal !== discoveries.length) {
   throw new Error(`Coverage reconciliation failed: ${disciplines.length} disciplines and ${coverageTotal}/${discoveries.length} cases.`);
@@ -89,7 +90,7 @@ const disciplineSummary = disciplines
       tier_b_cases: rows.filter((row) => row.validation_tier === "B").length,
       earliest_year: Math.min(...rows.map((row) => row.publication_year)),
       latest_year: Math.max(...rows.map((row) => row.publication_year)),
-      catalog_share_pct: Number(((rows.length / discoveries.length) * 100).toFixed(1)),
+      catalog_share_pct: Number((rows.length / discoveries.length).toFixed(3)),
     };
   })
   .sort((left, right) => right.included_cases - left.included_cases || left.discipline.localeCompare(right.discipline));
@@ -99,7 +100,7 @@ const summary = [{
   discipline_groups: disciplines.length,
   tier_a_cases: tierACases,
   tier_b_cases: tierBCases,
-  cut_off_date: "2026-08-02",
+  cut_off_date: "2026-08-12",
 }];
 
 const sources = [
@@ -110,13 +111,13 @@ const sources = [
     query: {
       engine: "sqlite",
       language: "sql",
-      id: "discovery-summary-2026-08-02",
-      sql: "SELECT COUNT(*) AS reviewed_cases, COUNT(DISTINCT discipline) AS discipline_groups, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, '2026-08-02' AS cut_off_date FROM discoveries;",
+      id: "discovery-summary-2026-08-12",
+      sql: "SELECT COUNT(*) AS reviewed_cases, COUNT(DISTINCT discipline) AS discipline_groups, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, '2026-08-12' AS cut_off_date FROM discoveries;",
       description: "Reconciles the included row count, represented disciplines, and validation tiers.",
       executed_at: generatedAt,
       filters: [
         "Input table discoveries is imported from discoveries.csv with its header row",
-        "Cut-off date: 2026-08-02",
+        "Cut-off date: 2026-08-12",
         "One row per reviewed study-level case",
       ],
       metric_definitions: [
@@ -135,13 +136,13 @@ const sources = [
     query: {
       engine: "sqlite",
       language: "sql",
-      id: "discipline-coverage-2026-08-02",
-      sql: "SELECT discipline, COUNT(*) AS included_cases, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, MIN(CAST(publication_year AS INTEGER)) AS earliest_year, MAX(CAST(publication_year AS INTEGER)) AS latest_year, ROUND(100.0 * COUNT(*) / (SELECT COUNT(*) FROM discoveries), 1) AS catalog_share_pct FROM discoveries GROUP BY discipline ORDER BY included_cases DESC, discipline ASC;",
+      id: "discipline-coverage-2026-08-12",
+      sql: "SELECT discipline, COUNT(*) AS included_cases, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, MIN(CAST(publication_year AS INTEGER)) AS earliest_year, MAX(CAST(publication_year AS INTEGER)) AS latest_year, ROUND(1.0 * COUNT(*) / (SELECT COUNT(*) FROM discoveries), 3) AS catalog_share_pct FROM discoveries GROUP BY discipline ORDER BY included_cases DESC, discipline ASC;",
       description: "Aggregates reviewed cases by broad discipline while retaining tier, year-range, and catalog-share context.",
       executed_at: generatedAt,
       filters: [
         "Input table discoveries is imported from discoveries.csv with its header row",
-        "Cut-off date: 2026-08-02",
+        "Cut-off date: 2026-08-12",
         "Unweighted count of study-level cases",
       ],
       metric_definitions: [
@@ -158,12 +159,12 @@ const sources = [
     query: {
       engine: "sqlite",
       language: "sql",
-      id: "discovery-detail-2026-08-02",
+      id: "discovery-detail-2026-08-12",
       sql: "SELECT id, CAST(publication_year AS INTEGER) AS publication_year, discipline, field, title, discovery_class, ai_role, human_role, evidence_stage, validation_tier, novelty_scope, reported_result, primary_source_url, supporting_source_url, caveat FROM discoveries ORDER BY publication_year DESC, id ASC;",
       description: "Study-level cases meeting the five-part inclusion rule, with primary links and explicit evidence boundaries.",
       executed_at: generatedAt,
       filters: [
-        "Cut-off date: 2026-08-02",
+        "Cut-off date: 2026-08-12",
         "One row per reviewed study-level case, not per discovered object",
         "Requires a material AI role, a specific scientific novelty claim, and inspectable primary or authoritative evidence",
         "Predictions without corroboration, rediscoveries, validation-only cases, and capability demonstrations are excluded from the strict ledger",
@@ -183,11 +184,11 @@ const sources = [
     query: {
       engine: "sqlite",
       language: "sql",
-      id: "exclusion-detail-2026-08-02",
+      id: "exclusion-detail-2026-08-12",
       sql: "SELECT id, year, area, claim_or_system, classification, why_not_counted_as_a_strict_discovery, source_url, revisit_condition FROM exclusions ORDER BY year DESC, id ASC;",
       description: "Influential claims kept outside the strict discovery count because they are validation-only, predictive, rediscovered, contested, or capability demonstrations.",
       executed_at: generatedAt,
-      filters: ["Reviewed through 2026-08-02", "Exclusion is methodological and may be revisited when evidence changes"],
+      filters: ["Reviewed through 2026-08-12", "Exclusion is methodological and may be revisited when evidence changes"],
       tables_used: ["exclusions.csv"],
     },
   },
@@ -198,7 +199,7 @@ const sources = [
     query: {
       engine: "sqlite",
       language: "sql",
-      id: "coverage-detail-2026-08-02",
+      id: "coverage-detail-2026-08-12",
       sql: "SELECT discipline, CAST(included_cases AS INTEGER) AS included_cases, review_status, what_was_covered, main_gap_or_next_search FROM coverage ORDER BY included_cases DESC, discipline ASC;",
       description: "Coverage status and known gaps for this first cross-science sweep.",
       executed_at: generatedAt,
@@ -226,7 +227,7 @@ const artifact = {
     version: 1,
     surface: "report",
     title: "AI-enabled scientific discoveries: audited seed census",
-    description: "A provenance-first cross-science ledger through 2 August 2026, separating observed or experimentally supported findings from candidate atlases, rediscoveries, validations, and capability demonstrations.",
+    description: "A provenance-first cross-science ledger through 12 August 2026, separating observed or experimentally supported findings from candidate atlases, rediscoveries, validations, and capability demonstrations.",
     generatedAt,
     cards: [
       {
@@ -262,13 +263,13 @@ const artifact = {
       {
         id: "cases_by_discipline_chart",
         title: "Included cases by discipline",
-        subtitle: "Reviewed study-level cases through 2 Aug 2026; this measures audit coverage, not comparable scientific output",
+        subtitle: "Reviewed study-level cases through 12 Aug 2026; this measures audit coverage, not comparable scientific output",
         intent: "comparison",
         question: "Which discipline groups are represented in this reviewed seed catalog?",
         rationale: "A sorted horizontal bar chart makes the long discipline labels readable and exposes the seed audit's biomedical concentration without treating heterogeneous object counts as comparable.",
         comparisonContext: {
           baseline: "Zero included cases",
-          denominator: "25 reviewed study-level cases",
+          denominator: "34 reviewed study-level cases",
           grain: "Broad discipline group",
           normalization: "Unweighted case count",
           semanticFamily: "Audit coverage",
@@ -369,13 +370,13 @@ const artifact = {
       {
         id: "scope_block",
         type: "markdown",
-        body: "**Evidence cut-off: 2 August 2026.** This is a high-confidence, cross-science seed catalog—not a claim to have found every AI-enabled discovery ever made. No exhaustive global index exists, and the meaning of both *AI* and *discovery* varies by field.",
+        body: "**Evidence cut-off: 12 August 2026.** This is a high-confidence, cross-science seed catalog—not a claim to have found every AI-enabled discovery ever made. No exhaustive global index exists, and the meaning of both *AI* and *discovery* varies by field.",
         sourceId: "methodology_source",
       },
       {
         id: "executive_summary_block",
         type: "markdown",
-        body: "## Executive summary\n\nThe audit found **25 source-backed study-level cases across eight discipline groups**. Twenty-two have case-appropriate empirical or observational corroboration (Tier A); three are published computational or statistical results with partial validation (Tier B). The strongest pattern is not autonomous science: in nearly every case, AI searched or generated at scale while researchers framed the problem, ran instruments or experiments, verified candidates, and interpreted the result.",
+        body: "## Executive summary\n\nThe audit found **34 source-backed study-level cases across eight discipline groups**. Thirty have case-appropriate empirical or observational corroboration (Tier A); four are published computational or statistical results with partial validation (Tier B). The strongest pattern is not autonomous science: in nearly every case, AI searched or generated at scale while researchers framed the problem, ran instruments or experiments, verified candidates, and interpreted the result.",
         sourceId: "summary_source",
       },
       {
@@ -391,7 +392,7 @@ const artifact = {
       {
         id: "findings_block",
         type: "markdown",
-        body: "- **AI has contributed to genuine discoveries**, including planets and radio bursts, field-verified geoglyphs, a new fossil species, hidden earthquake populations, experimentally tested materials and drug candidates, and new biological or neural patterns.\n- **Evidence stage matters more than the word ‘discovered’.** A field-verified geoglyph, a mouse-tested antibiotic, a phase 2a drug candidate, and a predicted stable crystal do not carry the same evidential weight.\n- **Large headline totals are usually candidate or mapping counts.** The ledger does not add 109,956 craters, 381,000 predicted crystals, and one clinical candidate into a meaningless grand total.\n- **Human–AI attribution is inseparable.** Even the most autonomous workflow here relied on human-built instruments, datasets, objectives, safeguards, and later scientific interpretation.\n- **Biomedical science dominates this seed audit (11 of 25 cases).** That reflects both a dense experimental literature and this first-pass search, not proof that AI is scientifically more productive there than everywhere else.",
+        body: "- **AI has contributed to genuine discoveries**, including planets and radio bursts, field-verified geoglyphs, a new fossil species, hidden earthquake populations, experimentally tested materials and drug candidates, and new biological or neural patterns.\n- **Evidence stage matters more than the word ‘discovered’.** A field-verified geoglyph, a mouse-tested antibiotic, a phase 2a drug candidate, and a predicted stable crystal do not carry the same evidential weight.\n- **Large headline totals are usually candidate or mapping counts.** The ledger does not add 109,956 craters, 381,000 predicted crystals, and one clinical candidate into a meaningless grand total.\n- **Human–AI attribution is inseparable.** Even the most autonomous workflow here relied on human-built instruments, datasets, objectives, safeguards, and later scientific interpretation.\n- **Biomedical science remains the largest group (14 of 34 cases).** That reflects both a dense experimental literature and this first-pass search, not proof that AI is scientifically more productive there than everywhere else.",
         sourceId: "discoveries_source",
       },
       {
@@ -483,7 +484,27 @@ const outputPaths = [
   join(baseDir, "artifact.json"),
   join(baseDir, "../../../public/data/science-registry.json"),
 ];
+const reportPath = join(baseDir, "report.html");
 const checkOnly = process.argv.includes("--check");
+
+function portableReportMatchesArtifact() {
+  try {
+    const html = readFileSync(reportPath, "utf8");
+    const payloadMatch = html.match(
+      /<template id="data-analytics-portable-artifact-payload-source"[^>]*>([\s\S]*?)<\/template>/,
+    );
+    if (!payloadMatch) return false;
+
+    const embedded = JSON.parse(
+      gunzipSync(Buffer.from(payloadMatch[1].replace(/\s/g, ""), "base64")).toString("utf8"),
+    );
+    return ["surface", "manifest", "snapshot", "sources"].every(
+      (key) => JSON.stringify(embedded[key]) === JSON.stringify(artifact[key]),
+    );
+  } catch {
+    return false;
+  }
+}
 
 if (checkOnly) {
   const stalePaths = outputPaths.filter((outputPath) => {
@@ -495,6 +516,9 @@ if (checkOnly) {
   });
   if (stalePaths.length > 0) {
     throw new Error(`Generated science registry is out of date: ${stalePaths.join(", ")}. Run pnpm science:data.`);
+  }
+  if (!portableReportMatchesArtifact()) {
+    throw new Error(`Generated portable report is out of date: ${reportPath}. Repackage artifact.json as report.html.`);
   }
 } else {
   for (const outputPath of outputPaths) writeFileSync(outputPath, serializedArtifact, "utf8");

@@ -207,6 +207,10 @@
 .science-board-status span { display: inline-flex; align-items: center; }
 .science-board-status span:not(:last-child)::after { content: "·"; color: #9da4af; margin: 0 12px; }
 .science-board-search-row { display: flex; gap: 10px; }
+.science-board-tabs { margin: 0 0 12px; display: flex; gap: 22px; border-bottom: 1px solid var(--rule); }
+.science-board-tabs a { margin-bottom: -1px; padding: 0 0 8px; border-bottom: 2px solid transparent; color: #687284; font-size: 11px; font-weight: 650; text-decoration: none; }
+.science-board-tabs a[aria-current="page"] { border-bottom-color: var(--blue); color: var(--blue); }
+.science-board-tabs a:hover { color: var(--navy); }
 .science-board-search-row .science-search { width: min(900px, 100%); }
 .science-filter-button { display: none; border: 1px solid var(--navy); background: var(--navy); color: white; align-items: center; gap: 7px; padding: 0 14px; font-size: 12px; font-weight: 650; }
 .science-filter-button span { width: 18px; height: 18px; border-radius: 50%; background: white; color: var(--navy); display: grid; place-items: center; font-size: 9px; }
@@ -217,6 +221,14 @@
   grid-template-columns: 190px minmax(430px, 1fr) minmax(320px, 390px);
   align-items: start;
 }
+
+.science-leaderboard-context {
+  width: min(1410px, 100%);
+  margin: 0 auto;
+  padding: 22px clamp(24px, 4.2vw, 68px) 0;
+}
+.science-leaderboard-context .science-breadcrumb { margin-bottom: 14px; }
+.science-leaderboard-context + .labs-page .labs-hero { padding-top: 20px; }
 
 .science-filter-rail { position: sticky; top: 86px; padding: 16px 26px 0 0; border-top: 2px solid var(--navy); }
 .science-filter-mobile-head { display: none; }
@@ -335,6 +347,8 @@
   .science-board-status span { width: 100%; }
   .science-board-status span:not(:last-child)::after { display: none; }
   .science-board-search-row { gap: 8px; }
+  .science-board-tabs { gap: 18px; overflow-x: auto; }
+  .science-board-tabs a { white-space: nowrap; }
   .science-filter-button { display: flex; }
   .science-registry { padding: 0 20px; display: block; }
   .science-filter-rail { display: none; }
@@ -356,6 +370,7 @@
   .science-filter-mobile-head button { border: 0; background: transparent; padding: 6px; }
   .science-apply-filters { width: 100%; min-height: 48px; border: 0; background: var(--blue); color: white; font-size: 13px; font-weight: 700; }
   .science-researching-page { padding: 30px 20px 65px; }
+  .science-leaderboard-context { padding: 20px 18px 0; }
   .science-researching-page .science-breadcrumb { margin-bottom: 34px; }
   .science-researching-page h1 { font-size: clamp(42px, 12vw, 54px); }
   .science-researching-note { padding: 17px 0; }

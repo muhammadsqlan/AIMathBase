@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping make Science Board and its Mathematics board more accurate.
+Thanks for helping make Science Board and Math Board more accurate.
 
 ## Submit a result
 
