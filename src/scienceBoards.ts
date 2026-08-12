@@ -3,11 +3,10 @@ import type { ScienceBoardDefinition } from "./scienceTypes";
 export const SCIENCE_BOARDS: ScienceBoardDefinition[] = [
   {
     slug: "mathematics",
-    name: "Mathematics",
+    name: "Math Board",
     discipline: null,
     description: "Proofs, counterexamples, formalizations, algorithms, and research benchmarks.",
-    coverage: "The original AIMathBase registry.",
-    status: "active",
+    coverage: "The dedicated mathematics registry.",
     original: true,
   },
   {
@@ -16,7 +15,6 @@ export const SCIENCE_BOARDS: ScienceBoardDefinition[] = [
     discipline: "Biomedical science",
     description: "Therapeutic candidates, targets, mechanisms, and experimentally tested hypotheses.",
     coverage: "Seed audit strong but not exhaustive.",
-    status: "active",
   },
   {
     slug: "astronomy",
@@ -24,7 +22,6 @@ export const SCIENCE_BOARDS: ScienceBoardDefinition[] = [
     discipline: "Astronomy",
     description: "Objects, signals, and transient events recovered or classified with AI.",
     coverage: "Exoplanets, radio transients, and autonomous classification reviewed.",
-    status: "active",
   },
   {
     slug: "chemistry-materials",
@@ -32,7 +29,6 @@ export const SCIENCE_BOARDS: ScienceBoardDefinition[] = [
     discipline: "Materials and chemistry",
     description: "Experimentally tested formulations, materials, and computational candidate atlases.",
     coverage: "Catalysis and materials-design seed review in progress.",
-    status: "active",
   },
   {
     slug: "earth-planetary",
@@ -40,7 +36,6 @@ export const SCIENCE_BOARDS: ScienceBoardDefinition[] = [
     discipline: "Planetary and Earth science",
     description: "Planetary mapping, seismology, geology, and geophysical process evidence.",
     coverage: "Lunar mapping and seismology reviewed so far.",
-    status: "active",
   },
   {
     slug: "archaeology-paleontology",
@@ -48,7 +43,6 @@ export const SCIENCE_BOARDS: ScienceBoardDefinition[] = [
     discipline: "Archaeology and paleontology",
     description: "Field-verified objects, fossil reconstruction, and evolutionary evidence.",
     coverage: "Nazca survey and fossil segmentation reviewed so far.",
-    status: "active",
   },
   {
     slug: "neuroscience",
@@ -56,7 +50,6 @@ export const SCIENCE_BOARDS: ScienceBoardDefinition[] = [
     discipline: "Neuroscience",
     description: "Connectomes, circuit structure, and AI-assisted neural measurements.",
     coverage: "Connectomics and circuit-wiring seed review in progress.",
-    status: "active",
   },
   {
     slug: "genomics-virology",
@@ -64,7 +57,6 @@ export const SCIENCE_BOARDS: ScienceBoardDefinition[] = [
     discipline: "Genomics and virology",
     description: "Sequence-defined candidates, genomic patterns, and molecular validation.",
     coverage: "Metatranscriptomic virology reviewed so far.",
-    status: "active",
   },
   {
     slug: "ecology-animal-behaviour",
@@ -72,55 +64,6 @@ export const SCIENCE_BOARDS: ScienceBoardDefinition[] = [
     discipline: "Ecology and animal behaviour",
     description: "Biodiversity, behaviour, bioacoustics, and ecosystem observations.",
     coverage: "Bioacoustics reviewed so far.",
-    status: "active",
-  },
-  {
-    slug: "physics",
-    name: "Physics",
-    discipline: null,
-    description: "Particle, condensed-matter, plasma, optics, fusion, and quantum experiments.",
-    coverage: "No strict empirical case has passed review yet.",
-    status: "researching",
-  },
-  {
-    slug: "climate-ocean",
-    name: "Climate & Ocean Science",
-    discipline: null,
-    description: "Climate systems, atmospheric chemistry, oceans, hydrology, and remote sensing.",
-    coverage: "Dedicated source review is in progress.",
-    status: "researching",
-  },
-  {
-    slug: "botany-agriculture",
-    name: "Botany & Agriculture",
-    discipline: null,
-    description: "Plant genomics, crop breeding, phenotyping, soil, and automated growing systems.",
-    coverage: "Dedicated source review is in progress.",
-    status: "researching",
-  },
-  {
-    slug: "computer-science",
-    name: "Computer Science",
-    discipline: null,
-    description: "Algorithms, systems, security, programming languages, and computing research.",
-    coverage: "Non-mathematical computing cases are being scoped.",
-    status: "researching",
-  },
-  {
-    slug: "engineering-robotics",
-    name: "Engineering & Robotics",
-    discipline: null,
-    description: "Devices, structures, energy systems, manufacturing, and autonomous laboratories.",
-    coverage: "Dedicated source review is in progress.",
-    status: "researching",
-  },
-  {
-    slug: "social-behavioural",
-    name: "Social & Behavioural Science",
-    discipline: null,
-    description: "Psychology, economics, linguistics, sociology, and computational social science.",
-    coverage: "Scope and field-specific review rules are being defined.",
-    status: "researching",
   },
 ];
 

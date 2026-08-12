@@ -1,6 +1,6 @@
 # AI-enabled scientific discoveries: audit method
 
-**Cut-off:** 2 August 2026
+**Cut-off:** 12 August 2026
 
 **Status:** high-confidence seed census, not an exhaustive catalog
 
@@ -49,7 +49,7 @@ The source columns in `discoveries.csv` preserve the primary URL plus one suppor
 
 ## Coverage and limitations
 
-The 25 included rows cover eight broad discipline groups. Biomedical science is deliberately overrepresented because it currently offers the clearest end-to-end chain from AI selection or generation to laboratory or clinical testing. Physics, botany, agriculture, climate science, oceanography, and several areas of biology remain under-audited; zero included rows means **no strict case was added in this sweep**, not that none exists.
+The 34 included rows cover eight broad discipline groups. Biomedical science is deliberately overrepresented because it currently offers the clearest end-to-end chain from AI selection or generation to laboratory or clinical testing. Physics, botany, agriculture, climate science, oceanography, and several areas of biology remain under-audited; zero included rows means **no strict case was added in this sweep**, not that none exists.
 
 Other limitations:
 

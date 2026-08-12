@@ -4,8 +4,8 @@
     "version": 1,
     "surface": "report",
     "title": "AI-enabled scientific discoveries: audited seed census",
-    "description": "A provenance-first cross-science ledger through 2 August 2026, separating observed or experimentally supported findings from candidate atlases, rediscoveries, validations, and capability demonstrations.",
-    "generatedAt": "2026-08-02T07:21:56+05:00",
+    "description": "A provenance-first cross-science ledger through 12 August 2026, separating observed or experimentally supported findings from candidate atlases, rediscoveries, validations, and capability demonstrations.",
+    "generatedAt": "2026-08-12T20:00:54+05:00",
     "cards": [
       {
         "id": "reviewed_cases_card",
@@ -64,13 +64,13 @@
       {
         "id": "cases_by_discipline_chart",
         "title": "Included cases by discipline",
-        "subtitle": "Reviewed study-level cases through 2 Aug 2026; this measures audit coverage, not comparable scientific output",
+        "subtitle": "Reviewed study-level cases through 12 Aug 2026; this measures audit coverage, not comparable scientific output",
         "intent": "comparison",
         "question": "Which discipline groups are represented in this reviewed seed catalog?",
         "rationale": "A sorted horizontal bar chart makes the long discipline labels readable and exposes the seed audit's biomedical concentration without treating heterogeneous object counts as comparable.",
         "comparisonContext": {
           "baseline": "Zero included cases",
-          "denominator": "25 reviewed study-level cases",
+          "denominator": "34 reviewed study-level cases",
           "grain": "Broad discipline group",
           "normalization": "Unweighted case count",
           "semanticFamily": "Audit coverage",
@@ -303,13 +303,13 @@
         "query": {
           "engine": "sqlite",
           "language": "sql",
-          "id": "discovery-summary-2026-08-02",
-          "sql": "SELECT COUNT(*) AS reviewed_cases, COUNT(DISTINCT discipline) AS discipline_groups, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, '2026-08-02' AS cut_off_date FROM discoveries;",
+          "id": "discovery-summary-2026-08-12",
+          "sql": "SELECT COUNT(*) AS reviewed_cases, COUNT(DISTINCT discipline) AS discipline_groups, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, '2026-08-12' AS cut_off_date FROM discoveries;",
           "description": "Reconciles the included row count, represented disciplines, and validation tiers.",
-          "executed_at": "2026-08-02T07:21:56+05:00",
+          "executed_at": "2026-08-12T20:00:54+05:00",
           "filters": [
             "Input table discoveries is imported from discoveries.csv with its header row",
-            "Cut-off date: 2026-08-02",
+            "Cut-off date: 2026-08-12",
             "One row per reviewed study-level case"
           ],
           "metric_definitions": [
@@ -330,13 +330,13 @@
         "query": {
           "engine": "sqlite",
           "language": "sql",
-          "id": "discipline-coverage-2026-08-02",
-          "sql": "SELECT discipline, COUNT(*) AS included_cases, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, MIN(CAST(publication_year AS INTEGER)) AS earliest_year, MAX(CAST(publication_year AS INTEGER)) AS latest_year, ROUND(100.0 * COUNT(*) / (SELECT COUNT(*) FROM discoveries), 1) AS catalog_share_pct FROM discoveries GROUP BY discipline ORDER BY included_cases DESC, discipline ASC;",
+          "id": "discipline-coverage-2026-08-12",
+          "sql": "SELECT discipline, COUNT(*) AS included_cases, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, MIN(CAST(publication_year AS INTEGER)) AS earliest_year, MAX(CAST(publication_year AS INTEGER)) AS latest_year, ROUND(1.0 * COUNT(*) / (SELECT COUNT(*) FROM discoveries), 3) AS catalog_share_pct FROM discoveries GROUP BY discipline ORDER BY included_cases DESC, discipline ASC;",
           "description": "Aggregates reviewed cases by broad discipline while retaining tier, year-range, and catalog-share context.",
-          "executed_at": "2026-08-02T07:21:56+05:00",
+          "executed_at": "2026-08-12T20:00:54+05:00",
           "filters": [
             "Input table discoveries is imported from discoveries.csv with its header row",
-            "Cut-off date: 2026-08-02",
+            "Cut-off date: 2026-08-12",
             "Unweighted count of study-level cases"
           ],
           "metric_definitions": [
@@ -355,12 +355,12 @@
         "query": {
           "engine": "sqlite",
           "language": "sql",
-          "id": "discovery-detail-2026-08-02",
+          "id": "discovery-detail-2026-08-12",
           "sql": "SELECT id, CAST(publication_year AS INTEGER) AS publication_year, discipline, field, title, discovery_class, ai_role, human_role, evidence_stage, validation_tier, novelty_scope, reported_result, primary_source_url, supporting_source_url, caveat FROM discoveries ORDER BY publication_year DESC, id ASC;",
           "description": "Study-level cases meeting the five-part inclusion rule, with primary links and explicit evidence boundaries.",
-          "executed_at": "2026-08-02T07:21:56+05:00",
+          "executed_at": "2026-08-12T20:00:54+05:00",
           "filters": [
-            "Cut-off date: 2026-08-02",
+            "Cut-off date: 2026-08-12",
             "One row per reviewed study-level case, not per discovered object",
             "Requires a material AI role, a specific scientific novelty claim, and inspectable primary or authoritative evidence",
             "Predictions without corroboration, rediscoveries, validation-only cases, and capability demonstrations are excluded from the strict ledger"
@@ -382,12 +382,12 @@
         "query": {
           "engine": "sqlite",
           "language": "sql",
-          "id": "exclusion-detail-2026-08-02",
+          "id": "exclusion-detail-2026-08-12",
           "sql": "SELECT id, year, area, claim_or_system, classification, why_not_counted_as_a_strict_discovery, source_url, revisit_condition FROM exclusions ORDER BY year DESC, id ASC;",
           "description": "Influential claims kept outside the strict discovery count because they are validation-only, predictive, rediscovered, contested, or capability demonstrations.",
-          "executed_at": "2026-08-02T07:21:56+05:00",
+          "executed_at": "2026-08-12T20:00:54+05:00",
           "filters": [
-            "Reviewed through 2026-08-02",
+            "Reviewed through 2026-08-12",
             "Exclusion is methodological and may be revisited when evidence changes"
           ],
           "tables_used": [
@@ -402,10 +402,10 @@
         "query": {
           "engine": "sqlite",
           "language": "sql",
-          "id": "coverage-detail-2026-08-02",
+          "id": "coverage-detail-2026-08-12",
           "sql": "SELECT discipline, CAST(included_cases AS INTEGER) AS included_cases, review_status, what_was_covered, main_gap_or_next_search FROM coverage ORDER BY included_cases DESC, discipline ASC;",
           "description": "Coverage status and known gaps for this first cross-science sweep.",
-          "executed_at": "2026-08-02T07:21:56+05:00",
+          "executed_at": "2026-08-12T20:00:54+05:00",
           "filters": [
             "Included-case counts reconcile to discoveries.csv",
             "Zero means no strict case was added in this sweep, not proof that none exists"
@@ -423,7 +423,7 @@
           "engine": "document",
           "language": "markdown",
           "description": "Definitions, inclusion rule, validation tiers, source procedure, limitations, and requirements for a living registry.",
-          "executed_at": "2026-08-02T07:21:56+05:00",
+          "executed_at": "2026-08-12T20:00:54+05:00",
           "tables_used": [
             "METHODOLOGY.md"
           ]
@@ -439,13 +439,13 @@
       {
         "id": "scope_block",
         "type": "markdown",
-        "body": "**Evidence cut-off: 2 August 2026.** This is a high-confidence, cross-science seed catalog—not a claim to have found every AI-enabled discovery ever made. No exhaustive global index exists, and the meaning of both *AI* and *discovery* varies by field.",
+        "body": "**Evidence cut-off: 12 August 2026.** This is a high-confidence, cross-science seed catalog—not a claim to have found every AI-enabled discovery ever made. No exhaustive global index exists, and the meaning of both *AI* and *discovery* varies by field.",
         "sourceId": "methodology_source"
       },
       {
         "id": "executive_summary_block",
         "type": "markdown",
-        "body": "## Executive summary\n\nThe audit found **25 source-backed study-level cases across eight discipline groups**. Twenty-two have case-appropriate empirical or observational corroboration (Tier A); three are published computational or statistical results with partial validation (Tier B). The strongest pattern is not autonomous science: in nearly every case, AI searched or generated at scale while researchers framed the problem, ran instruments or experiments, verified candidates, and interpreted the result.",
+        "body": "## Executive summary\n\nThe audit found **34 source-backed study-level cases across eight discipline groups**. Thirty have case-appropriate empirical or observational corroboration (Tier A); four are published computational or statistical results with partial validation (Tier B). The strongest pattern is not autonomous science: in nearly every case, AI searched or generated at scale while researchers framed the problem, ran instruments or experiments, verified candidates, and interpreted the result.",
         "sourceId": "summary_source"
       },
       {
@@ -466,7 +466,7 @@
       {
         "id": "findings_block",
         "type": "markdown",
-        "body": "- **AI has contributed to genuine discoveries**, including planets and radio bursts, field-verified geoglyphs, a new fossil species, hidden earthquake populations, experimentally tested materials and drug candidates, and new biological or neural patterns.\n- **Evidence stage matters more than the word ‘discovered’.** A field-verified geoglyph, a mouse-tested antibiotic, a phase 2a drug candidate, and a predicted stable crystal do not carry the same evidential weight.\n- **Large headline totals are usually candidate or mapping counts.** The ledger does not add 109,956 craters, 381,000 predicted crystals, and one clinical candidate into a meaningless grand total.\n- **Human–AI attribution is inseparable.** Even the most autonomous workflow here relied on human-built instruments, datasets, objectives, safeguards, and later scientific interpretation.\n- **Biomedical science dominates this seed audit (11 of 25 cases).** That reflects both a dense experimental literature and this first-pass search, not proof that AI is scientifically more productive there than everywhere else.",
+        "body": "- **AI has contributed to genuine discoveries**, including planets and radio bursts, field-verified geoglyphs, a new fossil species, hidden earthquake populations, experimentally tested materials and drug candidates, and new biological or neural patterns.\n- **Evidence stage matters more than the word ‘discovered’.** A field-verified geoglyph, a mouse-tested antibiotic, a phase 2a drug candidate, and a predicted stable crystal do not carry the same evidential weight.\n- **Large headline totals are usually candidate or mapping counts.** The ledger does not add 109,956 craters, 381,000 predicted crystals, and one clinical candidate into a meaningless grand total.\n- **Human–AI attribution is inseparable.** Even the most autonomous workflow here relied on human-built instruments, datasets, objectives, safeguards, and later scientific interpretation.\n- **Biomedical science remains the largest group (14 of 34 cases).** That reflects both a dense experimental literature and this first-pass search, not proof that AI is scientifically more productive there than everywhere else.",
         "sourceId": "discoveries_source"
       },
       {
@@ -540,27 +540,45 @@
   },
   "snapshot": {
     "version": 1,
-    "generatedAt": "2026-08-02T07:21:56+05:00",
+    "generatedAt": "2026-08-12T20:00:54+05:00",
     "status": "ready",
     "datasets": {
       "summary": [
         {
-          "reviewed_cases": 25,
+          "reviewed_cases": 34,
           "discipline_groups": 8,
-          "tier_a_cases": 22,
-          "tier_b_cases": 3,
-          "cut_off_date": "2026-08-02"
+          "tier_a_cases": 30,
+          "tier_b_cases": 4,
+          "cut_off_date": "2026-08-12"
         }
       ],
       "discipline_summary": [
         {
           "discipline": "Biomedical science",
-          "included_cases": 11,
-          "tier_a_cases": 11,
+          "included_cases": 14,
+          "tier_a_cases": 14,
           "tier_b_cases": 0,
           "earliest_year": 2020,
           "latest_year": 2026,
-          "catalog_share_pct": 44
+          "catalog_share_pct": 0.412
+        },
+        {
+          "discipline": "Materials and chemistry",
+          "included_cases": 6,
+          "tier_a_cases": 4,
+          "tier_b_cases": 2,
+          "earliest_year": 2020,
+          "latest_year": 2026,
+          "catalog_share_pct": 0.176
+        },
+        {
+          "discipline": "Neuroscience",
+          "included_cases": 4,
+          "tier_a_cases": 4,
+          "tier_b_cases": 0,
+          "earliest_year": 2024,
+          "latest_year": 2026,
+          "catalog_share_pct": 0.118
         },
         {
           "discipline": "Astronomy",
@@ -569,16 +587,7 @@
           "tier_b_cases": 0,
           "earliest_year": 2017,
           "latest_year": 2024,
-          "catalog_share_pct": 12
-        },
-        {
-          "discipline": "Materials and chemistry",
-          "included_cases": 3,
-          "tier_a_cases": 2,
-          "tier_b_cases": 1,
-          "earliest_year": 2020,
-          "latest_year": 2025,
-          "catalog_share_pct": 12
+          "catalog_share_pct": 0.088
         },
         {
           "discipline": "Archaeology and paleontology",
@@ -587,16 +596,16 @@
           "tier_b_cases": 0,
           "earliest_year": 2024,
           "latest_year": 2026,
-          "catalog_share_pct": 8
+          "catalog_share_pct": 0.059
         },
         {
-          "discipline": "Neuroscience",
+          "discipline": "Ecology and animal behaviour",
           "included_cases": 2,
           "tier_a_cases": 2,
           "tier_b_cases": 0,
           "earliest_year": 2024,
-          "latest_year": 2025,
-          "catalog_share_pct": 8
+          "latest_year": 2026,
+          "catalog_share_pct": 0.059
         },
         {
           "discipline": "Planetary and Earth science",
@@ -605,16 +614,7 @@
           "tier_b_cases": 1,
           "earliest_year": 2020,
           "latest_year": 2026,
-          "catalog_share_pct": 8
-        },
-        {
-          "discipline": "Ecology and animal behaviour",
-          "included_cases": 1,
-          "tier_a_cases": 1,
-          "tier_b_cases": 0,
-          "earliest_year": 2024,
-          "latest_year": 2024,
-          "catalog_share_pct": 4
+          "catalog_share_pct": 0.059
         },
         {
           "discipline": "Genomics and virology",
@@ -623,7 +623,7 @@
           "tier_b_cases": 1,
           "earliest_year": 2024,
           "latest_year": 2024,
-          "catalog_share_pct": 4
+          "catalog_share_pct": 0.029
         }
       ],
       "discoveries": [
@@ -641,7 +641,7 @@
           "novelty_scope": "previously missed celestial objects",
           "reported_result": "Two previously missed planets were found; Kepler-90 became the first known eight-planet system outside the Solar System.",
           "primary_source_url": "https://science.nasa.gov/universe/exoplanets/discovery-of-eight-planets-makes-alien-system-the-first-to-tie-with-our-solar-system/",
-          "supporting_source_url": "https://doi.org/10.3847/1538-3881/aa9bea",
+          "supporting_source_url": "https://doi.org/10.3847/1538-3881/aa9e09",
           "caveat": "The AI did not observe the sky autonomously; it re-analysed archival signals and the discovery still depended on human validation."
         },
         {
@@ -1051,6 +1051,159 @@
           "primary_source_url": "https://www.nature.com/articles/s41586-025-08840-3",
           "supporting_source_url": "https://doi.org/10.1038/s41586-025-08840-3",
           "caveat": "The result comes from a bounded mouse visual-cortex volume and should not be generalized to the whole brain or humans without further evidence."
+        },
+        {
+          "id": "BIO-2026-026",
+          "publication_year": 2026,
+          "discipline": "Biomedical science",
+          "field": "Trauma immunology",
+          "title": "IL-33-associated immuno-metabolic recovery endotypes after severe combat trauma",
+          "discovery_class": "human molecular-endotype discovery",
+          "ai_role": "Ward hierarchical clustering separated trauma survivors into two molecular endotypes, and a random forest ranked the variables driving that split.",
+          "human_role": "Researchers recruited and phenotyped 53 combat-trauma survivors and 46 controls, assayed biomarkers, selected the analysis design, ran sensitivity analyses, and interpreted the immuno-metabolic axis.",
+          "evidence_stage": "direct human cohort biomarker study with sensitivity analysis",
+          "validation_tier": "A",
+          "novelty_scope": "previously unresolved biological heterogeneity during recovery from severe combat trauma",
+          "reported_result": "Clustering separated 53 survivors into endotypes of 44 and 9; the smaller group had markedly higher IL-33 (760.49 versus 22.67 pg/mL) alongside hepatic, hematological, and metabolic strain.",
+          "primary_source_url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1906285/full",
+          "supporting_source_url": "https://doi.org/10.5281/zenodo.18654533",
+          "caveat": "This was an exploratory single cohort; the smaller endotype had only nine patients, the random forest reused the clustering features, minority-class error was high, and there was no independent holdout or outcome validation."
+        },
+        {
+          "id": "ECO-2026-027",
+          "publication_year": 2026,
+          "discipline": "Ecology and animal behaviour",
+          "field": "Conservation bioacoustics",
+          "title": "Bomb-fishing intensity and temporal patterns in the Spermonde Archipelago",
+          "discovery_class": "field-observed activity-pattern discovery",
+          "ai_role": "BombDetect classified blast events across 3,650.88 hours of passive-acoustic recordings and enabled long-duration incidence mapping.",
+          "human_role": "Researchers deployed and maintained recorders for 16 months, verified detected blasts, estimated detection range and reef-damage implications, and interpreted temporal patterns.",
+          "evidence_stage": "16-month field monitoring with verified acoustic events",
+          "validation_tier": "A",
+          "novelty_scope": "first quantitative estimate of bomb-fishing intensity and timing in this Indo-Pacific archipelago",
+          "reported_result": "The study verified 3,567 blasts, averaging 23.14 per day, and estimated 8,446.1 blasts per year and up to 16.72 hectares of reef degradation per year; activity was year-round but lower on Fridays and during stormy weather.",
+          "primary_source_url": "https://doi.org/10.1002/rse2.70093",
+          "supporting_source_url": "https://onlinelibrary.wiley.com/doi/10.1002/rse2.70093",
+          "caveat": "The measurements cover one archipelago; detection footprint and annual blast and reef-damage totals are model-based extrapolations and are not global bomb-fishing rates."
+        },
+        {
+          "id": "BIO-2026-028",
+          "publication_year": 2026,
+          "discipline": "Biomedical science",
+          "field": "Reproductive genomics",
+          "title": "Five senescence-associated genes in recurrent pregnancy loss",
+          "discovery_class": "biomarker-association discovery",
+          "ai_role": "Multiple machine-learning algorithms screened integrated transcriptomic data and prioritized CYB5R3, LEO1, PAK2, RHOA, and GADD45G.",
+          "human_role": "Researchers integrated public datasets, interpreted single-cell localization, built the diagnostic analysis, and used qRT-PCR to test expression in clinical decidual tissue.",
+          "evidence_stage": "clinical decidual-tissue qRT-PCR and single-cell localization",
+          "validation_tier": "A",
+          "novelty_scope": "senescence-associated molecular pattern in recurrent pregnancy loss",
+          "reported_result": "Clinical qRT-PCR found CYB5R3, PAK2, RHOA, and GADD45G upregulated and LEO1 downregulated in recurrent-pregnancy-loss decidua; single-cell analysis localized GADD45G strongly to decidual stromal cells.",
+          "primary_source_url": "https://www.nature.com/articles/s41598-026-65744-6",
+          "supporting_source_url": "https://doi.org/10.1038/s41598-026-65744-6",
+          "caveat": "The expression associations do not establish causation or prospective diagnostic utility; virtual knockout pathways and predicted small molecules were computational only."
+        },
+        {
+          "id": "BIO-2026-029",
+          "publication_year": 2026,
+          "discipline": "Biomedical science",
+          "field": "Cardiometabolic metabolomics",
+          "title": "Linoleic-acid, bile-acid, and FGF19 signature linked to adverse events in coronary artery disease",
+          "discovery_class": "human metabolic-signature and pathway-association discovery",
+          "ai_role": "XGBoost integrated metabolomic features, discriminated the clinical groups, and helped prioritize the pathway signature.",
+          "human_role": "Researchers assembled matched clinical groups, performed serum HPLC-MS, pathway analysis, and FGF19 ELISA, and interpreted the gut-liver-heart relationship.",
+          "evidence_stage": "retrospective human metabolomics with targeted ELISA corroboration",
+          "validation_tier": "A",
+          "novelty_scope": "metabolic signature associated with major adverse cardiovascular events in coronary artery disease",
+          "reported_result": "Among 200 CAD patients with major adverse cardiovascular events, 200 CAD patients without them, and 400 matched non-CAD controls, the study found elevated 9- and 13-HODE, depleted atheroprotective primary bile acids, and elevated FGF19; XGBoost AUC was 0.984 versus non-CAD and 0.932 versus CAD without events.",
+          "primary_source_url": "https://link.springer.com/article/10.1186/s40842-026-00329-w",
+          "supporting_source_url": "https://doi.org/10.1186/s40842-026-00329-w",
+          "caveat": "This retrospective association cannot establish a causal gut-liver-heart mechanism or prospective predictive utility, and the event group had more diabetes, hypertension, and dyslipidemia."
+        },
+        {
+          "id": "NEU-2026-030",
+          "publication_year": 2026,
+          "discipline": "Neuroscience",
+          "field": "Molecular psychiatry",
+          "title": "A fucosylation-astrocyte molecular signature centered on G6PD in major depressive disorder",
+          "discovery_class": "molecular-signature and cell-type association discovery",
+          "ai_role": "LASSO and multi-omics analysis prioritized G6PD, consensus clustering resolved two molecular groups, and single-cell analysis localized the signal to astrocytes.",
+          "human_role": "Researchers integrated independent human brain datasets, interpreted pathways and cell types, and tested G6PD expression by qRT-PCR in postmortem amygdala from 10 patients and 10 controls.",
+          "evidence_stage": "independent transcriptomic datasets, single-cell localization, and postmortem human qRT-PCR",
+          "validation_tier": "A",
+          "novelty_scope": "fucosylation- and astrocyte-associated molecular pattern in major depressive disorder",
+          "reported_result": "Eight shared differentially expressed genes stratified patients into two molecular groups, while G6PD emerged as an upregulated central factor concentrated in astrocytes and was checked in postmortem amygdala.",
+          "primary_source_url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1929767/abstract",
+          "supporting_source_url": "https://doi.org/10.3389/fnins.2026.1929767",
+          "caveat": "The qRT-PCR check used only 10 cases and 10 controls, the data remain associative rather than causal, and the proposed BRD-K97481123 treatment was supported only by computational screening and docking."
+        },
+        {
+          "id": "MAT-2026-031",
+          "publication_year": 2026,
+          "discipline": "Materials and chemistry",
+          "field": "Electromagnetic-interference shielding",
+          "title": "ML-optimized multilayer MXene/cellulose aerogels for ultrabroadband, ultralow-reflection EMI shielding",
+          "discovery_class": "AI-guided material-architecture design",
+          "ai_role": "A machine-learning surrogate predicted shielding behavior and a genetic algorithm searched that model to optimize the multilayer gradient architecture and spatial conductivity before direct-ink fabrication.",
+          "human_role": "Researchers formulated cellulose-nanofiber/MXene inks, additively manufactured the selected aerogels, simulated them, and measured shielding performance.",
+          "evidence_stage": "physical fabrication, simulation, and broadband electromagnetic measurements",
+          "validation_tier": "A",
+          "novelty_scope": "new multilayer gradient aerogel architecture and benchmark shielding profile",
+          "reported_result": "The fabricated aerogels had average reflectivity R = 0.045 and absorptivity A above 0.9 across 30.3 GHz (9.7–40.0 GHz), with close agreement among ML predictions, simulations, and experiments.",
+          "primary_source_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.74565",
+          "supporting_source_url": "https://pubmed.ncbi.nlm.nih.gov/42571615/",
+          "caveat": "The claim concerns a specific lab-fabricated architecture; the study does not establish durability, scale-up, or deployed electromagnetic protection."
+        },
+        {
+          "id": "MAT-2026-032",
+          "publication_year": 2026,
+          "discipline": "Materials and chemistry",
+          "field": "Solid-state synthesis and electrolytes",
+          "title": "LLM-planned synthesis of previously unreported oxy-selenide solid-electrolyte candidates",
+          "discovery_class": "closed-loop AI-guided synthesis",
+          "ai_role": "A retrieval-augmented language model used recipes extracted from 4,407 open-access solid-state-synthesis papers to propose and iteratively refine synthesis conditions for first-principles-screened, unreported candidates.",
+          "human_role": "Materials scientists chose candidate targets, executed the solid-state syntheses, characterized phases, and returned experimental results for successive recipe refinement.",
+          "evidence_stage": "iterative laboratory synthesis with phase characterization",
+          "validation_tier": "A",
+          "novelty_scope": "previously unreported oxy-selenide candidate materials plus synthesis recipes",
+          "reported_result": "Multiple oxy-selenide compounds were successfully synthesized; iterative model-experiment feedback refined conditions until phase-pure products were reproduced.",
+          "primary_source_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.74502",
+          "supporting_source_url": "https://pubmed.ncbi.nlm.nih.gov/42572859/",
+          "caveat": "The publisher abstract does not enumerate every compound or establish ionic conductivity, battery performance, scale-up, or autonomous robotic execution; the targets originated in separate first-principles screening."
+        },
+        {
+          "id": "MAT-2026-033",
+          "publication_year": 2026,
+          "discipline": "Materials and chemistry",
+          "field": "Hydrogen-evolution electrocatalysis",
+          "title": "Interpretable-ML local-environment relationships across high-entropy intermetallic HER catalysts",
+          "discovery_class": "computational catalyst-screen and relationship discovery",
+          "ai_role": "An interpretable machine-learning decode-describe-design framework screened an approximately one-million-composition high-entropy-intermetallic space, created local descriptors, and inferred atomic- and region-specific element effects and structure-activity relationships.",
+          "human_role": "Researchers fabricated the A3B-type (FeCoNi)3(AlTi) reference system, generated and curated data, developed descriptors, and interpreted the catalyst-screen results.",
+          "evidence_stage": "experimental reference system plus large computational screen and model analysis",
+          "validation_tier": "B",
+          "novelty_scope": "model-derived candidate atlas and local-environment structure-activity relationships",
+          "reported_result": "The screen reported more than 700 catalysts predicted to outperform existing experimental results and identified atomic- and region-specific element effects in alkaline hydrogen evolution.",
+          "primary_source_url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71361",
+          "supporting_source_url": "https://doi.org/10.1002/aenm.71361",
+          "caveat": "The more than 700 catalysts and broad local-environment relationships are predictions, not 700 fabricated catalysts; the abstract explicitly calls for further computational and experimental investigation."
+        },
+        {
+          "id": "NEU-2026-034",
+          "publication_year": 2026,
+          "discipline": "Neuroscience",
+          "field": "Molecular psychiatry",
+          "title": "DCHS1 and HS3ST2 expression pattern linked to mitochondrial quality control in major depressive disorder",
+          "discovery_class": "biomarker-association and cell-type-pattern discovery",
+          "ai_role": "Ten machine-learning algorithms ranked mitochondrial-quality-control-associated genes across human prefrontal-cortex transcriptomes and prioritized DCHS1 and HS3ST2; single-nucleus analysis mapped the associated activity across cell types.",
+          "human_role": "Researchers curated and adjusted the human datasets, designed and interpreted the analyses, established a randomized and blinded chronic-restraint-stress rat model, ran behavioral tests, and tested prefrontal-cortex expression by qPCR.",
+          "evidence_stage": "independent human transcriptomic cohorts, single-nucleus analysis, and randomized blinded rat qPCR",
+          "validation_tier": "A",
+          "novelty_scope": "candidate biomarkers and cell-type-associated mitochondrial-quality-control transcriptional pattern in major depressive disorder",
+          "reported_result": "DCHS1 and HS3ST2 were selected across human training and validation datasets; in chronic-restraint-stress rat prefrontal cortex, DCHS1 was significantly downregulated and HS3ST2 upregulated by qPCR (six rats per group), while computationally inferred mitochondrial-quality-control gene activity was reduced in eight of 18 human prefrontal-cortex cell types.",
+          "primary_source_url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1828806/full",
+          "supporting_source_url": "https://doi.org/10.5281/zenodo.21447176",
+          "caveat": "The findings are hypothesis-generating associations: qPCR measured transcription in one male rat stress model with six animals per group, not mitochondrial function, and no experiment showed that DCHS1 or HS3ST2 causally regulates mitochondrial quality control or human depression."
         }
       ],
       "exclusions": [
@@ -1143,6 +1296,186 @@
           "why_not_counted_as_a_strict_discovery": "Better prediction of a known label or future value is not a discovery unless the work also establishes a new object, mechanism, relationship, candidate, or law.",
           "source_url": "https://www.nature.com/articles/s41586-023-06221-2",
           "revisit_condition": "Evaluate individual studies when they make and validate a genuinely novel scientific claim."
+        },
+        {
+          "id": "EX-010",
+          "year": "2026",
+          "area": "Drug discovery",
+          "claim_or_system": "GNN-prioritized PCSK9 allosteric Ligand40 and Ligand42",
+          "classification": "computational candidate",
+          "why_not_counted_as_a_strict_discovery": "The compounds were supported by docking, molecular dynamics, and MM/GBSA calculations but not by a biochemical, cellular, animal, or human experiment.",
+          "source_url": "https://doi.org/10.1038/s41598-026-66223-8",
+          "revisit_condition": "Reassess after direct PCSK9-binding or functional experimental validation."
+        },
+        {
+          "id": "EX-011",
+          "year": "2026",
+          "area": "Drug discovery",
+          "claim_or_system": "Deep-learning-prioritized GSK3β inhibitors Mp7 and Mp8",
+          "classification": "computational candidate",
+          "why_not_counted_as_a_strict_discovery": "The proposed inhibitors were evaluated by docking, molecular dynamics, MM/GBSA, and in-silico ADMET only.",
+          "source_url": "https://doi.org/10.1007/s11030-026-11697-x",
+          "revisit_condition": "Reassess after biochemical inhibition and disease-relevant experimental testing."
+        },
+        {
+          "id": "EX-012",
+          "year": "2026",
+          "area": "Drug discovery",
+          "claim_or_system": "Machine-learning and free-energy MAP3K8 virtual hits",
+          "classification": "computational candidate",
+          "why_not_counted_as_a_strict_discovery": "The source establishes virtual prioritization and free-energy support, not an experimentally tested molecule or new biological mechanism.",
+          "source_url": "https://doi.org/10.1007/s11030-026-11696-y",
+          "revisit_condition": "Reassess after biochemical or cellular validation."
+        },
+        {
+          "id": "EX-013",
+          "year": "2026",
+          "area": "Materials and physics",
+          "claim_or_system": "CoSP reconfigurable metamaterial",
+          "classification": "simulation-only design",
+          "why_not_counted_as_a_strict_discovery": "The reported switching and optical behavior were demonstrated through numerical transfer-matrix experiments rather than fabrication and physical measurement.",
+          "source_url": "https://doi.org/10.1002/advs.76917",
+          "revisit_condition": "Reassess after fabrication and experimental optical characterization."
+        },
+        {
+          "id": "EX-014",
+          "year": "2026",
+          "area": "Materials science",
+          "claim_or_system": "Machine-learning-guided doped two-dimensional SnO candidates",
+          "classification": "computational material candidates",
+          "why_not_counted_as_a_strict_discovery": "The candidates were evaluated with machine learning and density-functional calculations, without physical synthesis and property measurement.",
+          "source_url": "https://doi.org/10.1088/2053-1583/ae977c",
+          "revisit_condition": "Reassess after synthesis and experimental characterization of a genuinely novel composition."
+        },
+        {
+          "id": "EX-015",
+          "year": "2026",
+          "area": "Materials science",
+          "claim_or_system": "Delta-learning screening of MOF band gaps",
+          "classification": "predictive screening method",
+          "why_not_counted_as_a_strict_discovery": "The work improves xTB-to-DFT band-gap screening but does not physically validate a newly discovered material.",
+          "source_url": "https://doi.org/10.1021/acs.jctc.6c00979",
+          "revisit_condition": "Reassess a specific novel MOF after synthesis and property measurement."
+        },
+        {
+          "id": "EX-016",
+          "year": "2026",
+          "area": "Genomics",
+          "claim_or_system": "Gene Bio-BERT prediction of unknown gene functions",
+          "classification": "prediction benchmark",
+          "why_not_counted_as_a_strict_discovery": "The model ranks functional similarities for unannotated genes but the reviewed source does not experimentally confirm a new gene function.",
+          "source_url": "https://doi.org/10.1002/pmic.70173",
+          "revisit_condition": "Reassess a specific predicted function after molecular or cellular validation."
+        },
+        {
+          "id": "EX-017",
+          "year": "2026",
+          "area": "Neuroscience",
+          "claim_or_system": "MRI-radiomics classification of Parkinson motor subtypes",
+          "classification": "diagnostic classification",
+          "why_not_counted_as_a_strict_discovery": "The pilot classifies existing clinical subtype labels and reports saliency patterns; it does not independently establish a new biological subtype or mechanism.",
+          "source_url": "https://doi.org/10.1038/s41598-026-64221-4",
+          "revisit_condition": "Reassess if a novel imaging-biological relationship is independently replicated and clinically or mechanistically validated."
+        },
+        {
+          "id": "EX-018",
+          "year": "2026",
+          "area": "Earth science",
+          "claim_or_system": "iS-GNN interpolation of the World Stress Map",
+          "classification": "mapping capability",
+          "why_not_counted_as_a_strict_discovery": "The graph network interpolates an established stress quantity from known observations rather than discovering and independently validating a new geophysical object or mechanism.",
+          "source_url": "https://doi.org/10.1029/2025JH001146",
+          "revisit_condition": "Reassess a specific model-originated geophysical pattern after independent observational corroboration."
+        },
+        {
+          "id": "EX-019",
+          "year": "2026",
+          "area": "Earth observation",
+          "claim_or_system": "SAR deep-learning coastal-inundation maps",
+          "classification": "mapping benchmark",
+          "why_not_counted_as_a_strict_discovery": "The system delineates known flood scenes and is evaluated as a remote-sensing method; the source does not establish a distinct new scientific object, relationship, or mechanism.",
+          "source_url": "https://doi.org/10.1029/2025JH001145",
+          "revisit_condition": "Reassess a specific new inundation pattern after independent field or observational corroboration."
+        },
+        {
+          "id": "EX-020",
+          "year": "2026",
+          "area": "Urban climate",
+          "claim_or_system": "Geospatial machine-learning heat-vulnerability map for Bologna",
+          "classification": "decision-support prediction",
+          "why_not_counted_as_a_strict_discovery": "The work predicts a known environmental quantity and composes a planning index; it does not independently validate a new natural-science mechanism or relationship beyond the mapped inputs.",
+          "source_url": "https://doi.org/10.1007/s43621-026-04323-1",
+          "revisit_condition": "Reassess a specific model-originated exposure-health relationship after external observational validation."
+        },
+        {
+          "id": "EX-021",
+          "year": "2026",
+          "area": "Environmental science",
+          "claim_or_system": "Graph-deep-learning attribution of PAH risk in Chinese urban greenspace soils",
+          "classification": "model-derived risk attribution",
+          "why_not_counted_as_a_strict_discovery": "The reported city profiles and feature attributions come from a risk-prediction model over existing samples without an independent field or experimental test of a new causal ecological relationship.",
+          "source_url": "https://doi.org/10.1021/acs.est.6c06741",
+          "revisit_condition": "Reassess a specific pattern after independent sampling or mechanistic validation."
+        },
+        {
+          "id": "EX-022",
+          "year": "2026",
+          "area": "Industrial biotechnology",
+          "claim_or_system": "Deep-learning lipid-droplet segmentation in oleaginous yeast",
+          "classification": "measurement capability",
+          "why_not_counted_as_a_strict_discovery": "The network segments morphology and estimates an already measured lipid-content/harvest signal; the primary contribution is measurement and process-timing capability rather than a new biological finding.",
+          "source_url": "https://doi.org/10.1007/s12257-026-00320-3",
+          "revisit_condition": "Reassess if the system reveals and experimentally verifies a previously unknown lipid-biology relationship."
+        },
+        {
+          "id": "EX-023",
+          "year": "2026",
+          "area": "Electrochemistry",
+          "claim_or_system": "Generative electrolyte candidates evaluated by molecular dynamics",
+          "classification": "computational candidate",
+          "why_not_counted_as_a_strict_discovery": "The generated formulations were supported by molecular simulation without laboratory synthesis or electrochemical measurement.",
+          "source_url": "https://doi.org/10.1021/acsomega.6c01811",
+          "revisit_condition": "Reassess after physical formulation and experimental electrochemical validation."
+        },
+        {
+          "id": "EX-024",
+          "year": "2026",
+          "area": "Drug delivery",
+          "claim_or_system": "Large-language-model prediction of infrared drug-delivery performance",
+          "classification": "prediction framework",
+          "why_not_counted_as_a_strict_discovery": "The work predicts known delivery-performance outputs and does not establish a newly validated material, therapeutic candidate, or mechanism.",
+          "source_url": "https://doi.org/10.1186/s11671-026-04822-0",
+          "revisit_condition": "Reassess a specific model-originated design after fabrication and experimental validation."
+        },
+        {
+          "id": "EX-025",
+          "year": "2026",
+          "area": "Peptide design",
+          "claim_or_system": "Causally grounded AI-guided peptide discovery framework",
+          "classification": "review and prospective framework",
+          "why_not_counted_as_a_strict_discovery": "Springer classifies the article as a review; it surveys prior studies and explicitly says no cited study closes the full AI-sequence-conformation-trafficking-function loop, so it reports no new peptide or experiment.",
+          "source_url": "https://link.springer.com/article/10.1007/s42485-026-00212-3",
+          "revisit_condition": "Reassess a specific primary AI-designed peptide study with direct functional validation."
+        },
+        {
+          "id": "EX-026",
+          "year": "2026",
+          "area": "Bioengineering",
+          "claim_or_system": "AI-assisted smart-hydrogel bioink workflow",
+          "classification": "review and prospective framework",
+          "why_not_counted_as_a_strict_discovery": "Frontiers labels the article a review; its closed-loop control and autonomous-bioink-laboratory proposals remain prospective, with no new formulation or construct designed and validated in the paper.",
+          "source_url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2026.1898243/full",
+          "revisit_condition": "Reassess a primary study that uses the workflow to design, print, and experimentally validate a novel bioink."
+        },
+        {
+          "id": "EX-027",
+          "year": "2026",
+          "area": "Electrochemistry",
+          "claim_or_system": "Machine-learning prediction of a bamboo-carbon/SrFe12O19 composite response",
+          "classification": "post-hoc prediction",
+          "why_not_counted_as_a_strict_discovery": "Researchers fabricated and measured the composite first; machine-learning models were then developed to predict its already measured electrochemical waveform, so AI did not materially produce the material or a new scientific relationship.",
+          "source_url": "https://link.springer.com/article/10.1007/s10853-026-13465-6",
+          "revisit_condition": "Reassess if AI prospectively selects a new composition or condition that is then independently fabricated and tested."
         }
       ],
       "coverage": [
@@ -1169,16 +1502,16 @@
         },
         {
           "discipline": "Materials and chemistry",
-          "included_cases": 3,
-          "review_status": "seed audit partial",
-          "what_was_covered": "Closed-loop formulation search, crystal prediction, generative material design",
-          "main_gap_or_next_search": "Catalysis, reaction discovery, polymers, batteries, and contested autonomous-lab claims need target-by-target novelty audits."
+          "included_cases": 6,
+          "review_status": "seed audit partial; refreshed through 2026-08-12",
+          "what_was_covered": "Closed-loop formulation and synthesis, crystal prediction, generative material design, ML-guided aerogels, and catalyst screening",
+          "main_gap_or_next_search": "Catalysis, reaction discovery, polymers, batteries, and contested autonomous-lab claims still need target-by-target novelty audits."
         },
         {
           "discipline": "Biomedical science",
-          "included_cases": 11,
-          "review_status": "seed audit strong but not exhaustive",
-          "what_was_covered": "Antibiotics, senolytics, fibrosis, cancer, ophthalmology",
+          "included_cases": 14,
+          "review_status": "seed audit strong but not exhaustive; refreshed through 2026-08-12",
+          "what_was_covered": "Antibiotics, senolytics, fibrosis, cancer, ophthalmology, trauma endotypes, reproductive genomics, and cardiometabolic signatures",
           "main_gap_or_next_search": "Cancer targets, rare disease, immunology, protein and peptide design, diagnostics, and later-stage replication need systematic expansion."
         },
         {
@@ -1190,16 +1523,16 @@
         },
         {
           "discipline": "Ecology and animal behaviour",
-          "included_cases": 1,
-          "review_status": "seed audit partial",
-          "what_was_covered": "Sperm-whale communication structure",
+          "included_cases": 2,
+          "review_status": "seed audit partial; refreshed through 2026-08-12",
+          "what_was_covered": "Sperm-whale communication structure and field-observed bomb-fishing patterns",
           "main_gap_or_next_search": "Biodiversity surveys, conservation, species discovery, migration, and ecosystem mechanisms need dedicated review."
         },
         {
           "discipline": "Neuroscience",
-          "included_cases": 2,
-          "review_status": "seed audit partial",
-          "what_was_covered": "Connectomics and circuit wiring rules",
+          "included_cases": 4,
+          "review_status": "seed audit partial; refreshed through 2026-08-12",
+          "what_was_covered": "Connectomics, circuit wiring rules, and two human molecular-psychiatry signatures",
           "main_gap_or_next_search": "Human, vertebrate, molecular, cognitive, and clinical neuroscience remain under-covered."
         },
         {
@@ -1234,13 +1567,13 @@
       "query": {
         "engine": "sqlite",
         "language": "sql",
-        "id": "discovery-summary-2026-08-02",
-        "sql": "SELECT COUNT(*) AS reviewed_cases, COUNT(DISTINCT discipline) AS discipline_groups, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, '2026-08-02' AS cut_off_date FROM discoveries;",
+        "id": "discovery-summary-2026-08-12",
+        "sql": "SELECT COUNT(*) AS reviewed_cases, COUNT(DISTINCT discipline) AS discipline_groups, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, '2026-08-12' AS cut_off_date FROM discoveries;",
         "description": "Reconciles the included row count, represented disciplines, and validation tiers.",
-        "executed_at": "2026-08-02T07:21:56+05:00",
+        "executed_at": "2026-08-12T20:00:54+05:00",
         "filters": [
           "Input table discoveries is imported from discoveries.csv with its header row",
-          "Cut-off date: 2026-08-02",
+          "Cut-off date: 2026-08-12",
           "One row per reviewed study-level case"
         ],
         "metric_definitions": [
@@ -1261,13 +1594,13 @@
       "query": {
         "engine": "sqlite",
         "language": "sql",
-        "id": "discipline-coverage-2026-08-02",
-        "sql": "SELECT discipline, COUNT(*) AS included_cases, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, MIN(CAST(publication_year AS INTEGER)) AS earliest_year, MAX(CAST(publication_year AS INTEGER)) AS latest_year, ROUND(100.0 * COUNT(*) / (SELECT COUNT(*) FROM discoveries), 1) AS catalog_share_pct FROM discoveries GROUP BY discipline ORDER BY included_cases DESC, discipline ASC;",
+        "id": "discipline-coverage-2026-08-12",
+        "sql": "SELECT discipline, COUNT(*) AS included_cases, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, MIN(CAST(publication_year AS INTEGER)) AS earliest_year, MAX(CAST(publication_year AS INTEGER)) AS latest_year, ROUND(1.0 * COUNT(*) / (SELECT COUNT(*) FROM discoveries), 3) AS catalog_share_pct FROM discoveries GROUP BY discipline ORDER BY included_cases DESC, discipline ASC;",
         "description": "Aggregates reviewed cases by broad discipline while retaining tier, year-range, and catalog-share context.",
-        "executed_at": "2026-08-02T07:21:56+05:00",
+        "executed_at": "2026-08-12T20:00:54+05:00",
         "filters": [
           "Input table discoveries is imported from discoveries.csv with its header row",
-          "Cut-off date: 2026-08-02",
+          "Cut-off date: 2026-08-12",
           "Unweighted count of study-level cases"
         ],
         "metric_definitions": [
@@ -1286,12 +1619,12 @@
       "query": {
         "engine": "sqlite",
         "language": "sql",
-        "id": "discovery-detail-2026-08-02",
+        "id": "discovery-detail-2026-08-12",
         "sql": "SELECT id, CAST(publication_year AS INTEGER) AS publication_year, discipline, field, title, discovery_class, ai_role, human_role, evidence_stage, validation_tier, novelty_scope, reported_result, primary_source_url, supporting_source_url, caveat FROM discoveries ORDER BY publication_year DESC, id ASC;",
         "description": "Study-level cases meeting the five-part inclusion rule, with primary links and explicit evidence boundaries.",
-        "executed_at": "2026-08-02T07:21:56+05:00",
+        "executed_at": "2026-08-12T20:00:54+05:00",
         "filters": [
-          "Cut-off date: 2026-08-02",
+          "Cut-off date: 2026-08-12",
           "One row per reviewed study-level case, not per discovered object",
           "Requires a material AI role, a specific scientific novelty claim, and inspectable primary or authoritative evidence",
           "Predictions without corroboration, rediscoveries, validation-only cases, and capability demonstrations are excluded from the strict ledger"
@@ -1313,12 +1646,12 @@
       "query": {
         "engine": "sqlite",
         "language": "sql",
-        "id": "exclusion-detail-2026-08-02",
+        "id": "exclusion-detail-2026-08-12",
         "sql": "SELECT id, year, area, claim_or_system, classification, why_not_counted_as_a_strict_discovery, source_url, revisit_condition FROM exclusions ORDER BY year DESC, id ASC;",
         "description": "Influential claims kept outside the strict discovery count because they are validation-only, predictive, rediscovered, contested, or capability demonstrations.",
-        "executed_at": "2026-08-02T07:21:56+05:00",
+        "executed_at": "2026-08-12T20:00:54+05:00",
         "filters": [
-          "Reviewed through 2026-08-02",
+          "Reviewed through 2026-08-12",
           "Exclusion is methodological and may be revisited when evidence changes"
         ],
         "tables_used": [
@@ -1333,10 +1666,10 @@
       "query": {
         "engine": "sqlite",
         "language": "sql",
-        "id": "coverage-detail-2026-08-02",
+        "id": "coverage-detail-2026-08-12",
         "sql": "SELECT discipline, CAST(included_cases AS INTEGER) AS included_cases, review_status, what_was_covered, main_gap_or_next_search FROM coverage ORDER BY included_cases DESC, discipline ASC;",
         "description": "Coverage status and known gaps for this first cross-science sweep.",
-        "executed_at": "2026-08-02T07:21:56+05:00",
+        "executed_at": "2026-08-12T20:00:54+05:00",
         "filters": [
           "Included-case counts reconcile to discoveries.csv",
           "Zero means no strict case was added in this sweep, not proof that none exists"
@@ -1354,7 +1687,7 @@
         "engine": "document",
         "language": "markdown",
         "description": "Definitions, inclusion rule, validation tiers, source procedure, limitations, and requirements for a living registry.",
-        "executed_at": "2026-08-02T07:21:56+05:00",
+        "executed_at": "2026-08-12T20:00:54+05:00",
         "tables_used": [
           "METHODOLOGY.md"
         ]

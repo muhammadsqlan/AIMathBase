@@ -1,0 +1,3775 @@
+{
+  "updatedAt": "2026-08-12",
+  "metric": "One reviewed contribution per eligible record and explicitly attributed entity; shared credits are non-additive.",
+  "individualCoverage": "Named contributors only; missing names mean attribution has not been reviewed, not zero contribution.",
+  "attributions": [
+    {
+      "recordKey": "math:algebraic-tori-artin-conductor-upper-bound",
+      "entity": {
+        "slug": "jungin-lee",
+        "name": "Jungin Lee",
+        "type": "individual"
+      },
+      "role": "formulated the project, improved and verified the AI arguments, and wrote the manuscript",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.03651",
+      "evidenceNote": "The AI-use statement explicitly assigns project formulation, critical revision, independent verification, and authorship to Lee."
+    },
+    {
+      "recordKey": "math:alphaevolve-four-by-four",
+      "entity": {
+        "slug": "emilien-dupont",
+        "name": "Emilien Dupont",
+        "type": "individual"
+      },
+      "role": "used AlphaEvolve to discover new matrix-multiplication algorithms",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2506.13131",
+      "evidenceNote": "The author-contribution statement explicitly assigns the matrix-multiplication discovery work to Eisenberger and Dupont."
+    },
+    {
+      "recordKey": "math:alphaevolve-four-by-four",
+      "entity": {
+        "slug": "francisco-j-r-ruiz",
+        "name": "Francisco J. R. Ruiz",
+        "type": "individual"
+      },
+      "role": "provided mathematical input to the matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2506.13131",
+      "evidenceNote": "The author-contribution statement explicitly credits Ruiz with input to that work."
+    },
+    {
+      "recordKey": "math:alphaevolve-four-by-four",
+      "entity": {
+        "slug": "marvin-eisenberger",
+        "name": "Marvin Eisenberger",
+        "type": "individual"
+      },
+      "role": "used AlphaEvolve to discover new matrix-multiplication algorithms",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2506.13131",
+      "evidenceNote": "The author-contribution statement explicitly assigns the matrix-multiplication discovery work to Eisenberger and Dupont."
+    },
+    {
+      "recordKey": "math:alphaproof-nexus-open-problems",
+      "entity": {
+        "slug": "adam-zsolt-wagner",
+        "name": "Adam Zsolt Wagner",
+        "type": "individual"
+      },
+      "role": "identified research problems and validated generated solutions",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2605.22763",
+      "evidenceNote": "The author-contribution statement explicitly assigns problem identification and solution validation to this group."
+    },
+    {
+      "recordKey": "math:alphaproof-nexus-open-problems",
+      "entity": {
+        "slug": "arun-suggala",
+        "name": "Arun Suggala",
+        "type": "individual"
+      },
+      "role": "identified research problems and validated generated solutions",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2605.22763",
+      "evidenceNote": "The author-contribution statement explicitly assigns problem identification and solution validation to this group."
+    },
+    {
+      "recordKey": "math:alphaproof-nexus-open-problems",
+      "entity": {
+        "slug": "edward-lockhart",
+        "name": "Edward Lockhart",
+        "type": "individual"
+      },
+      "role": "identified research problems and validated generated solutions",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2605.22763",
+      "evidenceNote": "The author-contribution statement explicitly assigns problem identification and solution validation to this group."
+    },
+    {
+      "recordKey": "math:alphaproof-nexus-open-problems",
+      "entity": {
+        "slug": "george-tsoukalas",
+        "name": "George Tsoukalas",
+        "type": "individual"
+      },
+      "role": "identified research problems and validated generated solutions",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2605.22763",
+      "evidenceNote": "The author-contribution statement explicitly assigns problem identification and solution validation to this group."
+    },
+    {
+      "recordKey": "math:alphaproof-nexus-open-problems",
+      "entity": {
+        "slug": "gergely-berczi",
+        "name": "Gergely Bérczi",
+        "type": "individual"
+      },
+      "role": "identified research problems and validated generated solutions",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2605.22763",
+      "evidenceNote": "The author-contribution statement explicitly assigns problem identification and solution validation to this group."
+    },
+    {
+      "recordKey": "math:alphaproof-nexus-open-problems",
+      "entity": {
+        "slug": "moritz-firsching",
+        "name": "Moritz Firsching",
+        "type": "individual"
+      },
+      "role": "identified research problems and validated generated solutions",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2605.22763",
+      "evidenceNote": "The author-contribution statement explicitly assigns problem identification and solution validation to this group."
+    },
+    {
+      "recordKey": "math:alphatensor-matrix-multiplication",
+      "entity": {
+        "slug": "aja-huang",
+        "name": "Aja Huang",
+        "type": "individual"
+      },
+      "role": "contributed to the AlphaTensor matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "evidenceNote": "DeepMind's record-level team statement explicitly names this person as a contributor to the work."
+    },
+    {
+      "recordKey": "math:alphatensor-matrix-multiplication",
+      "entity": {
+        "slug": "alexander-novikov",
+        "name": "Alexander Novikov",
+        "type": "individual"
+      },
+      "role": "contributed to the AlphaTensor matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "evidenceNote": "DeepMind's record-level team statement explicitly names this person as a contributor to the work."
+    },
+    {
+      "recordKey": "math:alphatensor-matrix-multiplication",
+      "entity": {
+        "slug": "alhussein-fawzi",
+        "name": "Alhussein Fawzi",
+        "type": "individual"
+      },
+      "role": "contributed to the AlphaTensor matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "evidenceNote": "DeepMind's record-level team statement explicitly names this person as a contributor to the work."
+    },
+    {
+      "recordKey": "math:alphatensor-matrix-multiplication",
+      "entity": {
+        "slug": "bernardino-romera-paredes",
+        "name": "Bernardino Romera-Paredes",
+        "type": "individual"
+      },
+      "role": "contributed to the AlphaTensor matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "evidenceNote": "DeepMind's record-level team statement explicitly names this person as a contributor to the work."
+    },
+    {
+      "recordKey": "math:alphatensor-matrix-multiplication",
+      "entity": {
+        "slug": "david-silver",
+        "name": "David Silver",
+        "type": "individual"
+      },
+      "role": "contributed to the AlphaTensor matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "evidenceNote": "DeepMind's record-level team statement explicitly names this person as a contributor to the work."
+    },
+    {
+      "recordKey": "math:alphatensor-matrix-multiplication",
+      "entity": {
+        "slug": "demis-hassabis",
+        "name": "Demis Hassabis",
+        "type": "individual"
+      },
+      "role": "contributed to the AlphaTensor matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "evidenceNote": "DeepMind's record-level team statement explicitly names this person as a contributor to the work."
+    },
+    {
+      "recordKey": "math:alphatensor-matrix-multiplication",
+      "entity": {
+        "slug": "francisco-j-r-ruiz",
+        "name": "Francisco J. R. Ruiz",
+        "type": "individual"
+      },
+      "role": "contributed to the AlphaTensor matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "evidenceNote": "The source displays Francisco Ruiz; this canonical identity matches Francisco J. R. Ruiz in the AlphaEvolve paper."
+    },
+    {
+      "recordKey": "math:alphatensor-matrix-multiplication",
+      "entity": {
+        "slug": "grzegorz-swirszcz",
+        "name": "Grzegorz Swirszcz",
+        "type": "individual"
+      },
+      "role": "contributed to the AlphaTensor matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "evidenceNote": "DeepMind's record-level team statement explicitly names this person as a contributor to the work."
+    },
+    {
+      "recordKey": "math:alphatensor-matrix-multiplication",
+      "entity": {
+        "slug": "julian-schrittwieser",
+        "name": "Julian Schrittwieser",
+        "type": "individual"
+      },
+      "role": "contributed to the AlphaTensor matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "evidenceNote": "DeepMind's record-level team statement explicitly names this person as a contributor to the work."
+    },
+    {
+      "recordKey": "math:alphatensor-matrix-multiplication",
+      "entity": {
+        "slug": "matej-balog",
+        "name": "Matej Balog",
+        "type": "individual"
+      },
+      "role": "contributed to the AlphaTensor matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "evidenceNote": "DeepMind's record-level team statement explicitly names this person as a contributor to the work."
+    },
+    {
+      "recordKey": "math:alphatensor-matrix-multiplication",
+      "entity": {
+        "slug": "mohammadamin-barekatain",
+        "name": "Mohammadamin Barekatain",
+        "type": "individual"
+      },
+      "role": "contributed to the AlphaTensor matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "evidenceNote": "DeepMind's record-level team statement explicitly names this person as a contributor to the work."
+    },
+    {
+      "recordKey": "math:alphatensor-matrix-multiplication",
+      "entity": {
+        "slug": "pushmeet-kohli",
+        "name": "Pushmeet Kohli",
+        "type": "individual"
+      },
+      "role": "contributed to the AlphaTensor matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "evidenceNote": "DeepMind's record-level team statement explicitly names this person as a contributor to the work."
+    },
+    {
+      "recordKey": "math:alphatensor-matrix-multiplication",
+      "entity": {
+        "slug": "thomas-hubert",
+        "name": "Thomas Hubert",
+        "type": "individual"
+      },
+      "role": "contributed to the AlphaTensor matrix-multiplication discovery work",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "evidenceNote": "DeepMind's record-level team statement explicitly names this person as a contributor to the work."
+    },
+    {
+      "recordKey": "math:ame-mds-exact-certification",
+      "entity": {
+        "slug": "samuel-bevins",
+        "name": "Samuel Bevins",
+        "type": "individual"
+      },
+      "role": "co-directed the AI-assisted search and verification work and reviewed the code, proofs, and manuscript",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.05781",
+      "evidenceNote": "The author-contribution statement says Bevins and Bidav contributed equally, directed the AI systems, reviewed the code, proofs, and text, and approved the final manuscript."
+    },
+    {
+      "recordKey": "math:ame-mds-exact-certification",
+      "entity": {
+        "slug": "yunus-bidav",
+        "name": "Yunus Bidav",
+        "type": "individual"
+      },
+      "role": "co-directed the AI-assisted search and verification work and reviewed the code, proofs, and manuscript",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.05781",
+      "evidenceNote": "The author-contribution statement says Bevins and Bidav contributed equally, directed the AI systems, reviewed the code, proofs, and text, and approved the final manuscript."
+    },
+    {
+      "recordKey": "math:anstee-sali-counterexample",
+      "entity": {
+        "slug": "pei-wu",
+        "name": "Pei Wu",
+        "type": "individual"
+      },
+      "role": "reviewed, revised, and verified the AI-found counterexample",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.07646",
+      "evidenceNote": "The disclosure assigns the example to GPT-5.6 and review, revision, verification, and responsibility to the author."
+    },
+    {
+      "recordKey": "math:balanced-allocations-ef1-fpo",
+      "entity": {
+        "slug": "benjamin-cookson",
+        "name": "Benjamin Cookson",
+        "type": "individual"
+      },
+      "role": "co-directed the proof search and verified and simplified every result",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.06325",
+      "evidenceNote": "The paper assigns the systems proof generation while the authors redirected, verified, and simplified all results."
+    },
+    {
+      "recordKey": "math:balanced-allocations-ef1-fpo",
+      "entity": {
+        "slug": "nisarg-shah",
+        "name": "Nisarg Shah",
+        "type": "individual"
+      },
+      "role": "co-directed the proof search and verified and simplified every result",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.06325",
+      "evidenceNote": "The paper assigns the systems proof generation while the authors redirected, verified, and simplified all results."
+    },
+    {
+      "recordKey": "math:balanced-allocations-ef1-fpo",
+      "entity": {
+        "slug": "paritosh-verma",
+        "name": "Paritosh Verma",
+        "type": "individual"
+      },
+      "role": "co-directed the proof search and verified and simplified every result",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.06325",
+      "evidenceNote": "The paper assigns the systems proof generation while the authors redirected, verified, and simplified all results."
+    },
+    {
+      "recordKey": "math:bounded-noise-nonconvex-lower-bound",
+      "entity": {
+        "slug": "jikai-jin",
+        "name": "Jikai Jin",
+        "type": "individual"
+      },
+      "role": "selected and prompted the problem and checked, revised, and polished the AI-generated proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.09004",
+      "evidenceNote": "The disclosure assigns the proof generation to Codex and final checking, revision, and exposition to the author."
+    },
+    {
+      "recordKey": "math:combinatorial-invariance-kl-polynomials",
+      "entity": {
+        "slug": "geordie-williamson",
+        "name": "Geordie Williamson",
+        "type": "individual"
+      },
+      "role": "interpreted ML patterns and developed the new combinatorial formula",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/exploring-the-beauty-of-pure-mathematics-in-novel-ways/",
+      "evidenceNote": "DeepMind explicitly credits the Williamson collaboration with discovering the new formula."
+    },
+    {
+      "recordKey": "math:critical-sk-overlap-distribution",
+      "entity": {
+        "slug": "brice-huang",
+        "name": "Brice Huang",
+        "type": "individual"
+      },
+      "role": "co-developed the prior framework and verified and authored the model-assisted arguments",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.08752",
+      "evidenceNote": "The disclosure describes GPT-5.6 exploring consequences of the authors' prior comparison framework under their verification."
+    },
+    {
+      "recordKey": "math:critical-sk-overlap-distribution",
+      "entity": {
+        "slug": "hang-du",
+        "name": "Hang Du",
+        "type": "individual"
+      },
+      "role": "co-developed the prior framework and verified and authored the model-assisted arguments",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.08752",
+      "evidenceNote": "The disclosure describes GPT-5.6 exploring consequences of the authors' prior comparison framework under their verification."
+    },
+    {
+      "recordKey": "math:discrete-unique-continuation-simplex",
+      "entity": {
+        "slug": "linjun-li",
+        "name": "Linjun Li",
+        "type": "individual"
+      },
+      "role": "guided the discovery process and independently verified the proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.02707",
+      "evidenceNote": "The abstract explicitly describes human-guided discovery with GPT-5.6 and author verification."
+    },
+    {
+      "recordKey": "math:ehrhart-volume-equality-case",
+      "entity": {
+        "slug": "jihao-liu",
+        "name": "Jihao Liu",
+        "type": "individual"
+      },
+      "role": "supplied the strategic K-stability connection and verified and polished the AI-generated proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.01040",
+      "evidenceNote": "The paper's AI disclosure credits essential human strategic input and human verification."
+    },
+    {
+      "recordKey": "math:erdos-659-few-distances",
+      "entity": {
+        "slug": "benjamin-grayzel",
+        "name": "Benjamin Grayzel",
+        "type": "individual"
+      },
+      "role": "used Gemini 3 to eliminate the final remaining configuration and complete the solution",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.erdosproblems.com/659",
+      "evidenceNote": "The problem tracker explicitly credits Grayzel and describes his decisive contribution."
+    },
+    {
+      "recordKey": "math:erdos-728-factorial-divisibility",
+      "entity": {
+        "slug": "boris-alexeev",
+        "name": "Boris Alexeev",
+        "type": "individual"
+      },
+      "role": "used Aristotle to obtain the simplified formal proof underlying the write-up",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2601.07421",
+      "evidenceNote": "The paper explicitly traces the current formal proof to Alexeev's run."
+    },
+    {
+      "recordKey": "math:erdos-728-factorial-divisibility",
+      "entity": {
+        "slug": "kevin-barreto",
+        "name": "Kevin Barreto",
+        "type": "individual"
+      },
+      "role": "operated the AI system that produced the original proofs",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2601.07421",
+      "evidenceNote": "The paper explicitly credits Barreto with operating the system that produced the original proofs."
+    },
+    {
+      "recordKey": "math:erdos-728-factorial-divisibility",
+      "entity": {
+        "slug": "nat-sothanaphan",
+        "name": "Nat Sothanaphan",
+        "type": "individual"
+      },
+      "role": "extracted, rewrote, and manually checked the human-readable proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2601.07421",
+      "evidenceNote": "The paper explicitly says Sothanaphan translated the Lean proof and manually checked the resulting mathematics."
+    },
+    {
+      "recordKey": "math:erdos-848-density-estimate",
+      "entity": {
+        "slug": "mark-sellke",
+        "name": "Mark Sellke",
+        "type": "individual"
+      },
+      "role": "corrected, tightened, and refined the AI-suggested density estimate into a complete proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://openai.com/index/accelerating-science-gpt-5/",
+      "evidenceNote": "OpenAI explicitly credits Sawhney and Sellke with turning the model's key estimate into the proof."
+    },
+    {
+      "recordKey": "math:erdos-848-density-estimate",
+      "entity": {
+        "slug": "mehtaab-sawhney",
+        "name": "Mehtaab Sawhney",
+        "type": "individual"
+      },
+      "role": "corrected, tightened, and refined the AI-suggested density estimate into a complete proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://openai.com/index/accelerating-science-gpt-5/",
+      "evidenceNote": "OpenAI explicitly credits Sawhney and Sellke with turning the model's key estimate into the proof."
+    },
+    {
+      "recordKey": "math:erdos-unit-distance-conjecture",
+      "entity": {
+        "slug": "arul-shankar",
+        "name": "Arul Shankar",
+        "type": "individual"
+      },
+      "role": "co-produced the human-verified, simplified, and generalized proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf",
+      "evidenceNote": "The companion paper explicitly presents the named group's digested and human-verified version of the proof."
+    },
+    {
+      "recordKey": "math:erdos-unit-distance-conjecture",
+      "entity": {
+        "slug": "daniel-litt",
+        "name": "Daniel Litt",
+        "type": "individual"
+      },
+      "role": "co-produced the human-verified, simplified, and generalized proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf",
+      "evidenceNote": "The companion paper explicitly presents the named group's digested and human-verified version of the proof."
+    },
+    {
+      "recordKey": "math:erdos-unit-distance-conjecture",
+      "entity": {
+        "slug": "jacob-tsimerman",
+        "name": "Jacob Tsimerman",
+        "type": "individual"
+      },
+      "role": "co-produced the human-verified, simplified, and generalized proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf",
+      "evidenceNote": "The companion paper explicitly presents the named group's digested and human-verified version of the proof."
+    },
+    {
+      "recordKey": "math:erdos-unit-distance-conjecture",
+      "entity": {
+        "slug": "melanie-matchett-wood",
+        "name": "Melanie Matchett Wood",
+        "type": "individual"
+      },
+      "role": "co-produced the human-verified, simplified, and generalized proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf",
+      "evidenceNote": "The companion paper explicitly presents the named group's digested and human-verified version of the proof."
+    },
+    {
+      "recordKey": "math:erdos-unit-distance-conjecture",
+      "entity": {
+        "slug": "noga-alon",
+        "name": "Noga Alon",
+        "type": "individual"
+      },
+      "role": "co-produced the human-verified, simplified, and generalized proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf",
+      "evidenceNote": "The companion paper explicitly presents the named group's digested and human-verified version of the proof."
+    },
+    {
+      "recordKey": "math:erdos-unit-distance-conjecture",
+      "entity": {
+        "slug": "thomas-f-bloom",
+        "name": "Thomas F. Bloom",
+        "type": "individual"
+      },
+      "role": "co-produced the human-verified, simplified, and generalized proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf",
+      "evidenceNote": "The companion paper explicitly presents the named group's digested and human-verified version of the proof."
+    },
+    {
+      "recordKey": "math:erdos-unit-distance-conjecture",
+      "entity": {
+        "slug": "victor-wang",
+        "name": "Victor Wang",
+        "type": "individual"
+      },
+      "role": "co-produced the human-verified, simplified, and generalized proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf",
+      "evidenceNote": "The companion paper explicitly presents the named group's digested and human-verified version of the proof."
+    },
+    {
+      "recordKey": "math:erdos-unit-distance-conjecture",
+      "entity": {
+        "slug": "w-t-gowers",
+        "name": "W. T. Gowers",
+        "type": "individual"
+      },
+      "role": "co-produced the human-verified, simplified, and generalized proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf",
+      "evidenceNote": "The companion paper explicitly presents the named group's digested and human-verified version of the proof."
+    },
+    {
+      "recordKey": "math:erdos-unit-distance-conjecture",
+      "entity": {
+        "slug": "will-sawin",
+        "name": "Will Sawin",
+        "type": "individual"
+      },
+      "role": "co-produced the human-verified proof and developed a simplified stronger argument",
+      "creditEligible": true,
+      "evidenceUrl": "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-remarks.pdf",
+      "evidenceNote": "The paper credits Sawin's simplified split-prime argument and stronger explicit bound."
+    },
+    {
+      "recordKey": "math:facial-distance-patterns-planar-graphs",
+      "entity": {
+        "slug": "oren-weimann",
+        "name": "Oren Weimann",
+        "type": "individual"
+      },
+      "role": "co-verified the AI-found bound and developed its algorithmic application",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.07187",
+      "evidenceNote": "The paper assigns the core proof to GPT-5.6 and verification, derivations, application, and writing to the authors."
+    },
+    {
+      "recordKey": "math:facial-distance-patterns-planar-graphs",
+      "entity": {
+        "slug": "shay-mozes",
+        "name": "Shay Mozes",
+        "type": "individual"
+      },
+      "role": "co-verified the AI-found bound and developed its algorithmic application",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.07187",
+      "evidenceNote": "The paper assigns the core proof to GPT-5.6 and verification, derivations, application, and writing to the authors."
+    },
+    {
+      "recordKey": "math:facial-distance-patterns-planar-graphs",
+      "entity": {
+        "slug": "viktor-fredslund-hansen",
+        "name": "Viktor Fredslund-Hansen",
+        "type": "individual"
+      },
+      "role": "co-verified the AI-found bound and developed its algorithmic application",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.07187",
+      "evidenceNote": "The paper assigns the core proof to GPT-5.6 and verification, derivations, application, and writing to the authors."
+    },
+    {
+      "recordKey": "math:feige-conjecture",
+      "entity": {
+        "slug": "jiaye-wei",
+        "name": "Jiaye Wei",
+        "type": "individual"
+      },
+      "role": "co-explored the proof with AI, independently verified it, and co-wrote the manuscript",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2607.24528",
+      "evidenceNote": "The acknowledgement assigns AI a discovery and exploration role while the authors independently verified every argument and wrote the manuscript."
+    },
+    {
+      "recordKey": "math:feige-conjecture",
+      "entity": {
+        "slug": "zipei-nie",
+        "name": "Zipei Nie",
+        "type": "individual"
+      },
+      "role": "co-explored the proof with AI, independently verified it, and co-wrote the manuscript",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2607.24528",
+      "evidenceNote": "The acknowledgement assigns AI a discovery and exploration role while the authors independently verified every argument and wrote the manuscript."
+    },
+    {
+      "recordKey": "math:first-proof-hilbert-series-hooks",
+      "entity": {
+        "slug": "john-lentfer",
+        "name": "John Lentfer",
+        "type": "individual"
+      },
+      "role": "co-contributed and preregistered the unpublished problem and supplied the core mathematical trick",
+      "creditEligible": true,
+      "evidenceUrl": "https://1stproof.org/assets/docs/report.pdf",
+      "evidenceNote": "The report identifies Lentfer as a problem contributor and explicitly traces the core trick to his PhD work."
+    },
+    {
+      "recordKey": "math:first-proof-hilbert-series-hooks",
+      "entity": {
+        "slug": "sylvie-corteel",
+        "name": "Sylvie Corteel",
+        "type": "individual"
+      },
+      "role": "co-contributed and preregistered the unpublished problem and supplied human novelty context",
+      "creditEligible": true,
+      "evidenceUrl": "https://1stproof.org/assets/docs/report.pdf",
+      "evidenceNote": "The report identifies Corteel and Lentfer as the problem contributors and describes the problem as arising from their research."
+    },
+    {
+      "recordKey": "math:funsearch-cap-sets",
+      "entity": {
+        "slug": "alexander-novikov",
+        "name": "Alexander Novikov",
+        "type": "individual"
+      },
+      "role": "contributed to the cap-set discovery",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06924-6",
+      "evidenceNote": "The Nature author-contribution statement explicitly names this person as contributing to the cap-set problem."
+    },
+    {
+      "recordKey": "math:funsearch-cap-sets",
+      "entity": {
+        "slug": "alhussein-fawzi",
+        "name": "Alhussein Fawzi",
+        "type": "individual"
+      },
+      "role": "contributed to the cap-set discovery",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06924-6",
+      "evidenceNote": "The Nature author-contribution statement explicitly names this person as contributing to the cap-set problem."
+    },
+    {
+      "recordKey": "math:funsearch-cap-sets",
+      "entity": {
+        "slug": "bernardino-romera-paredes",
+        "name": "Bernardino Romera-Paredes",
+        "type": "individual"
+      },
+      "role": "contributed to the cap-set discovery",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06924-6",
+      "evidenceNote": "The Nature author-contribution statement explicitly names this person as contributing to the cap-set problem."
+    },
+    {
+      "recordKey": "math:funsearch-cap-sets",
+      "entity": {
+        "slug": "jordan-s-ellenberg",
+        "name": "Jordan S. Ellenberg",
+        "type": "individual"
+      },
+      "role": "contributed to the cap-set discovery",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06924-6",
+      "evidenceNote": "The Nature author-contribution statement explicitly names this person as contributing to the cap-set problem."
+    },
+    {
+      "recordKey": "math:funsearch-cap-sets",
+      "entity": {
+        "slug": "matej-balog",
+        "name": "Matej Balog",
+        "type": "individual"
+      },
+      "role": "contributed to the cap-set discovery",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06924-6",
+      "evidenceNote": "The Nature author-contribution statement explicitly names this person as contributing to the cap-set problem."
+    },
+    {
+      "recordKey": "math:funsearch-cap-sets",
+      "entity": {
+        "slug": "mohammadamin-barekatain",
+        "name": "Mohammadamin Barekatain",
+        "type": "individual"
+      },
+      "role": "contributed to the cap-set discovery",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06924-6",
+      "evidenceNote": "The Nature author-contribution statement explicitly names this person as contributing to the cap-set problem."
+    },
+    {
+      "recordKey": "math:funsearch-cap-sets",
+      "entity": {
+        "slug": "omar-fawzi",
+        "name": "Omar Fawzi",
+        "type": "individual"
+      },
+      "role": "contributed to the cap-set discovery",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06924-6",
+      "evidenceNote": "The Nature author-contribution statement explicitly names this person as contributing to the cap-set problem."
+    },
+    {
+      "recordKey": "math:gradient-descent-step-size",
+      "entity": {
+        "slug": "sebastien-bubeck",
+        "name": "Sébastien Bubeck",
+        "type": "individual"
+      },
+      "role": "posed the weaker theorem and independently checked the AI-proposed sharper bound",
+      "creditEligible": true,
+      "evidenceUrl": "https://openai.com/index/accelerating-science-gpt-5/",
+      "evidenceNote": "The case study explicitly says Bubeck carefully verified the sharper result by hand."
+    },
+    {
+      "recordKey": "math:grothendieck-group-scheme-counterexample",
+      "entity": {
+        "slug": "akhil-mathew",
+        "name": "Akhil Mathew",
+        "type": "individual"
+      },
+      "role": "selected the historical question, operated the AI workflow, submitted the formalization, and interpreted the result",
+      "creditEligible": true,
+      "evidenceUrl": "https://xenaproject.wordpress.com/2026/07/20/human-mathematicians-are-being-outcounterexampled/",
+      "evidenceNote": "The account explicitly describes Mathew raising the question, running the models, making the mathlib pull request, and investigating the result."
+    },
+    {
+      "recordKey": "math:grothendieck-new-bounds",
+      "entity": {
+        "slug": "adam-klivans",
+        "name": "Adam Klivans",
+        "type": "individual"
+      },
+      "role": "contributed to the long-horizon research, proof revision, and independent verification",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.11195",
+      "evidenceNote": "The case study's contribution account credits the team with strategic redirection, proof revision, and independent theorem verification."
+    },
+    {
+      "recordKey": "math:grothendieck-new-bounds",
+      "entity": {
+        "slug": "alan-li",
+        "name": "Alan Li",
+        "type": "individual"
+      },
+      "role": "co-led the long-horizon model research and human verification of every theorem",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.11195",
+      "evidenceNote": "The case study's contribution account credits the team with strategic redirection, proof revision, and independent theorem verification."
+    },
+    {
+      "recordKey": "math:grothendieck-new-bounds",
+      "entity": {
+        "slug": "anton-xue",
+        "name": "Anton Xue",
+        "type": "individual"
+      },
+      "role": "contributed to the long-horizon research, proof revision, and independent verification",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.11195",
+      "evidenceNote": "The case study's contribution account credits the team with strategic redirection, proof revision, and independent theorem verification."
+    },
+    {
+      "recordKey": "math:grothendieck-new-bounds",
+      "entity": {
+        "slug": "pravesh-k-kothari",
+        "name": "Pravesh K. Kothari",
+        "type": "individual"
+      },
+      "role": "contributed to the long-horizon research, proof revision, and independent verification",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.11195",
+      "evidenceNote": "The case study's contribution account credits the team with strategic redirection, proof revision, and independent theorem verification."
+    },
+    {
+      "recordKey": "math:grothendieck-new-bounds",
+      "entity": {
+        "slug": "raghu-meka",
+        "name": "Raghu Meka",
+        "type": "individual"
+      },
+      "role": "contributed to the long-horizon research, proof revision, and independent verification",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.11195",
+      "evidenceNote": "The case study's contribution account credits the team with strategic redirection, proof revision, and independent theorem verification."
+    },
+    {
+      "recordKey": "math:grothendieck-new-bounds",
+      "entity": {
+        "slug": "rahul-saha",
+        "name": "Rahul Saha",
+        "type": "individual"
+      },
+      "role": "co-led the long-horizon model research and human verification of every theorem",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.11195",
+      "evidenceNote": "The case study's contribution account credits the team with strategic redirection, proof revision, and independent theorem verification."
+    },
+    {
+      "recordKey": "math:grothendieck-new-bounds",
+      "entity": {
+        "slug": "swarat-chaudhuri",
+        "name": "Swarat Chaudhuri",
+        "type": "individual"
+      },
+      "role": "contributed to the long-horizon research, proof revision, and independent verification",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.11195",
+      "evidenceNote": "The case study's contribution account credits the team with strategic redirection, proof revision, and independent theorem verification."
+    },
+    {
+      "recordKey": "math:halpern-pth-order-vi-complexity",
+      "entity": {
+        "slug": "chengchang-liu",
+        "name": "Chengchang Liu",
+        "type": "individual"
+      },
+      "role": "co-shortlisted the problem and verified and simplified the model-assisted results",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.08463",
+      "evidenceNote": "The AI-usage appendix describes human problem selection, stronger-rate conjecturing, verification, and algorithm simplification."
+    },
+    {
+      "recordKey": "math:halpern-pth-order-vi-complexity",
+      "entity": {
+        "slug": "hengyu-wang",
+        "name": "Hengyu Wang",
+        "type": "individual"
+      },
+      "role": "directed the first successful run and co-verified and simplified the results",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.08463",
+      "evidenceNote": "The AI-usage appendix identifies Wang's Claude run and the authors' verification and simplification."
+    },
+    {
+      "recordKey": "math:halpern-pth-order-vi-complexity",
+      "entity": {
+        "slug": "jingzhao-zhang",
+        "name": "Jingzhao Zhang",
+        "type": "individual"
+      },
+      "role": "co-shortlisted the problem and verified and simplified the model-assisted results",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.08463",
+      "evidenceNote": "The AI-usage appendix describes human problem selection, stronger-rate conjecturing, verification, and algorithm simplification."
+    },
+    {
+      "recordKey": "math:halpern-pth-order-vi-complexity",
+      "entity": {
+        "slug": "lesi-chen",
+        "name": "Lesi Chen",
+        "type": "individual"
+      },
+      "role": "co-shortlisted the problem and verified and simplified the model-assisted results",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.08463",
+      "evidenceNote": "The AI-usage appendix describes human problem selection, stronger-rate conjecturing, verification, and algorithm simplification."
+    },
+    {
+      "recordKey": "math:halpern-pth-order-vi-complexity",
+      "entity": {
+        "slug": "xinliang-zhang",
+        "name": "Xinliang Zhang",
+        "type": "individual"
+      },
+      "role": "directed the stronger-rate run and co-verified and simplified the final result",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.08463",
+      "evidenceNote": "The AI-usage appendix identifies Zhang's GPT-5.6 run and the authors' verification and simplification."
+    },
+    {
+      "recordKey": "math:halpern-pth-order-vi-complexity",
+      "entity": {
+        "slug": "yongchao-chen",
+        "name": "Yongchao Chen",
+        "type": "individual"
+      },
+      "role": "founded the Apex workflow and co-verified the model-assisted results",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.08463",
+      "evidenceNote": "The paper identifies Chen's Apex system and the named authors' verification of the results."
+    },
+    {
+      "recordKey": "math:jacobian-counterexample-dimension-three",
+      "entity": {
+        "slug": "akhil-mathew",
+        "name": "Akhil Mathew",
+        "type": "individual"
+      },
+      "role": "suggested the target question",
+      "creditEligible": true,
+      "evidenceUrl": "https://x.com/__alpoge__/status/2079028340955197566",
+      "evidenceNote": "Alpöge's announcement explicitly thanks Mathew for asking about the Jacobian conjecture."
+    },
+    {
+      "recordKey": "math:jacobian-counterexample-dimension-three",
+      "entity": {
+        "slug": "levent-alpoge",
+        "name": "Levent Alpöge",
+        "type": "individual"
+      },
+      "role": "co-produced and publicly documented the AI counterexample",
+      "creditEligible": true,
+      "evidenceUrl": "https://github.com/deancureton/jacobian",
+      "evidenceNote": "The linked repository explicitly identifies the construction as the Levent Alpöge and Fable 5 counterexample."
+    },
+    {
+      "recordKey": "math:kawauchi-mod-four-factorization",
+      "entity": {
+        "slug": "jim-conant",
+        "name": "Jim Conant",
+        "type": "individual"
+      },
+      "role": "formulated and independently verified the AI-assisted proof and authored the manuscript",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2607.18655",
+      "evidenceNote": "The disclosure says Conant independently verified every statement, computation, and citation and bears sole responsibility."
+    },
+    {
+      "recordKey": "math:knot-signature-natural-slope",
+      "entity": {
+        "slug": "andras-juhasz",
+        "name": "András Juhász",
+        "type": "individual"
+      },
+      "role": "formulated and proved the theorem in an ML-guided collaboration",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/exploring-the-beauty-of-pure-mathematics-in-novel-ways/",
+      "evidenceNote": "DeepMind explicitly credits Juhász and Lackenby with discovering the knot-theory connection."
+    },
+    {
+      "recordKey": "math:knot-signature-natural-slope",
+      "entity": {
+        "slug": "marc-lackenby",
+        "name": "Marc Lackenby",
+        "type": "individual"
+      },
+      "role": "formulated and proved the theorem in an ML-guided collaboration",
+      "creditEligible": true,
+      "evidenceUrl": "https://deepmind.google/blog/exploring-the-beauty-of-pure-mathematics-in-novel-ways/",
+      "evidenceNote": "DeepMind explicitly credits Juhász and Lackenby with discovering the knot-theory connection."
+    },
+    {
+      "recordKey": "math:kourovka-eight-problems",
+      "entity": {
+        "slug": "daniel-morrison",
+        "name": "Daniel Morrison",
+        "type": "individual"
+      },
+      "role": "selected and formalized problems, supervised prompting, refined proofs, and sought expert review",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2607.17477",
+      "evidenceNote": "The methodology appendix explicitly assigns these workflow responsibilities collectively to the named authors."
+    },
+    {
+      "recordKey": "math:kourovka-eight-problems",
+      "entity": {
+        "slug": "elias-judin",
+        "name": "Elias Judin",
+        "type": "individual"
+      },
+      "role": "selected and formalized problems, supervised prompting, refined proofs, and sought expert review",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2607.17477",
+      "evidenceNote": "The methodology appendix explicitly assigns these workflow responsibilities collectively to the named authors."
+    },
+    {
+      "recordKey": "math:kourovka-eight-problems",
+      "entity": {
+        "slug": "pietro-monticone",
+        "name": "Pietro Monticone",
+        "type": "individual"
+      },
+      "role": "selected and formalized problems, supervised prompting, refined proofs, and sought expert review",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2607.17477",
+      "evidenceNote": "The methodology appendix explicitly assigns these workflow responsibilities collectively to the named authors."
+    },
+    {
+      "recordKey": "math:kourovka-eight-problems",
+      "entity": {
+        "slug": "wouter-van-doorn",
+        "name": "Wouter van Doorn",
+        "type": "individual"
+      },
+      "role": "selected and formalized problems, supervised prompting, refined proofs, and sought expert review",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2607.17477",
+      "evidenceNote": "The methodology appendix explicitly assigns these workflow responsibilities collectively to the named authors."
+    },
+    {
+      "recordKey": "math:large-width-ehrhart-real-rootedness",
+      "entity": {
+        "slug": "benjamin-nill",
+        "name": "Benjamin Nill",
+        "type": "individual"
+      },
+      "role": "edited the AI-generated draft and took responsibility for the final mathematical paper",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.03635",
+      "evidenceNote": "The acknowledgement says ChatGPT found the proofs and wrote a first draft while Nill is solely responsible for the final version."
+    },
+    {
+      "recordKey": "math:maxwell-point-charge-counterexample",
+      "entity": {
+        "slug": "gavin-ball",
+        "name": "Gavin Ball",
+        "type": "individual"
+      },
+      "role": "co-verified the AI-suggested construction and co-wrote the proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2607.27197",
+      "evidenceNote": "The tool disclosure says the authors verified the mathematical details and wrote the argument in their own words."
+    },
+    {
+      "recordKey": "math:maxwell-point-charge-counterexample",
+      "entity": {
+        "slug": "matthew-d-kvalheim",
+        "name": "Matthew D. Kvalheim",
+        "type": "individual"
+      },
+      "role": "co-verified the AI-suggested construction and co-wrote the proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2607.27197",
+      "evidenceNote": "The tool disclosure says the authors verified the mathematical details and wrote the argument in their own words."
+    },
+    {
+      "recordKey": "math:maxwell-point-charge-counterexample",
+      "entity": {
+        "slug": "philip-arathoon",
+        "name": "Philip Arathoon",
+        "type": "individual"
+      },
+      "role": "co-verified the AI-suggested construction and co-wrote the proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2607.27197",
+      "evidenceNote": "The tool disclosure says the authors verified the mathematical details and wrote the argument in their own words."
+    },
+    {
+      "recordKey": "math:multi-agent-quantum-ldpc-codes",
+      "entity": {
+        "slug": "dongheng-qian",
+        "name": "Dongheng Qian",
+        "type": "individual"
+      },
+      "role": "co-designed the multi-agent search, evaluator, validation, and report",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.08996",
+      "evidenceNote": "The paper credits the authors with the framework, search space, evaluation, validation, and reporting around the agent-generated codes."
+    },
+    {
+      "recordKey": "math:multi-agent-quantum-ldpc-codes",
+      "entity": {
+        "slug": "tianyi-li",
+        "name": "Tianyi Li",
+        "type": "individual"
+      },
+      "role": "co-designed the multi-agent search, evaluator, validation, and report",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.08996",
+      "evidenceNote": "The paper credits the authors with the framework, search space, evaluation, validation, and reporting around the agent-generated codes."
+    },
+    {
+      "recordKey": "math:multicolor-odd-cycle-ramsey",
+      "entity": {
+        "slug": "raphael-steiner",
+        "name": "Raphael Steiner",
+        "type": "individual"
+      },
+      "role": "edited and rewrote the AI-generated draft and took responsibility for the proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.02537",
+      "evidenceNote": "The AI disclosure says Steiner edited and rewrote the draft and takes responsibility for correctness while disclaiming contribution to the proof ideas."
+    },
+    {
+      "recordKey": "math:nesterov-stability",
+      "entity": {
+        "slug": "ernest-ryu",
+        "name": "Ernest Ryu",
+        "type": "individual"
+      },
+      "role": "evaluated AI proposals, developed the rigorous proof, and wrote the paper",
+      "creditEligible": true,
+      "evidenceUrl": "https://openai.com/index/gpt-5-mathematical-discovery/",
+      "evidenceNote": "The case study says Ryu discarded flawed suggestions, developed the useful restructuring idea into a rigorous proof, and wrote the paper himself."
+    },
+    {
+      "recordKey": "math:nonjoin-extremal-graphs-counterexample",
+      "entity": {
+        "slug": "chuandong-xu",
+        "name": "Chuandong Xu",
+        "type": "individual"
+      },
+      "role": "supplied the conjectures and references and checked and refined the model-developed proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.02115",
+      "evidenceNote": "The paper records the Codex discovery while assigning final checking and responsibility to the author."
+    },
+    {
+      "recordKey": "math:parallel-chip-firing-period-two",
+      "entity": {
+        "slug": "daniel-wang",
+        "name": "Daniel Wang",
+        "type": "individual"
+      },
+      "role": "co-verified and prepared the AI-found proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.04153",
+      "evidenceNote": "The paper states that GPT-5.6 supplied the proof and the authors verified and prepared it."
+    },
+    {
+      "recordKey": "math:parallel-chip-firing-period-two",
+      "entity": {
+        "slug": "nathan-lannan",
+        "name": "Nathan Lannan",
+        "type": "individual"
+      },
+      "role": "co-verified and prepared the AI-found proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.04153",
+      "evidenceNote": "The paper states that GPT-5.6 supplied the proof and the authors verified and prepared it."
+    },
+    {
+      "recordKey": "math:pessimal-elections-lower-bound",
+      "entity": {
+        "slug": "kangning-wang",
+        "name": "Kangning Wang",
+        "type": "individual"
+      },
+      "role": "co-supplied the target and developed, verified, and wrote the streamlined proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.06872",
+      "evidenceNote": "The paper assigns initial proofs to GPT-5.6 and the simplification, verification, and exposition to the authors."
+    },
+    {
+      "recordKey": "math:pessimal-elections-lower-bound",
+      "entity": {
+        "slug": "moses-charikar",
+        "name": "Moses Charikar",
+        "type": "individual"
+      },
+      "role": "co-supplied the target and developed, verified, and wrote the streamlined proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.06872",
+      "evidenceNote": "The paper assigns initial proofs to GPT-5.6 and the simplification, verification, and exposition to the authors."
+    },
+    {
+      "recordKey": "math:pessimal-elections-lower-bound",
+      "entity": {
+        "slug": "prasanna-ramakrishnan",
+        "name": "Prasanna Ramakrishnan",
+        "type": "individual"
+      },
+      "role": "co-supplied the target and developed, verified, and wrote the streamlined proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.06872",
+      "evidenceNote": "The paper assigns initial proofs to GPT-5.6 and the simplification, verification, and exposition to the authors."
+    },
+    {
+      "recordKey": "math:planar-spin-systems-approximation",
+      "entity": {
+        "slug": "heng-guo",
+        "name": "Heng Guo",
+        "type": "individual"
+      },
+      "role": "co-simplified, verified, and wrote the AI-originated proofs",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.06172",
+      "evidenceNote": "The disclosure assigns the proof ideas to GPT-5.6 and final simplification, writing, and responsibility to the authors."
+    },
+    {
+      "recordKey": "math:planar-spin-systems-approximation",
+      "entity": {
+        "slug": "xinyuan-zhang",
+        "name": "Xinyuan Zhang",
+        "type": "individual"
+      },
+      "role": "co-simplified, verified, and wrote the AI-originated proofs",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.06172",
+      "evidenceNote": "The disclosure assigns the proof ideas to GPT-5.6 and final simplification, writing, and responsibility to the authors."
+    },
+    {
+      "recordKey": "math:qrom-many-round-key-agreement-impossibility",
+      "entity": {
+        "slug": "longcheng-li",
+        "name": "Longcheng Li",
+        "type": "individual"
+      },
+      "role": "co-verified, simplified, refined, and wrote the final AI-discovered proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.03824",
+      "evidenceNote": "The paper assigns the initial proof to GPT-5.6 and final responsibility and writing to all four authors."
+    },
+    {
+      "recordKey": "math:qrom-many-round-key-agreement-impossibility",
+      "entity": {
+        "slug": "qian-li",
+        "name": "Qian Li",
+        "type": "individual"
+      },
+      "role": "co-verified, simplified, refined, and wrote the final AI-discovered proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.03824",
+      "evidenceNote": "The paper assigns the initial proof to GPT-5.6 and final responsibility and writing to all four authors."
+    },
+    {
+      "recordKey": "math:qrom-many-round-key-agreement-impossibility",
+      "entity": {
+        "slug": "qipeng-liu",
+        "name": "Qipeng Liu",
+        "type": "individual"
+      },
+      "role": "co-verified, simplified, refined, and wrote the final AI-discovered proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.03824",
+      "evidenceNote": "The paper assigns the initial proof to GPT-5.6 and final responsibility and writing to all four authors."
+    },
+    {
+      "recordKey": "math:qrom-many-round-key-agreement-impossibility",
+      "entity": {
+        "slug": "xingjian-li",
+        "name": "Xingjian Li",
+        "type": "individual"
+      },
+      "role": "co-verified, simplified, refined, and wrote the final AI-discovered proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.03824",
+      "evidenceNote": "The paper assigns the initial proof to GPT-5.6 and final responsibility and writing to all four authors."
+    },
+    {
+      "recordKey": "math:row-pathwidth-complete-binary-trees",
+      "entity": {
+        "slug": "jedrzej-hodor",
+        "name": "Jędrzej Hodor",
+        "type": "individual"
+      },
+      "role": "co-verified the AI-found proof and accepted responsibility",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.09495",
+      "evidenceNote": "The paper assigns the proof to GPT-5.6 and verification and responsibility to both authors."
+    },
+    {
+      "recordKey": "math:row-pathwidth-complete-binary-trees",
+      "entity": {
+        "slug": "piotr-micek",
+        "name": "Piotr Micek",
+        "type": "individual"
+      },
+      "role": "co-verified the AI-found proof and accepted responsibility",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.09495",
+      "evidenceNote": "The paper assigns the proof to GPT-5.6 and verification and responsibility to both authors."
+    },
+    {
+      "recordKey": "math:schubitopes-not-ehrhart-positive",
+      "entity": {
+        "slug": "avery-st-dizier",
+        "name": "Avery St. Dizier",
+        "type": "individual"
+      },
+      "role": "co-directed the AI search and checked and prepared the counterexample",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.00377",
+      "evidenceNote": "The paper describes the authors' prompted model search, computational validation, and preparation of the explicit counterexample."
+    },
+    {
+      "recordKey": "math:schubitopes-not-ehrhart-positive",
+      "entity": {
+        "slug": "yupeng-li",
+        "name": "Yupeng Li",
+        "type": "individual"
+      },
+      "role": "co-directed the AI search and checked and prepared the counterexample",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.00377",
+      "evidenceNote": "The paper describes the authors' prompted model search, computational validation, and preparation of the explicit counterexample."
+    },
+    {
+      "recordKey": "math:single-neuron-fourier-alignment-counterexample",
+      "entity": {
+        "slug": "gautam-neelakantan-memana",
+        "name": "Gautam Neelakantan Memana",
+        "type": "individual"
+      },
+      "role": "developed the base counterexample and reviewed and edited the AI-assisted strengthenings",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.04451",
+      "evidenceNote": "The paper separates the human base counterexample from the appendices prepared with GPT-5.6."
+    },
+    {
+      "recordKey": "math:sparse-lattice-eigenfunctions",
+      "entity": {
+        "slug": "yunlei-wang",
+        "name": "Yunlei Wang",
+        "type": "individual"
+      },
+      "role": "guided the model research rounds and independently verified every argument and citation",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.01673",
+      "evidenceNote": "The abstract and disclosure state that the Codex-generated proofs were checked by the author."
+    },
+    {
+      "recordKey": "math:stepsize-acceleration-lower-bound",
+      "entity": {
+        "slug": "jianhao-ma",
+        "name": "Jianhao Ma",
+        "type": "individual"
+      },
+      "role": "co-set the target and strategy and substantially reviewed, verified, and revised the proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.10418",
+      "evidenceNote": "The disclosure distinguishes the authors' target and resisting-oracle strategy from the model proof and records substantial human review."
+    },
+    {
+      "recordKey": "math:stepsize-acceleration-lower-bound",
+      "entity": {
+        "slug": "yuxin-chen",
+        "name": "Yuxin Chen",
+        "type": "individual"
+      },
+      "role": "co-set the target and strategy and substantially reviewed, verified, and revised the proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.10418",
+      "evidenceNote": "The disclosure distinguishes the authors' target and resisting-oracle strategy from the model proof and records substantial human review."
+    },
+    {
+      "recordKey": "math:three-agent-balanced-fair-division",
+      "entity": {
+        "slug": "max-dupre-la-tour",
+        "name": "Max Dupré la Tour",
+        "type": "individual"
+      },
+      "role": "verified and refined the AI-generated proofs and authored the paper",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.09437",
+      "evidenceNote": "The disclosure states that GPT-5.6 produced most proofs and the author verified and refined them."
+    },
+    {
+      "recordKey": "math:two-terminal-reliability-fpras",
+      "entity": {
+        "slug": "heng-guo",
+        "name": "Heng Guo",
+        "type": "individual"
+      },
+      "role": "co-selected the problem and co-verified, improved, and wrote the resulting proofs",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.02523",
+      "evidenceNote": "The disclosure assigns the key idea to GPT-5.6 and the final verification, improvement, and proof writing to the authors."
+    },
+    {
+      "recordKey": "math:two-terminal-reliability-fpras",
+      "entity": {
+        "slug": "weiming-feng",
+        "name": "Weiming Feng",
+        "type": "individual"
+      },
+      "role": "co-verified and simplified the AI-originated algorithm and co-wrote the proofs",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.02523",
+      "evidenceNote": "The disclosure assigns the key idea to GPT-5.6 and the final verification, improvement, and proof writing to the authors."
+    },
+    {
+      "recordKey": "math:two-terminal-reliability-fpras",
+      "entity": {
+        "slug": "yucheng-fu",
+        "name": "Yucheng Fu",
+        "type": "individual"
+      },
+      "role": "prompted the successful run and co-verified and simplified the resulting algorithm",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.02523",
+      "evidenceNote": "The disclosure identifies Fu's run and assigns final verification, improvement, and proof writing to the authors."
+    },
+    {
+      "recordKey": "science:ARC-2024-006",
+      "entity": {
+        "slug": "akihisa-sakurai",
+        "name": "Akihisa Sakurai",
+        "type": "individual"
+      },
+      "role": "designed and analyzed the geoglyph research",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/",
+      "evidenceNote": "The paper contribution statement explicitly assigns research design and analysis to Sakurai."
+    },
+    {
+      "recordKey": "science:ARC-2024-006",
+      "entity": {
+        "slug": "conrad-m-albrecht",
+        "name": "Conrad M. Albrecht",
+        "type": "individual"
+      },
+      "role": "designed, performed, and analyzed the geoglyph research",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/",
+      "evidenceNote": "The paper contribution statement explicitly assigns research design, performance, and analysis to Albrecht."
+    },
+    {
+      "recordKey": "science:ARC-2024-006",
+      "entity": {
+        "slug": "german-aerospace-center",
+        "name": "German Aerospace Center",
+        "type": "organization"
+      },
+      "role": "contributed research design, execution, and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/",
+      "evidenceNote": "The contribution statement and affiliation connect Albrecht's material research roles to the German Aerospace Center."
+    },
+    {
+      "recordKey": "science:ARC-2024-006",
+      "entity": {
+        "slug": "ibm-thomas-j-watson-research-center",
+        "name": "IBM Thomas J. Watson Research Center",
+        "type": "organization"
+      },
+      "role": "contributed research design, execution, and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/",
+      "evidenceNote": "The contribution statement and affiliations connect material research roles to IBM researchers Hamann and Freitag."
+    },
+    {
+      "recordKey": "science:ARC-2024-006",
+      "entity": {
+        "slug": "masato-sakai",
+        "name": "Masato Sakai",
+        "type": "individual"
+      },
+      "role": "designed, performed, and analyzed the geoglyph research",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/",
+      "evidenceNote": "The paper contribution statement explicitly assigns research design, performance, and analysis to Sakai."
+    },
+    {
+      "recordKey": "science:ARC-2024-006",
+      "entity": {
+        "slug": "siyuan-lu",
+        "name": "Siyuan Lu",
+        "type": "individual"
+      },
+      "role": "designed, performed, and analyzed the geoglyph research",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/",
+      "evidenceNote": "The paper contribution statement explicitly assigns research design, performance, and analysis to Lu."
+    },
+    {
+      "recordKey": "science:ARC-2024-006",
+      "entity": {
+        "slug": "universite-paris-1-pantheon-sorbonne",
+        "name": "Université Paris 1 Panthéon-Sorbonne",
+        "type": "organization"
+      },
+      "role": "contributed archaeological research and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/",
+      "evidenceNote": "The contribution statement and affiliation identify a Panthéon-Sorbonne researcher who performed and analyzed the research."
+    },
+    {
+      "recordKey": "science:ARC-2024-006",
+      "entity": {
+        "slug": "yamagata-university",
+        "name": "Yamagata University",
+        "type": "organization"
+      },
+      "role": "contributed research design, execution, and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11459208/",
+      "evidenceNote": "The contribution statement and affiliations connect central material roles to Yamagata University researchers."
+    },
+    {
+      "recordKey": "science:AST-2017-001",
+      "entity": {
+        "slug": "andrew-vanderburg",
+        "name": "Andrew Vanderburg",
+        "type": "individual"
+      },
+      "role": "co-trained the network and performed astronomical interpretation and validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://science.nasa.gov/universe/exoplanets/discovery-of-eight-planets-makes-alien-system-the-first-to-tie-with-our-solar-system/",
+      "evidenceNote": "NASA explicitly attributes model training, target searching, and candidate interpretation to Shallue and Vanderburg."
+    },
+    {
+      "recordKey": "science:AST-2017-001",
+      "entity": {
+        "slug": "christopher-j-shallue",
+        "name": "Christopher J. Shallue",
+        "type": "individual"
+      },
+      "role": "proposed the neural-network search and co-trained and ran the model",
+      "creditEligible": true,
+      "evidenceUrl": "https://science.nasa.gov/universe/exoplanets/discovery-of-eight-planets-makes-alien-system-the-first-to-tie-with-our-solar-system/",
+      "evidenceNote": "NASA explicitly attributes the neural-network idea and the Kepler search work to Shallue and Vanderburg."
+    },
+    {
+      "recordKey": "science:AST-2017-001",
+      "entity": {
+        "slug": "google-ai",
+        "name": "Google AI",
+        "type": "organization"
+      },
+      "role": "developed the neural-network approach used to search archival Kepler data",
+      "creditEligible": true,
+      "evidenceUrl": "https://science.nasa.gov/universe/exoplanets/discovery-of-eight-planets-makes-alien-system-the-first-to-tie-with-our-solar-system/",
+      "evidenceNote": "NASA identifies Shallue as a Google AI researcher and credits his model idea and engineering."
+    },
+    {
+      "recordKey": "science:AST-2017-001",
+      "entity": {
+        "slug": "university-of-texas-at-austin",
+        "name": "University of Texas at Austin",
+        "type": "organization"
+      },
+      "role": "provided the astronomy and candidate-validation contribution",
+      "creditEligible": true,
+      "evidenceUrl": "https://science.nasa.gov/universe/exoplanets/discovery-of-eight-planets-makes-alien-system-the-first-to-tie-with-our-solar-system/",
+      "evidenceNote": "NASA identifies Vanderburg as a UT Austin astronomer and credits his discovery and interpretation work."
+    },
+    {
+      "recordKey": "science:AST-2018-002",
+      "entity": {
+        "slug": "breakthrough-listen-uc-berkeley",
+        "name": "Breakthrough Listen / University of California, Berkeley",
+        "type": "organization"
+      },
+      "role": "developed and applied the machine-learning burst search",
+      "creditEligible": true,
+      "evidenceUrl": "https://news.berkeley.edu/2018/09/10/ai-helps-track-down-mysterious-cosmic-radio-bursts/",
+      "evidenceNote": "UC Berkeley attributes the conventional and machine-learning analyses to Breakthrough Listen researchers at Berkeley."
+    },
+    {
+      "recordKey": "science:AST-2018-002",
+      "entity": {
+        "slug": "vishal-gajjar",
+        "name": "Vishal Gajjar",
+        "type": "individual"
+      },
+      "role": "led the conventional search whose detections trained the neural network",
+      "creditEligible": true,
+      "evidenceUrl": "https://news.berkeley.edu/2018/09/10/ai-helps-track-down-mysterious-cosmic-radio-bursts/",
+      "evidenceNote": "UC Berkeley says the neural network learned from bursts found by the classical search used by Gajjar and collaborators."
+    },
+    {
+      "recordKey": "science:AST-2018-002",
+      "entity": {
+        "slug": "yunfan-gerry-zhang",
+        "name": "Yunfan Gerry Zhang",
+        "type": "individual"
+      },
+      "role": "developed the machine-learning search and found 72 previously missed bursts",
+      "creditEligible": true,
+      "evidenceUrl": "https://news.berkeley.edu/2018/09/10/ai-helps-track-down-mysterious-cosmic-radio-bursts/",
+      "evidenceNote": "UC Berkeley explicitly says Zhang developed the algorithm and reanalyzed the data to find the additional bursts."
+    },
+    {
+      "recordKey": "science:AST-2024-003",
+      "entity": {
+        "slug": "adam-a-miller",
+        "name": "Adam A. Miller",
+        "type": "individual"
+      },
+      "role": "led the work and co-led BTSbot technology development",
+      "creditEligible": true,
+      "evidenceUrl": "https://news.northwestern.edu/stories/2023/10/first-supernova-detected-confirmed-classified-and-shared-by-ai",
+      "evidenceNote": "Northwestern explicitly says Miller led the work and co-led the technology development."
+    },
+    {
+      "recordKey": "science:AST-2024-003",
+      "entity": {
+        "slug": "california-institute-of-technology",
+        "name": "California Institute of Technology",
+        "type": "organization"
+      },
+      "role": "developed classification and integration components for the automated workflow",
+      "creditEligible": true,
+      "evidenceUrl": "https://news.northwestern.edu/stories/2023/10/first-supernova-detected-confirmed-classified-and-shared-by-ai",
+      "evidenceNote": "Northwestern credits Caltech researchers with SNIascore, BTSbot contributions, and the automated handoff integration."
+    },
+    {
+      "recordKey": "science:AST-2024-003",
+      "entity": {
+        "slug": "christoffer-fremling",
+        "name": "Christoffer Fremling",
+        "type": "individual"
+      },
+      "role": "developed SNIascore and contributed to BTSbot",
+      "creditEligible": true,
+      "evidenceUrl": "https://news.northwestern.edu/stories/2023/10/first-supernova-detected-confirmed-classified-and-shared-by-ai",
+      "evidenceNote": "Northwestern explicitly attributes SNIascore development and a BTSbot contribution to Fremling."
+    },
+    {
+      "recordKey": "science:AST-2024-003",
+      "entity": {
+        "slug": "nabeel-rehemtulla",
+        "name": "Nabeel Rehemtulla",
+        "type": "individual"
+      },
+      "role": "co-led development and trained BTSbot on historical images",
+      "creditEligible": true,
+      "evidenceUrl": "https://news.northwestern.edu/stories/2023/10/first-supernova-detected-confirmed-classified-and-shared-by-ai",
+      "evidenceNote": "Northwestern credits Rehemtulla with co-leading development and training BTSbot on more than 1.4 million images."
+    },
+    {
+      "recordKey": "science:AST-2024-003",
+      "entity": {
+        "slug": "northwestern-university",
+        "name": "Northwestern University",
+        "type": "organization"
+      },
+      "role": "led BTSbot development and training",
+      "creditEligible": true,
+      "evidenceUrl": "https://news.northwestern.edu/stories/2023/10/first-supernova-detected-confirmed-classified-and-shared-by-ai",
+      "evidenceNote": "Northwestern identifies its researchers Miller and Rehemtulla as the work and technology leads."
+    },
+    {
+      "recordKey": "science:AST-2024-003",
+      "entity": {
+        "slug": "theophile-jegou-du-laz",
+        "name": "Theophile Jegou du Laz",
+        "type": "individual"
+      },
+      "role": "led the database integration and automated telescope handoff",
+      "creditEligible": true,
+      "evidenceUrl": "https://news.northwestern.edu/stories/2023/10/first-supernova-detected-confirmed-classified-and-shared-by-ai",
+      "evidenceNote": "Northwestern credits Jegou du Laz with the ZTF integration and BTSbot-to-SED Machine handoff."
+    },
+    {
+      "recordKey": "science:BIO-2020-011",
+      "entity": {
+        "slug": "broad-institute-of-mit-and-harvard",
+        "name": "Broad Institute of MIT and Harvard",
+        "type": "organization"
+      },
+      "role": "contributed model, experimental, and genomic research",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/",
+      "evidenceNote": "The contribution statement and affiliations connect material computational and experimental roles to Broad Institute researchers."
+    },
+    {
+      "recordKey": "science:BIO-2020-011",
+      "entity": {
+        "slug": "harvard-university",
+        "name": "Harvard University",
+        "type": "organization"
+      },
+      "role": "contributed mechanistic research and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/",
+      "evidenceNote": "The contribution statement and affiliations connect material mechanism and supervision roles to Harvard researchers."
+    },
+    {
+      "recordKey": "science:BIO-2020-011",
+      "entity": {
+        "slug": "james-j-collins",
+        "name": "James J. Collins",
+        "type": "individual"
+      },
+      "role": "co-conceived, wrote, funded, and supervised the antibiotic-discovery study",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/",
+      "evidenceNote": "The contribution statement explicitly assigns Collins conception, writing, funding, and supervision."
+    },
+    {
+      "recordKey": "science:BIO-2020-011",
+      "entity": {
+        "slug": "jonathan-m-stokes",
+        "name": "Jonathan M. Stokes",
+        "type": "individual"
+      },
+      "role": "co-conceived the study and led model, mechanism, representation, writing, and funding work",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/",
+      "evidenceNote": "The contribution statement assigns Stokes central roles spanning conception, model training, experiments, data representation, writing, and funding."
+    },
+    {
+      "recordKey": "science:BIO-2020-011",
+      "entity": {
+        "slug": "massachusetts-institute-of-technology",
+        "name": "Massachusetts Institute of Technology",
+        "type": "organization"
+      },
+      "role": "led model development and interdisciplinary antibiotic-discovery research",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/",
+      "evidenceNote": "The contribution statement and affiliations connect central conception, model, experimental, and supervision roles to MIT researchers."
+    },
+    {
+      "recordKey": "science:BIO-2020-011",
+      "entity": {
+        "slug": "mcmaster-university",
+        "name": "McMaster University",
+        "type": "organization"
+      },
+      "role": "contributed mouse-model research, funding, and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/",
+      "evidenceNote": "The contribution statement and affiliations connect material experimental and supervision roles to McMaster researchers."
+    },
+    {
+      "recordKey": "science:BIO-2020-011",
+      "entity": {
+        "slug": "regina-barzilay",
+        "name": "Regina Barzilay",
+        "type": "individual"
+      },
+      "role": "co-conceived, wrote, funded, and supervised the machine-learning study",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/",
+      "evidenceNote": "The contribution statement explicitly assigns Barzilay conception, writing, funding, and supervision."
+    },
+    {
+      "recordKey": "science:BIO-2020-011",
+      "entity": {
+        "slug": "tommi-s-jaakkola",
+        "name": "Tommi S. Jaakkola",
+        "type": "individual"
+      },
+      "role": "co-conceived, funded, and supervised the machine-learning study",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178/",
+      "evidenceNote": "The contribution statement explicitly assigns Jaakkola conception, funding, and supervision."
+    },
+    {
+      "recordKey": "science:BIO-2023-012",
+      "entity": {
+        "slug": "broad-institute-of-mit-and-harvard",
+        "name": "Broad Institute of MIT and Harvard",
+        "type": "organization"
+      },
+      "role": "contributed model development and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41589-023-01349-8",
+      "evidenceNote": "The contribution statement and affiliations connect material machine-learning roles to Broad Institute researchers."
+    },
+    {
+      "recordKey": "science:BIO-2023-012",
+      "entity": {
+        "slug": "denise-b-catacutan",
+        "name": "Denise B. Catacutan",
+        "type": "individual"
+      },
+      "role": "performed mechanistic investigations",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41589-023-01349-8",
+      "evidenceNote": "The contribution statement explicitly assigns mechanistic investigation to Catacutan."
+    },
+    {
+      "recordKey": "science:BIO-2023-012",
+      "entity": {
+        "slug": "gary-liu",
+        "name": "Gary Liu",
+        "type": "individual"
+      },
+      "role": "performed model building and training",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41589-023-01349-8",
+      "evidenceNote": "The contribution statement explicitly assigns model building and training to Liu with Stokes, Swanson, and Jin."
+    },
+    {
+      "recordKey": "science:BIO-2023-012",
+      "entity": {
+        "slug": "harvard-university",
+        "name": "Harvard University",
+        "type": "organization"
+      },
+      "role": "contributed experimental research and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41589-023-01349-8",
+      "evidenceNote": "The contribution statement and affiliations connect material experimental and supervision roles to Harvard researchers."
+    },
+    {
+      "recordKey": "science:BIO-2023-012",
+      "entity": {
+        "slug": "james-j-collins",
+        "name": "James J. Collins",
+        "type": "individual"
+      },
+      "role": "co-conceived, wrote, and supervised the study",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41589-023-01349-8",
+      "evidenceNote": "The contribution statement explicitly assigns Collins conception, writing, and supervision."
+    },
+    {
+      "recordKey": "science:BIO-2023-012",
+      "entity": {
+        "slug": "jonathan-m-stokes",
+        "name": "Jonathan M. Stokes",
+        "type": "individual"
+      },
+      "role": "co-conceived the study and led model, mechanism, activity-spectrum, writing, and supervision work",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41589-023-01349-8",
+      "evidenceNote": "The contribution statement assigns Stokes central roles across conception, model training, experiments, writing, and supervision."
+    },
+    {
+      "recordKey": "science:BIO-2023-012",
+      "entity": {
+        "slug": "massachusetts-institute-of-technology",
+        "name": "Massachusetts Institute of Technology",
+        "type": "organization"
+      },
+      "role": "led model development and interdisciplinary antibiotic-discovery research",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41589-023-01349-8",
+      "evidenceNote": "The contribution statement and affiliations connect central model, conception, writing, and supervision roles to MIT researchers."
+    },
+    {
+      "recordKey": "science:BIO-2023-012",
+      "entity": {
+        "slug": "mcmaster-university",
+        "name": "McMaster University",
+        "type": "organization"
+      },
+      "role": "contributed mechanistic, activity-spectrum, animal-model, synthesis, and supervision work",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41589-023-01349-8",
+      "evidenceNote": "The contribution statement and affiliations connect multiple material experimental and supervision roles to McMaster researchers."
+    },
+    {
+      "recordKey": "science:BIO-2023-013",
+      "entity": {
+        "slug": "broad-institute-of-mit-and-harvard",
+        "name": "Broad Institute of MIT and Harvard",
+        "type": "organization"
+      },
+      "role": "contributed model, screening, genomic, and interpretation work",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06887-8",
+      "evidenceNote": "The contribution statement and affiliations connect material computational and experimental roles to Broad Institute researchers."
+    },
+    {
+      "recordKey": "science:BIO-2023-013",
+      "entity": {
+        "slug": "erica-j-zheng",
+        "name": "Erica J. Zheng",
+        "type": "individual"
+      },
+      "role": "performed screening experiments and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06887-8",
+      "evidenceNote": "The contribution statement explicitly assigns screening experiments and analysis to Zheng, Omori, and Li."
+    },
+    {
+      "recordKey": "science:BIO-2023-013",
+      "entity": {
+        "slug": "felix-wong",
+        "name": "Felix Wong",
+        "type": "individual"
+      },
+      "role": "conceived the research and designed and directed all models, experiments, and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06887-8",
+      "evidenceNote": "The contribution statement assigns Wong conception, all model and experiment design, performance or direction, analysis, writing, and supervision."
+    },
+    {
+      "recordKey": "science:BIO-2023-013",
+      "entity": {
+        "slug": "harvard-university",
+        "name": "Harvard University",
+        "type": "organization"
+      },
+      "role": "contributed screening, animal-model, and interpretation work",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06887-8",
+      "evidenceNote": "The contribution statement and affiliations connect material experimental and interpretation roles to Harvard researchers."
+    },
+    {
+      "recordKey": "science:BIO-2023-013",
+      "entity": {
+        "slug": "integrated-biosciences",
+        "name": "Integrated Biosciences",
+        "type": "organization"
+      },
+      "role": "contributed screening, chemical testing, and interpretation work",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06887-8",
+      "evidenceNote": "The contribution statement and affiliations connect material experimental and interpretation roles to Integrated Biosciences researchers."
+    },
+    {
+      "recordKey": "science:BIO-2023-013",
+      "entity": {
+        "slug": "james-j-collins",
+        "name": "James J. Collins",
+        "type": "individual"
+      },
+      "role": "supervised the explainable antibiotic-discovery research",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06887-8",
+      "evidenceNote": "The contribution statement explicitly assigns research supervision to Collins."
+    },
+    {
+      "recordKey": "science:BIO-2023-013",
+      "entity": {
+        "slug": "leibniz-institute-of-polymer-research-max-bergmann-center-of-biomaterials",
+        "name": "Leibniz Institute of Polymer Research / Max Bergmann Center of Biomaterials",
+        "type": "organization"
+      },
+      "role": "contributed cellular-physiology experiments and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06887-8",
+      "evidenceNote": "The contribution statement and affiliations connect material cellular-physiology roles to the Leibniz and Max Bergmann research group."
+    },
+    {
+      "recordKey": "science:BIO-2023-013",
+      "entity": {
+        "slug": "massachusetts-institute-of-technology",
+        "name": "Massachusetts Institute of Technology",
+        "type": "organization"
+      },
+      "role": "led the model design and interdisciplinary antibiotic-discovery research",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06887-8",
+      "evidenceNote": "The contribution statement and affiliations connect central conception, model, analysis, and supervision roles to MIT researchers."
+    },
+    {
+      "recordKey": "science:BIO-2023-013",
+      "entity": {
+        "slug": "mcmaster-university",
+        "name": "McMaster University",
+        "type": "organization"
+      },
+      "role": "contributed antibiotic interpretation and experimental expertise",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06887-8",
+      "evidenceNote": "The contribution statement and affiliations connect material interpretation roles to McMaster researchers."
+    },
+    {
+      "recordKey": "science:BIO-2023-013",
+      "entity": {
+        "slug": "wengong-jin",
+        "name": "Wengong Jin",
+        "type": "individual"
+      },
+      "role": "developed the MCTS rationale-extraction algorithm and contributed analysis and interpretation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06887-8",
+      "evidenceNote": "The contribution statement explicitly assigns the MCTS algorithm plus data analysis and interpretation to Jin."
+    },
+    {
+      "recordKey": "science:BIO-2023-014",
+      "entity": {
+        "slug": "broad-institute-of-mit-and-harvard",
+        "name": "Broad Institute of MIT and Harvard",
+        "type": "organization"
+      },
+      "role": "contributed model, experimental, and analysis work",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s43587-023-00415-z",
+      "evidenceNote": "The contribution statement and affiliations connect material model and experimental roles to Broad Institute researchers."
+    },
+    {
+      "recordKey": "science:BIO-2023-014",
+      "entity": {
+        "slug": "felix-wong",
+        "name": "Felix Wong",
+        "type": "individual"
+      },
+      "role": "conceived the research and designed models and experiments",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s43587-023-00415-z",
+      "evidenceNote": "The contribution statement also assigns Wong experimental, analysis, writing, and supervision roles."
+    },
+    {
+      "recordKey": "science:BIO-2023-014",
+      "entity": {
+        "slug": "harvard-university",
+        "name": "Harvard University",
+        "type": "organization"
+      },
+      "role": "contributed experimental research and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s43587-023-00415-z",
+      "evidenceNote": "The contribution statement and affiliations connect material experimental and supervision roles to Harvard researchers."
+    },
+    {
+      "recordKey": "science:BIO-2023-014",
+      "entity": {
+        "slug": "integrated-biosciences",
+        "name": "Integrated Biosciences",
+        "type": "organization"
+      },
+      "role": "contributed model, experimental, and analysis work",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s43587-023-00415-z",
+      "evidenceNote": "The contribution statement and affiliations connect Wong and Omori's material roles to Integrated Biosciences."
+    },
+    {
+      "recordKey": "science:BIO-2023-014",
+      "entity": {
+        "slug": "james-j-collins",
+        "name": "James J. Collins",
+        "type": "individual"
+      },
+      "role": "supervised the senolytic-discovery research",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s43587-023-00415-z",
+      "evidenceNote": "The contribution statement explicitly assigns research supervision to Collins."
+    },
+    {
+      "recordKey": "science:BIO-2023-014",
+      "entity": {
+        "slug": "massachusetts-institute-of-technology",
+        "name": "Massachusetts Institute of Technology",
+        "type": "organization"
+      },
+      "role": "led model, experimental, analysis, and supervision work",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s43587-023-00415-z",
+      "evidenceNote": "The contribution statement and affiliations connect central material roles to MIT researchers."
+    },
+    {
+      "recordKey": "science:BIO-2023-014",
+      "entity": {
+        "slug": "nina-m-donghia",
+        "name": "Nina M. Donghia",
+        "type": "individual"
+      },
+      "role": "designed and performed experiments and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s43587-023-00415-z",
+      "evidenceNote": "The contribution statement explicitly assigns experimental design, execution, and analysis to Omori and Donghia."
+    },
+    {
+      "recordKey": "science:BIO-2023-014",
+      "entity": {
+        "slug": "satotaka-omori",
+        "name": "Satotaka Omori",
+        "type": "individual"
+      },
+      "role": "designed and performed experiments and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s43587-023-00415-z",
+      "evidenceNote": "The contribution statement explicitly assigns experimental design, execution, and analysis to Omori and Donghia."
+    },
+    {
+      "recordKey": "science:BIO-2023-014",
+      "entity": {
+        "slug": "the-university-of-tokyo",
+        "name": "The University of Tokyo",
+        "type": "organization"
+      },
+      "role": "contributed experimental design, execution, and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s43587-023-00415-z",
+      "evidenceNote": "The contribution statement and affiliation connect Omori's material experimental role to the university."
+    },
+    {
+      "recordKey": "science:BIO-2024-015",
+      "entity": {
+        "slug": "cesar-de-la-fuente-nunez",
+        "name": "Cesar de la Fuente-Nunez",
+        "type": "individual"
+      },
+      "role": "co-conceived and designed and then supervised the study",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41551-024-01201-x",
+      "evidenceNote": "The contribution statement explicitly assigns conception, experimental design, and supervision to de la Fuente-Nunez."
+    },
+    {
+      "recordKey": "science:BIO-2024-015",
+      "entity": {
+        "slug": "fangping-wan",
+        "name": "Fangping Wan",
+        "type": "individual"
+      },
+      "role": "co-conceived the study and performed its computational work and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41551-024-01201-x",
+      "evidenceNote": "The contribution statement assigns study conception, all computational work except the phylogenetic matrix, and analysis to Wan."
+    },
+    {
+      "recordKey": "science:BIO-2024-015",
+      "entity": {
+        "slug": "jacqueline-peng",
+        "name": "Jacqueline Peng",
+        "type": "individual"
+      },
+      "role": "prepared the phylogenetic-distance matrix",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41551-024-01201-x",
+      "evidenceNote": "The contribution statement explicitly assigns preparation of the phylogenetic-distance matrix to Peng."
+    },
+    {
+      "recordKey": "science:BIO-2024-015",
+      "entity": {
+        "slug": "marcelo-d-t-torres",
+        "name": "Marcelo D. T. Torres",
+        "type": "individual"
+      },
+      "role": "co-conceived and designed the study and performed all experiments",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41551-024-01201-x",
+      "evidenceNote": "The contribution statement also assigns data analysis and interpretation to Torres."
+    },
+    {
+      "recordKey": "science:BIO-2024-015",
+      "entity": {
+        "slug": "university-of-pennsylvania",
+        "name": "University of Pennsylvania",
+        "type": "organization"
+      },
+      "role": "led computational discovery, experimental validation, analysis, and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41551-024-01201-x",
+      "evidenceNote": "The contribution statement and affiliations place all central material roles at the University of Pennsylvania."
+    },
+    {
+      "recordKey": "science:BIO-2025-016",
+      "entity": {
+        "slug": "aarti-krishnan",
+        "name": "Aarti Krishnan",
+        "type": "individual"
+      },
+      "role": "co-led conception, algorithm development, computational analysis, and mechanistic validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790861/",
+      "evidenceNote": "The author-contribution statement also assigns methodology and supervision to Krishnan."
+    },
+    {
+      "recordKey": "science:BIO-2025-016",
+      "entity": {
+        "slug": "broad-institute-of-mit-and-harvard",
+        "name": "Broad Institute of MIT and Harvard",
+        "type": "organization"
+      },
+      "role": "contributed generative-model development, analysis, and experimental validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790861/",
+      "evidenceNote": "The contribution statement and affiliations connect central computational and experimental roles to Broad Institute researchers."
+    },
+    {
+      "recordKey": "science:BIO-2025-016",
+      "entity": {
+        "slug": "felix-wong",
+        "name": "Felix Wong",
+        "type": "individual"
+      },
+      "role": "co-led conception, algorithm development, analysis, mechanistic validation, and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790861/",
+      "evidenceNote": "The author-contribution statement explicitly assigns these core discovery roles to Wong."
+    },
+    {
+      "recordKey": "science:BIO-2025-016",
+      "entity": {
+        "slug": "harvard-university",
+        "name": "Harvard University",
+        "type": "organization"
+      },
+      "role": "contributed experimental and mechanistic validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790861/",
+      "evidenceNote": "The contribution statement and affiliations connect material experimental roles to Harvard and Wyss Institute researchers."
+    },
+    {
+      "recordKey": "science:BIO-2025-016",
+      "entity": {
+        "slug": "jacqueline-a-valeri",
+        "name": "Jacqueline A. Valeri",
+        "type": "individual"
+      },
+      "role": "co-developed and executed the generative algorithms and computational analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790861/",
+      "evidenceNote": "The author-contribution statement assigns Valeri conceptualization, methodology, algorithm development, and computational analysis."
+    },
+    {
+      "recordKey": "science:BIO-2025-016",
+      "entity": {
+        "slug": "karolinska-institutet",
+        "name": "Karolinska Institutet",
+        "type": "organization"
+      },
+      "role": "contributed mechanistic and chemical-proteomics validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790861/",
+      "evidenceNote": "The contribution statement and acknowledgements credit Karolinska researchers with mechanism experiments and PISA design, execution, and analysis."
+    },
+    {
+      "recordKey": "science:BIO-2025-016",
+      "entity": {
+        "slug": "massachusetts-institute-of-technology",
+        "name": "Massachusetts Institute of Technology",
+        "type": "organization"
+      },
+      "role": "led generative-model development and experimental antibiotic discovery",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790861/",
+      "evidenceNote": "The contribution statement and affiliations connect central algorithm, experimental, mechanism, and supervision roles to MIT researchers."
+    },
+    {
+      "recordKey": "science:BIO-2025-016",
+      "entity": {
+        "slug": "melis-n-anahtar",
+        "name": "Melis N. Anahtar",
+        "type": "individual"
+      },
+      "role": "co-led conception, algorithm development, computational analysis, and mechanistic validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12790861/",
+      "evidenceNote": "The author-contribution statement also assigns methodology and supervision to Anahtar."
+    },
+    {
+      "recordKey": "science:BIO-2025-017",
+      "entity": {
+        "slug": "alex-zhavoronkov",
+        "name": "Alex Zhavoronkov",
+        "type": "individual"
+      },
+      "role": "conceived and designed the trial and analyzed, interpreted, and reported its data",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41591-025-03743-2",
+      "evidenceNote": "The contribution statement assigns Zhavoronkov clinical-study design, data analysis and interpretation, and writing."
+    },
+    {
+      "recordKey": "science:BIO-2025-017",
+      "entity": {
+        "slug": "feng-ren",
+        "name": "Feng Ren",
+        "type": "individual"
+      },
+      "role": "conceived and designed the trial and analyzed and interpreted its data",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41591-025-03743-2",
+      "evidenceNote": "The contribution statement explicitly assigns these study-design and analysis roles to Ren."
+    },
+    {
+      "recordKey": "science:BIO-2025-017",
+      "entity": {
+        "slug": "insilico-medicine",
+        "name": "Insilico Medicine",
+        "type": "organization"
+      },
+      "role": "designed, sponsored, analyzed, and reported the rentosertib trial",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41591-025-03743-2",
+      "evidenceNote": "The paper identifies Insilico Medicine as sponsor and connects its named contributors to design, analysis, interpretation, and reporting."
+    },
+    {
+      "recordKey": "science:BIO-2025-017",
+      "entity": {
+        "slug": "peking-union-medical-college-hospital",
+        "name": "Peking Union Medical College Hospital",
+        "type": "organization"
+      },
+      "role": "led clinical-study design, enrollment, execution, and data acquisition",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41591-025-03743-2",
+      "evidenceNote": "The contribution statement and affiliations connect Xu and Wang's central clinical roles to the hospital."
+    },
+    {
+      "recordKey": "science:BIO-2025-017",
+      "entity": {
+        "slug": "ping-wang",
+        "name": "Ping Wang",
+        "type": "individual"
+      },
+      "role": "conceived and designed the trial and performed enrollment, execution, and data acquisition",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41591-025-03743-2",
+      "evidenceNote": "The contribution statement explicitly assigns these clinical roles to Wang."
+    },
+    {
+      "recordKey": "science:BIO-2025-017",
+      "entity": {
+        "slug": "zuojun-xu",
+        "name": "Zuojun Xu",
+        "type": "individual"
+      },
+      "role": "conceived and designed the trial and led enrollment, execution, and data acquisition",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41591-025-03743-2",
+      "evidenceNote": "The contribution statement assigns Xu clinical-study design and material trial-execution responsibilities."
+    },
+    {
+      "recordKey": "science:BIO-2026-018",
+      "entity": {
+        "slug": "broad-institute-of-mit-and-harvard",
+        "name": "Broad Institute of MIT and Harvard",
+        "type": "organization"
+      },
+      "role": "co-developed the machine-learning discovery and experimental-validation pipeline",
+      "creditEligible": true,
+      "evidenceUrl": "https://wyss.harvard.edu/news/machine-learning-how-to-overcome-antibiotic-resistant-gonorrhea/",
+      "evidenceNote": "The Wyss account explicitly identifies Broad Institute researchers as developers of the approach."
+    },
+    {
+      "recordKey": "science:BIO-2026-018",
+      "entity": {
+        "slug": "harvard-university",
+        "name": "Harvard University",
+        "type": "organization"
+      },
+      "role": "contributed machine-learning, experimental, and human organ-chip validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://wyss.harvard.edu/news/machine-learning-how-to-overcome-antibiotic-resistant-gonorrhea/",
+      "evidenceNote": "The Wyss account describes Harvard and Wyss researchers' discovery work and Ingber group's vagina-on-a-chip validation."
+    },
+    {
+      "recordKey": "science:BIO-2026-018",
+      "entity": {
+        "slug": "jacqueline-a-valeri",
+        "name": "Jacqueline A. Valeri",
+        "type": "individual"
+      },
+      "role": "spearheaded the deep-learning antibiotic-discovery study",
+      "creditEligible": true,
+      "evidenceUrl": "https://wyss.harvard.edu/news/machine-learning-how-to-overcome-antibiotic-resistant-gonorrhea/",
+      "evidenceNote": "The authoritative Wyss account explicitly identifies Valeri as one of the three researchers who spearheaded the work."
+    },
+    {
+      "recordKey": "science:BIO-2026-018",
+      "entity": {
+        "slug": "james-j-collins",
+        "name": "James J. Collins",
+        "type": "individual"
+      },
+      "role": "led the deep-learning antibiotic-discovery study",
+      "creditEligible": true,
+      "evidenceUrl": "https://wyss.harvard.edu/news/machine-learning-how-to-overcome-antibiotic-resistant-gonorrhea/",
+      "evidenceNote": "The authoritative Wyss account explicitly identifies Collins as the study leader and senior author."
+    },
+    {
+      "recordKey": "science:BIO-2026-018",
+      "entity": {
+        "slug": "karolinska-institutet",
+        "name": "Karolinska Institutet",
+        "type": "organization"
+      },
+      "role": "contributed proteomic, genetic, and biochemical mechanism validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://news.ki.se/ai-helps-identify-new-antibiotic-candidates-against-drug-resistant-gonorrhoea",
+      "evidenceNote": "Karolinska's official account identifies its named researchers and describes the study's mechanism-validation work."
+    },
+    {
+      "recordKey": "science:BIO-2026-018",
+      "entity": {
+        "slug": "massachusetts-institute-of-technology",
+        "name": "Massachusetts Institute of Technology",
+        "type": "organization"
+      },
+      "role": "co-developed the machine-learning discovery and experimental-validation pipeline",
+      "creditEligible": true,
+      "evidenceUrl": "https://wyss.harvard.edu/news/machine-learning-how-to-overcome-antibiotic-resistant-gonorrhea/",
+      "evidenceNote": "The Wyss account explicitly identifies MIT researchers as developers of the machine-learning approach and validation work."
+    },
+    {
+      "recordKey": "science:BIO-2026-018",
+      "entity": {
+        "slug": "melis-n-anahtar",
+        "name": "Melis N. Anahtar",
+        "type": "individual"
+      },
+      "role": "spearheaded the study and led target and genetic validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://wyss.harvard.edu/news/machine-learning-how-to-overcome-antibiotic-resistant-gonorrhea/",
+      "evidenceNote": "The Wyss account explicitly names Anahtar as a study spearhead and quotes her describing the A1 target and genetic validation."
+    },
+    {
+      "recordKey": "science:BIO-2026-018",
+      "entity": {
+        "slug": "seyed-majed-modaresi",
+        "name": "Seyed Majed Modaresi",
+        "type": "individual"
+      },
+      "role": "spearheaded the deep-learning antibiotic-discovery study",
+      "creditEligible": true,
+      "evidenceUrl": "https://wyss.harvard.edu/news/machine-learning-how-to-overcome-antibiotic-resistant-gonorrhea/",
+      "evidenceNote": "The authoritative Wyss account explicitly identifies Modaresi as one of the three researchers who spearheaded the work."
+    },
+    {
+      "recordKey": "science:BIO-2026-019",
+      "entity": {
+        "slug": "google-cloud-ai-research",
+        "name": "Google Cloud AI Research",
+        "type": "organization"
+      },
+      "role": "led Co-Scientist system design, data acquisition, and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10644-y",
+      "evidenceNote": "The contribution statement and affiliations connect central system-development roles to Google Cloud AI Research."
+    },
+    {
+      "recordKey": "science:BIO-2026-019",
+      "entity": {
+        "slug": "google-deepmind",
+        "name": "Google DeepMind",
+        "type": "organization"
+      },
+      "role": "led Co-Scientist system design, biomedical validation, analysis, and safety work",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10644-y",
+      "evidenceNote": "The contribution statement and affiliations connect central system and validation roles to Google DeepMind researchers."
+    },
+    {
+      "recordKey": "science:BIO-2026-019",
+      "entity": {
+        "slug": "google-research",
+        "name": "Google Research",
+        "type": "organization"
+      },
+      "role": "contributed Co-Scientist system design, acquisition, analysis, and strategic guidance",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10644-y",
+      "evidenceNote": "The contribution statement and affiliations connect material system and validation roles to Google Research."
+    },
+    {
+      "recordKey": "science:BIO-2026-019",
+      "entity": {
+        "slug": "juraj-gottweis",
+        "name": "Juraj Gottweis",
+        "type": "individual"
+      },
+      "role": "initiated the project and co-designed the study, system, data acquisition, and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10644-y",
+      "evidenceNote": "The contribution statement assigns Gottweis central roles across project initiation, system design, acquisition, analysis, and safety evaluation."
+    },
+    {
+      "recordKey": "science:BIO-2026-019",
+      "entity": {
+        "slug": "tao-tu",
+        "name": "Tao Tu",
+        "type": "individual"
+      },
+      "role": "initiated and co-designed the study and contributed acquisition and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10644-y",
+      "evidenceNote": "The contribution statement explicitly assigns Tu project initiation, study design, data acquisition, and analysis."
+    },
+    {
+      "recordKey": "science:BIO-2026-019",
+      "entity": {
+        "slug": "vivek-natarajan",
+        "name": "Vivek Natarajan",
+        "type": "individual"
+      },
+      "role": "initiated and co-designed the project and contributed acquisition, analysis, and safety evaluation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10644-y",
+      "evidenceNote": "The contribution statement assigns Natarajan central roles across the Co-Scientist project and biomedical validation."
+    },
+    {
+      "recordKey": "science:BIO-2026-019",
+      "entity": {
+        "slug": "wei-hung-weng",
+        "name": "Wei-Hung Weng",
+        "type": "individual"
+      },
+      "role": "co-developed the system and contributed data acquisition and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10644-y",
+      "evidenceNote": "The contribution statement assigns Weng system design, acquisition, analysis, and manuscript leadership."
+    },
+    {
+      "recordKey": "science:BIO-2026-020",
+      "entity": {
+        "slug": "gary-peltz",
+        "name": "Gary Peltz",
+        "type": "individual"
+      },
+      "role": "formulated the project and analyzed its data",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12667525/",
+      "evidenceNote": "The primary validation paper's contribution statement explicitly assigns project formulation and analysis to Peltz."
+    },
+    {
+      "recordKey": "science:BIO-2026-020",
+      "entity": {
+        "slug": "google-cloud-ai-research",
+        "name": "Google Cloud AI Research",
+        "type": "organization"
+      },
+      "role": "contributed AI-assisted analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12667525/",
+      "evidenceNote": "The contribution statement and affiliations connect material analysis roles to Google Cloud researchers."
+    },
+    {
+      "recordKey": "science:BIO-2026-020",
+      "entity": {
+        "slug": "google-deepmind",
+        "name": "Google DeepMind",
+        "type": "organization"
+      },
+      "role": "contributed AI-assisted analysis and reporting",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12667525/",
+      "evidenceNote": "The contribution statement and affiliations connect Tu and other DeepMind researchers to material analysis roles."
+    },
+    {
+      "recordKey": "science:BIO-2026-020",
+      "entity": {
+        "slug": "lu-cui",
+        "name": "Lu Cui",
+        "type": "individual"
+      },
+      "role": "generated and analyzed experimental liver-organoid data",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12667525/",
+      "evidenceNote": "The primary validation paper's contribution statement explicitly assigns experimental-data generation and analysis to Cui."
+    },
+    {
+      "recordKey": "science:BIO-2026-020",
+      "entity": {
+        "slug": "stanford-university",
+        "name": "Stanford University",
+        "type": "organization"
+      },
+      "role": "led project formulation, hepatic-organoid experiments, and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12667525/",
+      "evidenceNote": "The contribution statement and affiliations connect central experimental and analysis roles to Stanford researchers."
+    },
+    {
+      "recordKey": "science:BIO-2026-020",
+      "entity": {
+        "slug": "tao-tu",
+        "name": "Tao Tu",
+        "type": "individual"
+      },
+      "role": "analyzed the AI-assisted study data and co-wrote the paper",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12667525/",
+      "evidenceNote": "The primary validation paper's contribution statement explicitly assigns analysis and writing to Tu."
+    },
+    {
+      "recordKey": "science:BIO-2026-020",
+      "entity": {
+        "slug": "yuan-guan",
+        "name": "Yuan Guan",
+        "type": "individual"
+      },
+      "role": "formulated the project and generated and analyzed experimental data",
+      "creditEligible": true,
+      "evidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12667525/",
+      "evidenceNote": "The primary validation paper's contribution statement explicitly assigns formulation, experimentation, and analysis to Guan."
+    },
+    {
+      "recordKey": "science:BIO-2026-021",
+      "entity": {
+        "slug": "ali-e-ghareeb",
+        "name": "Ali E. Ghareeb",
+        "type": "individual"
+      },
+      "role": "co-conceived the project and led experiments, analysis, and Robin validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10652-y",
+      "evidenceNote": "The contribution statement assigns Ghareeb experimental design, wet-lab work, analysis, and system validation."
+    },
+    {
+      "recordKey": "science:BIO-2026-021",
+      "entity": {
+        "slug": "benjamin-chang",
+        "name": "Benjamin Chang",
+        "type": "individual"
+      },
+      "role": "co-developed the Robin architecture, code, and AI agents",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10652-y",
+      "evidenceNote": "The contribution statement explicitly assigns Robin architecture, coding, and agent implementation to Chang, an equal lead contributor."
+    },
+    {
+      "recordKey": "science:BIO-2026-021",
+      "entity": {
+        "slug": "fordham-university",
+        "name": "Fordham University",
+        "type": "organization"
+      },
+      "role": "contributed experimental design and data analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10652-y",
+      "evidenceNote": "The contribution statement and affiliations connect Finnemann, Shved, and Gyimesi's material roles to Fordham."
+    },
+    {
+      "recordKey": "science:BIO-2026-021",
+      "entity": {
+        "slug": "futurehouse",
+        "name": "FutureHouse",
+        "type": "organization"
+      },
+      "role": "led Robin architecture, agent development, wet-lab validation, and project supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10652-y",
+      "evidenceNote": "The contribution statement and affiliations connect the central system, experimental, and supervision roles to FutureHouse."
+    },
+    {
+      "recordKey": "science:BIO-2026-021",
+      "entity": {
+        "slug": "muhammed-t-razzak",
+        "name": "Muhammed T. Razzak",
+        "type": "individual"
+      },
+      "role": "co-developed the Robin architecture, code, and AI agents",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10652-y",
+      "evidenceNote": "The contribution statement explicitly assigns Robin architecture, coding, and agent implementation to Razzak."
+    },
+    {
+      "recordKey": "science:BIO-2026-021",
+      "entity": {
+        "slug": "samuel-g-rodriques",
+        "name": "Samuel G. Rodriques",
+        "type": "individual"
+      },
+      "role": "co-conceived and jointly supervised the project",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10652-y",
+      "evidenceNote": "The contribution statement explicitly assigns project conception, supervision, and financial support to Rodriques."
+    },
+    {
+      "recordKey": "science:BIO-2026-021",
+      "entity": {
+        "slug": "university-of-oxford",
+        "name": "University of Oxford",
+        "type": "organization"
+      },
+      "role": "contributed Robin architecture, code, and AI-agent implementation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-026-10652-y",
+      "evidenceNote": "The contribution statement and affiliation connect Chang's central system-development role to Oxford."
+    },
+    {
+      "recordKey": "science:BIO-2026-026",
+      "entity": {
+        "slug": "first-territorial-medical-union-of-lviv",
+        "name": "First Territorial Medical Union of Lviv",
+        "type": "organization"
+      },
+      "role": "led the clinical cohort, biomarker measurement, machine-learning endotyping, and interpretation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1906285/abstract",
+      "evidenceNote": "The official article places the corresponding author and a co-author at St. Panteleimon Hospital, First Territorial Medical Union of Lviv, and reports the cohort and endotype analysis they authored."
+    },
+    {
+      "recordKey": "science:BIO-2026-028",
+      "entity": {
+        "slug": "first-affiliated-hospital-of-guangxi-medical-university",
+        "name": "The First Affiliated Hospital of Guangxi Medical University",
+        "type": "organization"
+      },
+      "role": "conducted the transcriptomic integration, machine-learning screening, single-cell analysis, and clinical decidual-tissue validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41598-026-65744-6",
+      "evidenceNote": "The official article affiliates every author with the hospital and reports both the computational screening and its qRT-PCR validation in clinical decidual tissue."
+    },
+    {
+      "recordKey": "science:BIO-2026-029",
+      "entity": {
+        "slug": "university-of-hong-kong",
+        "name": "The University of Hong Kong",
+        "type": "organization"
+      },
+      "role": "co-led the clinical metabolomics, XGBoost analysis, and targeted FGF19 validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://link.springer.com/article/10.1186/s40842-026-00329-w",
+      "evidenceNote": "The official article lists multiple authors in University of Hong Kong medical and biomedical units and reports their integrated clinical, metabolomic, and validation study."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "bin-liu",
+        "name": "Bin Liu",
+        "type": "individual"
+      },
+      "role": "performed lunar-data preprocessing",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The paper contribution statement assigns data preprocessing to Liu and Zeng."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "chen-yang",
+        "name": "Chen Yang",
+        "type": "individual"
+      },
+      "role": "designed the research and implemented the transfer-learning algorithms",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The paper contribution statement assigns research design and transfer-learning implementation to Yang, Zhao, and Guan."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "chunlai-li",
+        "name": "Chunlai Li",
+        "type": "individual"
+      },
+      "role": "provided geological interpretation and remote-sensing consistency checks",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The paper contribution statement assigns scientific context and geological and remote-sensing interpretation to Li and Ouyang."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "haishi-zhao",
+        "name": "Haishi Zhao",
+        "type": "individual"
+      },
+      "role": "designed the research and implemented the transfer-learning algorithms",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The paper contribution statement assigns research design and transfer-learning implementation to Yang, Zhao, and Guan."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "jilin-university",
+        "name": "Jilin University",
+        "type": "organization"
+      },
+      "role": "contributed research design, transfer learning, interpretation, and model expertise",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The contribution statement and affiliations connect material algorithm and domain roles to Jilin University researchers."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "jon-atli-benediktsson",
+        "name": "Jon Atli Benediktsson",
+        "type": "individual"
+      },
+      "role": "provided model expertise and helped focus the methodological contribution",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The paper contribution statement assigns model background, relevance review, and manuscript revision to Bruzzone, Benediktsson, and Liang."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "lorenzo-bruzzone",
+        "name": "Lorenzo Bruzzone",
+        "type": "individual"
+      },
+      "role": "provided model expertise and helped focus the methodological contribution",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The paper contribution statement assigns model background, relevance review, and manuscript revision to Bruzzone, Benediktsson, and Liang."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "national-astronomical-observatories-chinese-academy-of-sciences",
+        "name": "National Astronomical Observatories, Chinese Academy of Sciences",
+        "type": "organization"
+      },
+      "role": "contributed lunar interpretation and data preprocessing",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The contribution statement and affiliations connect material geological and preprocessing roles to National Astronomical Observatories researchers."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "renchu-guan",
+        "name": "Renchu Guan",
+        "type": "individual"
+      },
+      "role": "designed the research and implemented the transfer-learning algorithms",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The paper contribution statement assigns research design and transfer-learning implementation to Yang, Zhao, and Guan."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "university-of-iceland",
+        "name": "University of Iceland",
+        "type": "organization"
+      },
+      "role": "contributed model expertise and methodological review",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The contribution statement and affiliation identify a University of Iceland researcher with a material model-expertise role."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "university-of-trento",
+        "name": "University of Trento",
+        "type": "organization"
+      },
+      "role": "contributed model expertise and methodological review",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The contribution statement and affiliation identify a University of Trento researcher with a material model-expertise role."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "xingguo-zeng",
+        "name": "Xingguo Zeng",
+        "type": "individual"
+      },
+      "role": "performed lunar-data preprocessing",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The paper contribution statement assigns data preprocessing to Liu and Zeng."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "yanchun-liang",
+        "name": "Yanchun Liang",
+        "type": "individual"
+      },
+      "role": "provided model expertise and helped focus the methodological contribution",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The paper contribution statement assigns model background, relevance review, and manuscript revision to Bruzzone, Benediktsson, and Liang."
+    },
+    {
+      "recordKey": "science:EAR-2020-004",
+      "entity": {
+        "slug": "ziyuan-ouyang",
+        "name": "Ziyuan Ouyang",
+        "type": "individual"
+      },
+      "role": "provided geological interpretation and remote-sensing consistency checks",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-020-20215-y",
+      "evidenceNote": "The paper contribution statement assigns scientific context and geological and remote-sensing interpretation to Li and Ouyang."
+    },
+    {
+      "recordKey": "science:EAR-2026-005",
+      "entity": {
+        "slug": "complutense-university-of-madrid",
+        "name": "Complutense University of Madrid",
+        "type": "organization"
+      },
+      "role": "contributed methodology and investigation",
+      "creditEligible": true,
+      "evidenceUrl": "https://geo.ua.edu/wp-content/uploads/2012/11/Ho_etal_Science_2026.pdf",
+      "evidenceNote": "The paper's contribution statement and affiliation connect Sánchez-Roldán's material role to Complutense University of Madrid."
+    },
+    {
+      "recordKey": "science:EAR-2026-005",
+      "entity": {
+        "slug": "jacob-i-walter",
+        "name": "Jacob I. Walter",
+        "type": "individual"
+      },
+      "role": "contributed conceptualization and methodology and supervised the project",
+      "creditEligible": true,
+      "evidenceUrl": "https://geo.ua.edu/wp-content/uploads/2012/11/Ho_etal_Science_2026.pdf",
+      "evidenceNote": "The paper's CRediT statement assigns conception, methodology, funding, administration, and supervision to Walter."
+    },
+    {
+      "recordKey": "science:EAR-2026-005",
+      "entity": {
+        "slug": "jose-l-sanchez-roldan",
+        "name": "José L. Sánchez-Roldán",
+        "type": "individual"
+      },
+      "role": "performed methodology development and investigation",
+      "creditEligible": true,
+      "evidenceUrl": "https://geo.ua.edu/wp-content/uploads/2012/11/Ho_etal_Science_2026.pdf",
+      "evidenceNote": "The paper's CRediT statement assigns methodology and investigation to Sánchez-Roldán."
+    },
+    {
+      "recordKey": "science:EAR-2026-005",
+      "entity": {
+        "slug": "long-m-ho",
+        "name": "Long M. Ho",
+        "type": "individual"
+      },
+      "role": "led conceptualization, methodology, investigation, visualization, and drafting",
+      "creditEligible": true,
+      "evidenceUrl": "https://geo.ua.edu/wp-content/uploads/2012/11/Ho_etal_Science_2026.pdf",
+      "evidenceNote": "The paper's CRediT statement assigns these research roles to Ho."
+    },
+    {
+      "recordKey": "science:EAR-2026-005",
+      "entity": {
+        "slug": "oklahoma-geological-survey-university-of-oklahoma",
+        "name": "Oklahoma Geological Survey / University of Oklahoma",
+        "type": "organization"
+      },
+      "role": "contributed conceptualization, methodology, and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://geo.ua.edu/wp-content/uploads/2012/11/Ho_etal_Science_2026.pdf",
+      "evidenceNote": "The paper's contribution statement and affiliation connect Walter's material role to the Oklahoma Geological Survey at the University of Oklahoma."
+    },
+    {
+      "recordKey": "science:EAR-2026-005",
+      "entity": {
+        "slug": "samantha-e-hansen",
+        "name": "Samantha E. Hansen",
+        "type": "individual"
+      },
+      "role": "contributed conceptualization and visualization and supervised the project",
+      "creditEligible": true,
+      "evidenceUrl": "https://geo.ua.edu/wp-content/uploads/2012/11/Ho_etal_Science_2026.pdf",
+      "evidenceNote": "The paper's CRediT statement assigns conception, visualization, funding, administration, supervision, and drafting to Hansen."
+    },
+    {
+      "recordKey": "science:EAR-2026-005",
+      "entity": {
+        "slug": "university-of-alabama",
+        "name": "University of Alabama",
+        "type": "organization"
+      },
+      "role": "contributed conceptualization, investigation, visualization, and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://geo.ua.edu/wp-content/uploads/2012/11/Ho_etal_Science_2026.pdf",
+      "evidenceNote": "The paper's contribution statement and affiliations connect Ho and Hansen's material roles to the University of Alabama."
+    },
+    {
+      "recordKey": "science:ECO-2024-023",
+      "entity": {
+        "slug": "antonio-torralba",
+        "name": "Antonio Torralba",
+        "type": "individual"
+      },
+      "role": "co-conceived the study and developed and verified its methods",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-024-47221-8",
+      "evidenceNote": "The contribution statement explicitly assigns conception, method development, and analytical verification to Torralba."
+    },
+    {
+      "recordKey": "science:ECO-2024-023",
+      "entity": {
+        "slug": "carleton-university",
+        "name": "Carleton University",
+        "type": "organization"
+      },
+      "role": "led field-data collection, annotation, curation, and interpretation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-024-47221-8",
+      "evidenceNote": "The contribution statement and affiliation connect Gero's central field role to Carleton University."
+    },
+    {
+      "recordKey": "science:ECO-2024-023",
+      "entity": {
+        "slug": "dominica-sperm-whale-project",
+        "name": "The Dominica Sperm Whale Project",
+        "type": "organization"
+      },
+      "role": "collected, annotated, and curated the whale-coda data",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-024-47221-8",
+      "evidenceNote": "The contribution statement explicitly assigns data collection, annotation, and curation to Gero and the DSWP team."
+    },
+    {
+      "recordKey": "science:ECO-2024-023",
+      "entity": {
+        "slug": "jacob-andreas",
+        "name": "Jacob Andreas",
+        "type": "individual"
+      },
+      "role": "co-conceived the study and developed and verified its methods",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-024-47221-8",
+      "evidenceNote": "The contribution statement explicitly assigns conception, method development, and analytical verification to Andreas."
+    },
+    {
+      "recordKey": "science:ECO-2024-023",
+      "entity": {
+        "slug": "massachusetts-institute-of-technology",
+        "name": "Massachusetts Institute of Technology",
+        "type": "organization"
+      },
+      "role": "led method development, code, analysis, and analytical verification",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-024-47221-8",
+      "evidenceNote": "The contribution statement and affiliations connect Sharma, Andreas, and Torralba's central roles to MIT."
+    },
+    {
+      "recordKey": "science:ECO-2024-023",
+      "entity": {
+        "slug": "pratyusha-sharma",
+        "name": "Pratyusha Sharma",
+        "type": "individual"
+      },
+      "role": "developed methods and led curation, analysis, code, and analytical verification",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-024-47221-8",
+      "evidenceNote": "The contribution statement explicitly assigns these central computational and analytical roles to Sharma."
+    },
+    {
+      "recordKey": "science:ECO-2024-023",
+      "entity": {
+        "slug": "project-ceti",
+        "name": "Project CETI",
+        "type": "organization"
+      },
+      "role": "led computational methods, analysis, interpretation, and field collaboration",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-024-47221-8",
+      "evidenceNote": "The contribution statement and affiliations connect the study's central computational and field contributors to Project CETI."
+    },
+    {
+      "recordKey": "science:ECO-2024-023",
+      "entity": {
+        "slug": "shane-gero",
+        "name": "Shane Gero",
+        "type": "individual"
+      },
+      "role": "co-conceived the study and led field-data collection, annotation, curation, and verification",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-024-47221-8",
+      "evidenceNote": "The contribution statement assigns Gero and the Dominica team the central field-data roles."
+    },
+    {
+      "recordKey": "science:ECO-2026-027",
+      "entity": {
+        "slug": "zoological-society-of-london",
+        "name": "Zoological Society of London",
+        "type": "organization"
+      },
+      "role": "co-led the field-acoustic monitoring, blast-event verification, and ecological interpretation",
+      "creditEligible": true,
+      "evidenceUrl": "https://doi.org/10.1002/rse2.70093",
+      "evidenceNote": "The primary record affiliates the first author with the Zoological Society of London and identifies another Zoological Society researcher among the senior authors of the field and machine-learning study."
+    },
+    {
+      "recordKey": "science:GEN-2024-022",
+      "entity": {
+        "slug": "apsara-lab-alibaba-cloud-intelligence",
+        "name": "Apsara Lab, Alibaba Cloud Intelligence",
+        "type": "organization"
+      },
+      "role": "led LucaProt AI methodology, computational resources, and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://scholars.cityu.edu.hk/ws/portalfiles/portal/256266175/253609089.pdf",
+      "evidenceNote": "The contribution statement and affiliations connect He and Li's central AI and computational roles to Apsara Lab."
+    },
+    {
+      "recordKey": "science:GEN-2024-022",
+      "entity": {
+        "slug": "mang-shi",
+        "name": "Mang Shi",
+        "type": "individual"
+      },
+      "role": "co-conceived and developed the methodology and supervised the study",
+      "creditEligible": true,
+      "evidenceUrl": "https://scholars.cityu.edu.hk/ws/portalfiles/portal/256266175/253609089.pdf",
+      "evidenceNote": "The contribution statement explicitly assigns conception, methodology, and supervision to Shi."
+    },
+    {
+      "recordKey": "science:GEN-2024-022",
+      "entity": {
+        "slug": "sun-yat-sen-university",
+        "name": "Sun Yat-sen University",
+        "type": "organization"
+      },
+      "role": "led biological discovery, investigation, validation, and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://scholars.cityu.edu.hk/ws/portalfiles/portal/256266175/253609089.pdf",
+      "evidenceNote": "The contribution statement and affiliations connect Hou and Shi's central material roles to Sun Yat-sen University."
+    },
+    {
+      "recordKey": "science:GEN-2024-022",
+      "entity": {
+        "slug": "xin-hou",
+        "name": "Xin Hou",
+        "type": "individual"
+      },
+      "role": "co-conceived the study and led methodology and investigation",
+      "creditEligible": true,
+      "evidenceUrl": "https://scholars.cityu.edu.hk/ws/portalfiles/portal/256266175/253609089.pdf",
+      "evidenceNote": "The Cell paper's contribution statement explicitly assigns conception, methodology, and investigation to Hou."
+    },
+    {
+      "recordKey": "science:GEN-2024-022",
+      "entity": {
+        "slug": "yong-he",
+        "name": "Yong He",
+        "type": "individual"
+      },
+      "role": "co-conceived the study and led methodology and investigation",
+      "creditEligible": true,
+      "evidenceUrl": "https://scholars.cityu.edu.hk/ws/portalfiles/portal/256266175/253609089.pdf",
+      "evidenceNote": "The Cell paper's contribution statement explicitly assigns conception, methodology, and investigation to He."
+    },
+    {
+      "recordKey": "science:GEN-2024-022",
+      "entity": {
+        "slug": "zhao-rong-li",
+        "name": "Zhao-Rong Li",
+        "type": "individual"
+      },
+      "role": "co-conceived and developed the methodology and supervised the study",
+      "creditEligible": true,
+      "evidenceUrl": "https://scholars.cityu.edu.hk/ws/portalfiles/portal/256266175/253609089.pdf",
+      "evidenceNote": "The contribution statement assigns conception, methodology, computational resources, and supervision to Li."
+    },
+    {
+      "recordKey": "science:MAT-2020-008",
+      "entity": {
+        "slug": "andrew-i-cooper",
+        "name": "Andrew I. Cooper",
+        "type": "individual"
+      },
+      "role": "conceived the project, framed the hypotheses, and coordinated the team",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-020-2442-2",
+      "evidenceNote": "The contribution statement explicitly assigns conception, hypothesis framing, and coordination to Cooper."
+    },
+    {
+      "recordKey": "science:MAT-2020-008",
+      "entity": {
+        "slug": "benjamin-burger",
+        "name": "Benjamin Burger",
+        "type": "individual"
+      },
+      "role": "developed the robotic workflow, control system, and experimental station and ran experiments",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-020-2442-2",
+      "evidenceNote": "The contribution statement assigns Burger the central workflow, robotics, software, station-design, and experimental roles."
+    },
+    {
+      "recordKey": "science:MAT-2020-008",
+      "entity": {
+        "slug": "phillip-m-maffettone",
+        "name": "Phillip M. Maffettone",
+        "type": "individual"
+      },
+      "role": "developed the optimizer and its control-system interface",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-020-2442-2",
+      "evidenceNote": "The contribution statement assigns optimizer and control-interface development to Maffettone and Gusev."
+    },
+    {
+      "recordKey": "science:MAT-2020-008",
+      "entity": {
+        "slug": "university-of-liverpool",
+        "name": "University of Liverpool",
+        "type": "organization"
+      },
+      "role": "developed and experimentally operated the mobile robotic chemistry system",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-020-2442-2",
+      "evidenceNote": "The contribution statement and affiliations place the material robotics, optimization, chemistry, and supervision work at Liverpool."
+    },
+    {
+      "recordKey": "science:MAT-2020-008",
+      "entity": {
+        "slug": "vladimir-v-gusev",
+        "name": "Vladimir V. Gusev",
+        "type": "individual"
+      },
+      "role": "developed the optimizer and its control-system interface",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-020-2442-2",
+      "evidenceNote": "The contribution statement assigns optimizer and control-interface development to Maffettone and Gusev."
+    },
+    {
+      "recordKey": "science:MAT-2023-009",
+      "entity": {
+        "slug": "amil-merchant",
+        "name": "Amil Merchant",
+        "type": "individual"
+      },
+      "role": "led code, experiments, analysis, active learning, candidate generation, and materials screening",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06735-9",
+      "evidenceNote": "The contribution statement assigns Merchant leadership across most of the GNoME code, experiments, analysis, and discovery workflow."
+    },
+    {
+      "recordKey": "science:MAT-2023-009",
+      "entity": {
+        "slug": "ekin-dogus-cubuk",
+        "name": "Ekin Dogus Cubuk",
+        "type": "individual"
+      },
+      "role": "conceived and led the project and implemented data generation, models, training, and scaling",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06735-9",
+      "evidenceNote": "The contribution statement explicitly assigns project conception and direction plus core software and scaling work to Cubuk."
+    },
+    {
+      "recordKey": "science:MAT-2023-009",
+      "entity": {
+        "slug": "google-deepmind",
+        "name": "Google DeepMind",
+        "type": "organization"
+      },
+      "role": "led GNoME model, active-learning, force-field, and materials-screening research",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06735-9",
+      "evidenceNote": "The contribution statement and affiliations connect the central model and discovery roles to Google DeepMind researchers."
+    },
+    {
+      "recordKey": "science:MAT-2023-009",
+      "entity": {
+        "slug": "google-research",
+        "name": "Google Research",
+        "type": "organization"
+      },
+      "role": "contributed materials analysis and zero-shot evaluation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06735-9",
+      "evidenceNote": "The contribution statement and affiliation connect Cheon's material analysis and evaluation role to Google Research."
+    },
+    {
+      "recordKey": "science:MAT-2023-009",
+      "entity": {
+        "slug": "samuel-s-schoenholz",
+        "name": "Samuel S. Schoenholz",
+        "type": "individual"
+      },
+      "role": "led GNN scaling and JAX molecular-dynamics infrastructure",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06735-9",
+      "evidenceNote": "The contribution statement assigns Schoenholz leadership of GNN scaling and JAX MD infrastructure plus force-field experiments."
+    },
+    {
+      "recordKey": "science:MAT-2023-009",
+      "entity": {
+        "slug": "simon-batzner",
+        "name": "Simon Batzner",
+        "type": "individual"
+      },
+      "role": "led force-field code, training, evaluation, and molecular-dynamics experiments",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-023-06735-9",
+      "evidenceNote": "The contribution statement assigns Batzner leadership of force-field development and experiments."
+    },
+    {
+      "recordKey": "science:MAT-2025-010",
+      "entity": {
+        "slug": "claudio-zeni",
+        "name": "Claudio Zeni",
+        "type": "individual"
+      },
+      "role": "co-conceived and implemented the generative-materials methods and computational experiments",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08628-5",
+      "evidenceNote": "The contribution statement assigns Zeni a core equal contribution to conception, implementation, computational experiments, and writing."
+    },
+    {
+      "recordKey": "science:MAT-2025-010",
+      "entity": {
+        "slug": "microsoft-research-ai-for-science",
+        "name": "Microsoft Research AI for Science",
+        "type": "organization"
+      },
+      "role": "led the MatterGen model, methods, and computational experiments",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08628-5",
+      "evidenceNote": "The contribution statement and affiliations connect the central model-development and research-lead roles to Microsoft Research AI for Science."
+    },
+    {
+      "recordKey": "science:MAT-2025-010",
+      "entity": {
+        "slug": "ryota-tomioka",
+        "name": "Ryota Tomioka",
+        "type": "individual"
+      },
+      "role": "co-led the research and co-developed the generative-materials methods and experiments",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08628-5",
+      "evidenceNote": "The contribution statement assigns Tomioka research leadership plus conception, implementation, computational experiments, and writing."
+    },
+    {
+      "recordKey": "science:MAT-2025-010",
+      "entity": {
+        "slug": "shenzhen-institute-of-advanced-technology-chinese-academy-of-sciences",
+        "name": "Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences",
+        "type": "organization"
+      },
+      "role": "led experimental synthesis and characterization",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08628-5",
+      "evidenceNote": "The contribution statement and affiliations connect the material experimental-validation roles to Shenzhen Institute researchers."
+    },
+    {
+      "recordKey": "science:MAT-2025-010",
+      "entity": {
+        "slug": "tian-xie",
+        "name": "Tian Xie",
+        "type": "individual"
+      },
+      "role": "co-led the research and co-developed the generative-materials methods and experiments",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08628-5",
+      "evidenceNote": "The contribution statement assigns Xie research leadership plus conception, implementation, computational experiments, and writing."
+    },
+    {
+      "recordKey": "science:MAT-2025-010",
+      "entity": {
+        "slug": "zilong-wang",
+        "name": "Zilong Wang",
+        "type": "individual"
+      },
+      "role": "led experimental synthesis and characterization of generated materials",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08628-5",
+      "evidenceNote": "The contribution statement explicitly assigns experimental synthesis and characterization leadership to Wang, Yang, and Li."
+    },
+    {
+      "recordKey": "science:MAT-2026-031",
+      "entity": {
+        "slug": "shandong-university",
+        "name": "Shandong University",
+        "type": "organization"
+      },
+      "role": "led the genetic-algorithm optimization, aerogel additive manufacturing, simulation, and electromagnetic measurements",
+      "creditEligible": true,
+      "evidenceUrl": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/adma.74565",
+      "evidenceNote": "The official Crossref record affiliates the lead and most co-authors with Shandong University units and reports the integrated model, fabrication, simulation, and experiment workflow."
+    },
+    {
+      "recordKey": "science:MAT-2026-032",
+      "entity": {
+        "slug": "ajou-university",
+        "name": "Ajou University",
+        "type": "organization"
+      },
+      "role": "led the retrieval-augmented synthesis planning and iterative laboratory synthesis workflow",
+      "creditEligible": true,
+      "evidenceUrl": "https://pubmed.ncbi.nlm.nih.gov/42572859/",
+      "evidenceNote": "The official PubMed record affiliates multiple lead and senior authors with Ajou University and reports the model-experiment closed loop that produced phase-pure oxy-selenides."
+    },
+    {
+      "recordKey": "science:MAT-2026-033",
+      "entity": {
+        "slug": "huazhong-university-of-science-and-technology",
+        "name": "Huazhong University of Science and Technology",
+        "type": "organization"
+      },
+      "role": "developed the interpretable machine-learning framework, fabricated the reference intermetallic system, and analyzed the catalyst space",
+      "creditEligible": true,
+      "evidenceUrl": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aenm.71361",
+      "evidenceNote": "The official Crossref record affiliates both authors with Huazhong University of Science and Technology and describes the experimental reference system and computational screen."
+    },
+    {
+      "recordKey": "science:NEU-2024-024",
+      "entity": {
+        "slug": "allen-institute-for-brain-science",
+        "name": "Allen Institute for Brain Science",
+        "type": "organization"
+      },
+      "role": "contributed community tools, data infrastructure, curation, and annotation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-024-07558-y",
+      "evidenceNote": "The contribution statement and affiliations connect material tooling and curation roles to Allen Institute researchers."
+    },
+    {
+      "recordKey": "science:NEU-2024-024",
+      "entity": {
+        "slug": "flywire-consortium",
+        "name": "The FlyWire Consortium",
+        "type": "organization"
+      },
+      "role": "performed large-scale proofreading and biological annotation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-024-07558-y",
+      "evidenceNote": "The contribution statement explicitly credits consortium members with proofreading and annotations."
+    },
+    {
+      "recordKey": "science:NEU-2024-024",
+      "entity": {
+        "slug": "h-sebastian-seung",
+        "name": "H. Sebastian Seung",
+        "type": "individual"
+      },
+      "role": "analyzed data and led and sponsored the overall connectome effort",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-024-07558-y",
+      "evidenceNote": "The contribution statement assigns analysis, manuscript, sponsorship, and overall leadership to Seung."
+    },
+    {
+      "recordKey": "science:NEU-2024-024",
+      "entity": {
+        "slug": "kisuk-lee",
+        "name": "Kisuk Lee",
+        "type": "individual"
+      },
+      "role": "trained the convolutional network for neuron-boundary detection",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-024-07558-y",
+      "evidenceNote": "The contribution statement explicitly assigns convolutional-network training to Lee."
+    },
+    {
+      "recordKey": "science:NEU-2024-024",
+      "entity": {
+        "slug": "mala-murthy",
+        "name": "Mala Murthy",
+        "type": "individual"
+      },
+      "role": "led and sponsored the overall connectome effort",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-024-07558-y",
+      "evidenceNote": "The contribution statement assigns manuscript, sponsorship, and overall project leadership to Murthy."
+    },
+    {
+      "recordKey": "science:NEU-2024-024",
+      "entity": {
+        "slug": "massachusetts-institute-of-technology",
+        "name": "Massachusetts Institute of Technology",
+        "type": "organization"
+      },
+      "role": "contributed convolutional-network boundary detection",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-024-07558-y",
+      "evidenceNote": "The contribution statement and affiliation connect Lee's neural-network training role to MIT."
+    },
+    {
+      "recordKey": "science:NEU-2024-024",
+      "entity": {
+        "slug": "mrc-laboratory-of-molecular-biology",
+        "name": "MRC Laboratory of Molecular Biology",
+        "type": "organization"
+      },
+      "role": "led Cambridge proofreading, annotation, and biological interpretation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-024-07558-y",
+      "evidenceNote": "The contribution statement and affiliations connect material Cambridge-effort roles to MRC Laboratory researchers."
+    },
+    {
+      "recordKey": "science:NEU-2024-024",
+      "entity": {
+        "slug": "princeton-university",
+        "name": "Princeton University",
+        "type": "organization"
+      },
+      "role": "led segmentation, tooling, analysis, proofreading, and overall project direction",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-024-07558-y",
+      "evidenceNote": "The contribution statement and affiliations connect many central computational, analysis, and leadership roles to Princeton."
+    },
+    {
+      "recordKey": "science:NEU-2024-024",
+      "entity": {
+        "slug": "sven-dorkenwald",
+        "name": "Sven Dorkenwald",
+        "type": "individual"
+      },
+      "role": "led data analysis and manuscript development for the connectome",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-024-07558-y",
+      "evidenceNote": "The contribution statement explicitly assigns analysis and lead manuscript work to Dorkenwald."
+    },
+    {
+      "recordKey": "science:NEU-2025-025",
+      "entity": {
+        "slug": "allen-institute-for-brain-science",
+        "name": "Allen Institute for Brain Science",
+        "type": "organization"
+      },
+      "role": "contributed reconstructed connectome resources and data infrastructure",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08840-3",
+      "evidenceNote": "The CRediT statement and affiliations connect substantial resource contributions to Allen Institute researchers."
+    },
+    {
+      "recordKey": "science:NEU-2025-025",
+      "entity": {
+        "slug": "andreas-s-tolias",
+        "name": "Andreas S. Tolias",
+        "type": "individual"
+      },
+      "role": "co-conceived, developed, supervised, and administered the research",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08840-3",
+      "evidenceNote": "The CRediT statement assigns Tolias conceptualization, methodology, supervision, administration, and funding roles."
+    },
+    {
+      "recordKey": "science:NEU-2025-025",
+      "entity": {
+        "slug": "baylor-college-of-medicine",
+        "name": "Baylor College of Medicine",
+        "type": "organization"
+      },
+      "role": "led functional modeling, experiments, validation, analysis, and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08840-3",
+      "evidenceNote": "The CRediT statement and affiliations connect central discovery roles to Baylor researchers."
+    },
+    {
+      "recordKey": "science:NEU-2025-025",
+      "entity": {
+        "slug": "paul-g-fahey",
+        "name": "Paul G. Fahey",
+        "type": "individual"
+      },
+      "role": "co-led conceptualization, methodology, software, validation, investigation, and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08840-3",
+      "evidenceNote": "The CRediT statement assigns Fahey central research, supervision, and administration roles."
+    },
+    {
+      "recordKey": "science:NEU-2025-025",
+      "entity": {
+        "slug": "princeton-university",
+        "name": "Princeton University",
+        "type": "organization"
+      },
+      "role": "contributed the reconstructed connectome resources and supporting software",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08840-3",
+      "evidenceNote": "The CRediT statement and affiliations connect substantial resource and software contributions to Princeton researchers."
+    },
+    {
+      "recordKey": "science:NEU-2025-025",
+      "entity": {
+        "slug": "stanford-university",
+        "name": "Stanford University",
+        "type": "organization"
+      },
+      "role": "contributed conceptualization, methodology, validation, and supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08840-3",
+      "evidenceNote": "The contribution statement and affiliations connect selected lead investigators' material roles to Stanford."
+    },
+    {
+      "recordKey": "science:NEU-2025-025",
+      "entity": {
+        "slug": "stelios-papadopoulos",
+        "name": "Stelios Papadopoulos",
+        "type": "individual"
+      },
+      "role": "co-led conceptualization, methodology, software, validation, and investigation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08840-3",
+      "evidenceNote": "The CRediT statement explicitly assigns these central discovery roles to Papadopoulos."
+    },
+    {
+      "recordKey": "science:NEU-2025-025",
+      "entity": {
+        "slug": "zhuokun-ding",
+        "name": "Zhuokun Ding",
+        "type": "individual"
+      },
+      "role": "led conceptualization, methodology, software, validation, analysis, and investigation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41586-025-08840-3",
+      "evidenceNote": "The CRediT statement assigns Ding central roles across every core discovery stage."
+    },
+    {
+      "recordKey": "science:NEU-2026-030",
+      "entity": {
+        "slug": "first-affiliated-hospital-of-sun-yat-sen-university",
+        "name": "The First Affiliated Hospital of Sun Yat-sen University",
+        "type": "organization"
+      },
+      "role": "led the multi-omics and machine-learning analysis and postmortem-brain qRT-PCR validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1929767/abstract",
+      "evidenceNote": "The official article identifies the corresponding first author at the hospital and reports the integrative analysis and clinical postmortem validation she authored."
+    },
+    {
+      "recordKey": "science:NEU-2026-034",
+      "entity": {
+        "slug": "dongfang-hospital-beijing-university-of-chinese-medicine",
+        "name": "Dongfang Hospital, Beijing University of Chinese Medicine",
+        "type": "organization"
+      },
+      "role": "led the human multi-omics analysis, machine-learning biomarker selection, rat-model expression validation, and research supervision",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1828806/full",
+      "evidenceNote": "The official article affiliates the primary research team with Dongfang Hospital and its CRediT statement assigns conceptualization, data curation, formal analysis, investigation, methodology, validation, project administration, and supervision across those authors."
+    },
+    {
+      "recordKey": "science:PAL-2026-007",
+      "entity": {
+        "slug": "american-museum-of-natural-history",
+        "name": "American Museum of Natural History",
+        "type": "organization"
+      },
+      "role": "contributed fossil sample collection",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s42003-026-09519-9",
+      "evidenceNote": "The contribution statement and affiliation connect Landman's sample-collection role to the museum."
+    },
+    {
+      "recordKey": "science:PAL-2026-007",
+      "entity": {
+        "slug": "chuo-university",
+        "name": "Chuo University",
+        "type": "organization"
+      },
+      "role": "contributed method development",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s42003-026-09519-9",
+      "evidenceNote": "The contribution statement and affiliations identify a material method contribution from this university."
+    },
+    {
+      "recordKey": "science:PAL-2026-007",
+      "entity": {
+        "slug": "hokkaido-university",
+        "name": "Hokkaido University",
+        "type": "organization"
+      },
+      "role": "led project conception, fossil analysis, method development, and validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s42003-026-09519-9",
+      "evidenceNote": "The contribution statement and affiliations connect the study's central material roles to Hokkaido University researchers."
+    },
+    {
+      "recordKey": "science:PAL-2026-007",
+      "entity": {
+        "slug": "japan-synchrotron-radiation-research-institute",
+        "name": "Japan Synchrotron Radiation Research Institute",
+        "type": "organization"
+      },
+      "role": "contributed method development and reproducibility validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s42003-026-09519-9",
+      "evidenceNote": "The contribution statement and affiliations identify a material method and validation contribution from this institute."
+    },
+    {
+      "recordKey": "science:PAL-2026-007",
+      "entity": {
+        "slug": "kanta-sugiura",
+        "name": "Kanta Sugiura",
+        "type": "individual"
+      },
+      "role": "co-conceived the project and led curation, taxonomy, and 3D fossil visualization",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s42003-026-09519-9",
+      "evidenceNote": "The contribution statement assigns conception, methods, curation, taxonomic analysis, and visualization to Sugiura."
+    },
+    {
+      "recordKey": "science:PAL-2026-007",
+      "entity": {
+        "slug": "morgenrot-inc",
+        "name": "Morgenrot Inc.",
+        "type": "organization"
+      },
+      "role": "contributed method development",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s42003-026-09519-9",
+      "evidenceNote": "The contribution statement and affiliation connect Derin's method-development role to Morgenrot."
+    },
+    {
+      "recordKey": "science:PAL-2026-007",
+      "entity": {
+        "slug": "niigata-university",
+        "name": "Niigata University",
+        "type": "organization"
+      },
+      "role": "contributed method development",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s42003-026-09519-9",
+      "evidenceNote": "The contribution statement and affiliations identify material method contributions from this university."
+    },
+    {
+      "recordKey": "science:PAL-2026-007",
+      "entity": {
+        "slug": "osaka-metropolitan-university",
+        "name": "Osaka Metropolitan University",
+        "type": "organization"
+      },
+      "role": "contributed method development",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s42003-026-09519-9",
+      "evidenceNote": "The contribution statement and affiliations identify a material method contribution from this university."
+    },
+    {
+      "recordKey": "science:PAL-2026-007",
+      "entity": {
+        "slug": "ruhr-university-bochum",
+        "name": "Ruhr University Bochum",
+        "type": "organization"
+      },
+      "role": "contributed reproducibility validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s42003-026-09519-9",
+      "evidenceNote": "The contribution statement and affiliation connect Mutterlose's reproducibility work to Ruhr University Bochum."
+    },
+    {
+      "recordKey": "science:PAL-2026-007",
+      "entity": {
+        "slug": "shin-ikegami",
+        "name": "Shin Ikegami",
+        "type": "individual"
+      },
+      "role": "co-conceived the project and led samples, methods, analysis, visualization, and reproducibility",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s42003-026-09519-9",
+      "evidenceNote": "The contribution statement assigns Ikegami material roles across collection, methods, curation, analysis, visualization, and validation."
+    },
+    {
+      "recordKey": "science:PAL-2026-007",
+      "entity": {
+        "slug": "yasuhiro-iba",
+        "name": "Yasuhiro Iba",
+        "type": "individual"
+      },
+      "role": "co-conceived and supervised the project and contributed samples, methods, and validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s42003-026-09519-9",
+      "evidenceNote": "The contribution statement assigns project conception, supervision, collection, methods, and reproducibility to Iba."
+    },
+    {
+      "recordKey": "science:PAL-2026-007",
+      "entity": {
+        "slug": "yusuke-takeda",
+        "name": "Yusuke Takeda",
+        "type": "individual"
+      },
+      "role": "co-conceived the project and developed and validated its methods",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s42003-026-09519-9",
+      "evidenceNote": "The contribution statement assigns conception, method development, and reproducibility verification to Takeda."
+    }
+  ]
+}

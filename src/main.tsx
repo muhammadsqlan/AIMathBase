@@ -8,7 +8,7 @@ import "./styles.css";
 import "./science.css";
 
 const path = window.location.pathname.replace(/\/+$/, "") || "/";
-const RootApp = path === "/math" ? App : ScienceApp;
+const RootApp = path === "/math" || path === "/math/leaderboard" ? App : ScienceApp;
 applyPageMetadata(pageMetadataForPath(path));
 
 createRoot(document.getElementById("root")!).render(

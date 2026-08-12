@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { handleApi } from "./index";
+import worker, { handleApi } from "./index";
 
 async function requestScienceExport(query = "") {
   const url = new URL(`https://scienceboard.test/api/science/export.json${query}`);
@@ -47,7 +47,29 @@ describe("science export API", () => {
     const payload = await response.json() as { total: number };
 
     expect(response.status).toBe(200);
-    expect(payload.total).toBe(25);
+    expect(payload.total).toBe(34);
     expect(response.headers.get("content-disposition")).toContain("science-board-all-");
+  });
+});
+
+describe("legacy Math Board redirect", () => {
+  it("permanently redirects old browser URLs to the canonical Math Board and preserves the query", async () => {
+    const response = await worker.fetch(
+      new Request("https://aimathbase.sqlan.workers.dev/old/path?source=legacy"),
+      {} as Parameters<typeof worker.fetch>[1],
+    );
+
+    expect(response.status).toBe(308);
+    expect(response.headers.get("location")).toBe("https://scienceboard.sqlan.workers.dev/math?source=legacy");
+  });
+
+  it("redirects the internal Mathematics board aliases to the dedicated Math Board", async () => {
+    const response = await worker.fetch(
+      new Request("https://scienceboard.sqlan.workers.dev/boards/mathematics/leaderboard/?view=people"),
+      {} as Parameters<typeof worker.fetch>[1],
+    );
+
+    expect(response.status).toBe(308);
+    expect(response.headers.get("location")).toBe("https://scienceboard.sqlan.workers.dev/math/leaderboard?view=people");
   });
 });

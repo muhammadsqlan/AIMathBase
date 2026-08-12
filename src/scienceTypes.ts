@@ -34,14 +34,11 @@ export interface ScienceRegistryResponse {
   scopeNote: string;
 }
 
-export type BoardStatus = "active" | "researching";
-
 export interface ScienceBoardDefinition {
   slug: string;
   name: string;
   discipline: string | null;
   description: string;
   coverage: string;
-  status: BoardStatus;
   original?: boolean;
 }

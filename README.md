@@ -1,28 +1,30 @@
 # Science Board
 
-Science Board is a provenance-first registry of discoveries made with AI across scientific disciplines. The original AIMathBase experience remains intact as the dedicated [Mathematics board](https://scienceboard.sqlan.workers.dev/math).
+Science Board is a provenance-first registry of discoveries made with AI across scientific disciplines. The former AIMathBase experience is now the dedicated [Math Board](https://scienceboard.sqlan.workers.dev/math); the old hostname redirects there.
 
 The live product follows one rule: **the caveat travels with the claim**. Science records keep the AI contribution, human scientific work, validation stage, source links, novelty scope, and limiting caveat separate. Mathematics keeps its existing outcome, novelty, formal-verification, attribution, and source model.
 
 ## Current reviewed coverage
 
-The cross-science seed census contains 25 reviewed study-level cases in eight populated discipline groups: astronomy; Earth and planetary science; archaeology and paleontology; chemistry and materials; biomedical science; genomics and virology; ecology and animal behaviour; and neuroscience. Twenty-two are Tier A and three are Tier B under the science methodology.
+The cross-science seed census contains 34 reviewed study-level cases in eight populated discipline groups: astronomy; Earth and planetary science; archaeology and paleontology; chemistry and materials; biomedical science; genomics and virology; ecology and animal behaviour; and neuroscience. Thirty are Tier A and four are Tier B under the science methodology.
 
-The Mathematics board contains 42 reviewed records across 25 mathematical fields, with links to papers, formal-proof repositories, original announcements, expert reviews, project pages, and canonical problem trackers.
+Math Board contains 70 reviewed records across 48 mathematical fields, with links to papers, formal-proof repositories, original announcements, expert reviews, project pages, and canonical problem trackers.
 
-These are curated collections, not systematic reviews, claims of completeness, or proof of historical priority. Under-audited boards explicitly display **Research in progress** instead of implying that no discoveries exist.
+These are curated collections, not systematic reviews, claims of completeness, or proof of historical priority. A discipline appears as a public board only after at least one reviewed record is present; zero-result research areas remain in the internal coverage ledger.
 
-Science Board currently exposes 15 broad boards spanning formal, natural, applied, and social sciences. Nine contain reviewed records, including Mathematics; the other six are marked **Research in progress** and define the next audit areas.
+Science Board currently exposes nine populated boards: Math Board plus eight cross-science discipline boards.
 
-## Mathematics board
+## Math Board
 
-The unchanged AIMathBase interface distinguishes:
+Math Board distinguishes:
 
 - `proved`, `disproved`, `discovered`, `formalized`, and `benchmark` outcomes;
 - new results from human–AI work, rediscoveries, formalizations, and capability-only demonstrations;
 - formal kernel checking, publication, expert checking, and reported-but-unverified claims.
 
-Its interface retains full-text search, outcome/novelty/evidence/field filters, evidence drawers, the source-backed lab leaderboard, stable hash links, and its JSON export. Leaderboard rank uses the count of records labelled `new-result`; outcome and verification counts remain separate.
+Its interface retains full-text search, outcome/novelty/evidence/field filters, evidence drawers, stable result hash links, and its JSON export. It also has a local organization and named-contributor leaderboard.
+
+The global leaderboard and every local board use the same metric: one reviewed contribution per eligible record and explicitly attributed entity. All included science records are eligible; Math Board includes records labelled `new-result` or `human-ai`. Shared work gives each named entity one full, non-additive credit. Rankings measure this registry's reviewed attribution, not scientific impact or absolute productivity. Individual attribution is deliberately limited to people with a source-backed, record-specific material role; missing names mean not yet reviewed.
 
 ## Architecture
 
@@ -30,6 +32,7 @@ Its interface retains full-text search, outcome/novelty/evidence/field filters, 
 - Cloudflare Worker API and static-asset delivery
 - Cloudflare D1 for the versioned Mathematics registry
 - A versioned, inspectable cross-science research artifact and public JSON asset
+- A source-backed leaderboard attribution ledger generated into a public JSON asset
 - SQL migrations checked into the repository for Mathematics changes
 - GitHub issue forms for submissions and corrections
 
@@ -67,13 +70,15 @@ pnpm check
 ## Deployment and legacy URL
 
 - Canonical product: `https://scienceboard.sqlan.workers.dev/`
-- Mathematics board: `https://scienceboard.sqlan.workers.dev/math`
-- Legacy AIMathBase hostname: `https://aimathbase.sqlan.workers.dev/` permanently redirects browser navigation to the new Mathematics board.
+- Math Board: `https://scienceboard.sqlan.workers.dev/math`
+- Global leaderboard: `https://scienceboard.sqlan.workers.dev/leaderboard`
+- Legacy AIMathBase hostname: `https://aimathbase.sqlan.workers.dev/` permanently redirects browser navigation to Math Board.
 - Legacy `/api/*` routes remain available for existing integrations.
 
 The two Workers share the same built assets, Worker code, and D1 binding. Deploy the canonical Worker first and the legacy redirect second:
 
 ```bash
+pnpm check
 pnpm cf:deploy
 pnpm cf:deploy:legacy
 ```
@@ -82,7 +87,7 @@ pnpm cf:deploy:legacy
 
 For a public contribution, use the submission issue form and provide direct sources. Submissions are reviewed and added manually.
 
-For Mathematics:
+For Math Board:
 
 1. Add a new numbered SQL migration. Do not rewrite an already-deployed migration.
 2. Include at least one direct evidence link and a specific caveat.
@@ -90,13 +95,13 @@ For Mathematics:
 4. Use the narrowest defensible outcome and novelty labels.
 5. Apply and inspect the migration locally before opening a pull request.
 
-For a science-board record, update the bounded research ledger and regenerate `artifact.json` and `public/data/science-registry.json` from the same reviewed data. Preserve the AI role, human role, evidence stage, tier, source links, exact reported result, and caveat.
+For a science-board record, update the bounded research ledger and regenerate `artifact.json` and `public/data/science-registry.json` from the same reviewed data. Preserve the AI role, human role, evidence stage, tier, source links, exact reported result, and caveat. Add leaderboard attribution only when an organization or individual has a direct source for a material record-level role, then regenerate `public/data/leaderboard-attributions.json`.
 
 See the [Mathematics methodology](./METHODOLOGY.md), [science methodology](./docs/research/ai-science-discoveries-2026-08-02/METHODOLOGY.md), and [contribution guide](./CONTRIBUTING.md).
 
 ## Data reuse
 
-The API exports are intended for research and noncommercial reuse with attribution to Science Board/AIMathBase and the linked original sources. Source papers, repositories, posts, and project pages retain their own licenses and terms.
+The API exports are intended for research and noncommercial reuse with attribution to Science Board/Math Board and the linked original sources. Source papers, repositories, posts, and project pages retain their own licenses and terms.
 
 ## License
 

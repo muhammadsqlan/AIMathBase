@@ -1,6 +1,6 @@
-# AIMathBase methodology
+# Math Board methodology
 
-Version 1.1 — August 2, 2026
+Version 1.3 — August 12, 2026
 
 ## Inclusion rule
 
@@ -37,16 +37,17 @@ An X post can establish provenance for an announcement, but it is not automatica
 - **Expert checked:** named mathematicians or a specialist project report checking the result, without a public formal proof.
 - **Reported:** an announcement exists but stronger independent evidence has not yet been located.
 
-## Leaderboard
+## Leaderboards
 
-The lab leaderboard ranks AI labs and system-building research teams by their number of registry records labelled **New result**. The score is a count, not a weighted points formula.
+Global and board-local leaderboards rank explicitly attributed labs, organizations, teams, and named individuals by reviewed catalog contributions. The count is not a weighted impact score.
 
-- One qualifying registry record contributes one score unit, even when an aggregate source contains several theorems or counterexamples.
-- A shared result contributes one credited record to each named lab or system-building team. Totals across labs can therefore exceed the number of unique registry records.
-- New proofs, new disproofs, and new discoveries are reported separately.
-- Human–AI results, rediscoveries, formalizations, and capability benchmarks remain visible in a lab's credited record total but do not increase its new-result score.
-- Formal checking is an evidence category, not a novelty multiplier, and is reported in a separate column.
-- Attribution is stored per record from the cited artifact. It is not inferred at request time from model-name text.
+- One eligible registry record contributes one unit to each explicitly credited entity. Shared-credit totals are therefore non-additive.
+- Math Board records labelled **New result** or **Human + AI** are eligible. Rediscoveries, formalizations, and capability-only records do not increase the headline rank.
+- Every included strict-ledger science record is eligible, without weighting Tier A against Tier B.
+- Organizations and named individuals are ranked separately.
+- A named person is included only when a primary or authoritative source describes a material record-level role. Ordinary paper authorship or affiliation alone is insufficient.
+- Missing individual attribution means not yet reviewed, not zero contribution.
+- Attribution is stored in a source-backed sidecar ledger or the Math Board's structured lab relation. It is never inferred at request time from model-name or human-role prose.
 
 ## Editorial safeguards
 
@@ -60,6 +61,6 @@ The lab leaderboard ranks AI labs and system-building research teams by their nu
 
 ## Coverage limits
 
-This is an expanding curated registry, not an exhaustive census. The initial research sweep prioritizes public English-language claims with accessible evidence and includes foundational pre-2025 work plus a larger 2025–2026 sample. Missing records should be submitted through GitHub. Priority judgments remain provisional when the source itself has not completed a literature review.
+This is an expanding curated registry, not an exhaustive census. The initial research sweep prioritizes public English-language claims with accessible evidence and includes foundational pre-2025 work plus a larger 2025–2026 sample. The current dated refresh screened public evidence available through August 12, 2026. Missing records should be submitted through GitHub. Priority judgments remain provisional when the source itself has not completed a literature review.
 
-The community-maintained [Erdős Problems AI ledger](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) was used to cross-check tracked problem statuses. The independent [AI Math Index](https://aimath.robertj1.com/) was used as a discovery lead only; summaries in AIMathBase were checked against direct artifacts rather than copied from that index.
+The community-maintained [Erdős Problems AI ledger](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) was used to cross-check tracked problem statuses. The independent [AI Math Index](https://aimath.robertj1.com/) was used as a discovery lead only; summaries in Math Board were checked against direct artifacts rather than copied from that index.
