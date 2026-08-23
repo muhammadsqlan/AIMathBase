@@ -6,9 +6,9 @@ import type { ScienceRecord } from "./scienceTypes";
 const records = scienceArtifact.snapshot.datasets.discoveries as ScienceRecord[];
 
 describe("Science Board registry", () => {
-  it("publishes the bounded 34-record reviewed seed census", () => {
-    expect(records).toHaveLength(34);
-    expect(records.filter((record) => record.validation_tier === "A")).toHaveLength(30);
+  it("publishes the bounded 37-record reviewed seed census", () => {
+    expect(records).toHaveLength(37);
+    expect(records.filter((record) => record.validation_tier === "A")).toHaveLength(33);
     expect(records.filter((record) => record.validation_tier === "B")).toHaveLength(4);
     expect(new Set(records.map((record) => record.id)).size).toBe(records.length);
   });
@@ -39,7 +39,7 @@ describe("Science Board registry", () => {
   });
 
   it("publishes only boards that contain reviewed records", () => {
-    expect(SCIENCE_BOARDS).toHaveLength(9);
+    expect(SCIENCE_BOARDS).toHaveLength(10);
     for (const board of SCIENCE_BOARDS.filter((item) => !item.original)) {
       expect(records.some((record) => record.discipline === board.discipline), board.name).toBe(true);
     }

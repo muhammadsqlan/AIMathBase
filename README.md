@@ -6,13 +6,13 @@ The live product follows one rule: **the caveat travels with the claim**. Scienc
 
 ## Current reviewed coverage
 
-The cross-science seed census contains 34 reviewed study-level cases in eight populated discipline groups: astronomy; Earth and planetary science; archaeology and paleontology; chemistry and materials; biomedical science; genomics and virology; ecology and animal behaviour; and neuroscience. Thirty are Tier A and four are Tier B under the science methodology.
+The cross-science seed census contains 37 reviewed study-level cases in nine populated discipline groups: astronomy; Earth and planetary science; archaeology and paleontology; chemistry and materials; biomedical science; genomics and virology; ecology and animal behaviour; neuroscience; and social and behavioural science. Thirty-three are Tier A and four are Tier B under the science methodology.
 
-Math Board contains 70 reviewed records across 48 mathematical fields, with links to papers, formal-proof repositories, original announcements, expert reviews, project pages, and canonical problem trackers.
+Math Board contains 107 reviewed records across 73 mathematical fields, with links to papers, formal-proof repositories, original announcements, expert reviews, project pages, and canonical problem trackers.
 
 These are curated collections, not systematic reviews, claims of completeness, or proof of historical priority. A discipline appears as a public board only after at least one reviewed record is present; zero-result research areas remain in the internal coverage ledger.
 
-Science Board currently exposes nine populated boards: Math Board plus eight cross-science discipline boards.
+Science Board currently exposes ten populated boards: Math Board plus nine cross-science discipline boards.
 
 ## Math Board
 

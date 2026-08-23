@@ -65,6 +65,13 @@ export const SCIENCE_BOARDS: ScienceBoardDefinition[] = [
     description: "Biodiversity, behaviour, bioacoustics, and ecosystem observations.",
     coverage: "Bioacoustics reviewed so far.",
   },
+  {
+    slug: "social-behavioural",
+    name: "Social & Behavioural Science",
+    discipline: "Other social and behavioural sciences",
+    description: "Cultural transmission, decision making, and machine-discovered strategies.",
+    coverage: "Cultural evolution reviewed so far.",
+  },
 ];
 
 export function boardForDiscipline(discipline: string): ScienceBoardDefinition | undefined {

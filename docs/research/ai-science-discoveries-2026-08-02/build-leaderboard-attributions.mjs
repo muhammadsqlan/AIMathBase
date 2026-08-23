@@ -118,7 +118,7 @@ const attributions = rows
   .sort((left, right) => left.recordKey.localeCompare(right.recordKey) || left.entity.slug.localeCompare(right.entity.slug));
 
 const payload = {
-  updatedAt: "2026-08-12",
+  updatedAt: "2026-08-23",
   metric: "One reviewed contribution per eligible record and explicitly attributed entity; shared credits are non-additive.",
   individualCoverage: "Named contributors only; missing names mean attribution has not been reviewed, not zero contribution.",
   attributions,
