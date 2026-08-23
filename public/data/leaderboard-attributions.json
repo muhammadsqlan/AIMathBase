@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-08-12",
+  "updatedAt": "2026-08-23",
   "metric": "One reviewed contribution per eligible record and explicitly attributed entity; shared credits are non-additive.",
   "individualCoverage": "Named contributors only; missing names mean attribution has not been reviewed, not zero contribution.",
   "attributions": [
@@ -376,6 +376,54 @@
       "evidenceNote": "DeepMind explicitly credits the Williamson collaboration with discovering the new formula."
     },
     {
+      "recordKey": "math:complete-intersection-code-hamming-weights",
+      "entity": {
+        "slug": "eduardo-camps-moreno",
+        "name": "Eduardo Camps Moreno",
+        "type": "individual"
+      },
+      "role": "co-simplified and extended the initial AI-suggested strategy into the final proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.19978",
+      "evidenceNote": "The disclosure distinguishes ChatGPT's early strategy from the authors' independent simplification, complete proof, and generalized Hamming-weight extensions."
+    },
+    {
+      "recordKey": "math:complete-intersection-code-hamming-weights",
+      "entity": {
+        "slug": "flavio-salizzoni",
+        "name": "Flavio Salizzoni",
+        "type": "individual"
+      },
+      "role": "co-simplified and extended the initial AI-suggested strategy into the final proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.19978",
+      "evidenceNote": "The disclosure distinguishes ChatGPT's early strategy from the authors' independent simplification, complete proof, and generalized Hamming-weight extensions."
+    },
+    {
+      "recordKey": "math:complete-intersection-code-hamming-weights",
+      "entity": {
+        "slug": "rodrigo-san-jose",
+        "name": "Rodrigo San-José",
+        "type": "individual"
+      },
+      "role": "co-simplified and extended the initial AI-suggested strategy into the final proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.19978",
+      "evidenceNote": "The disclosure distinguishes ChatGPT's early strategy from the authors' independent simplification, complete proof, and generalized Hamming-weight extensions."
+    },
+    {
+      "recordKey": "math:covering-codes-q6-q7-upper-bounds",
+      "entity": {
+        "slug": "mark-marosi",
+        "name": "Mark Marosi",
+        "type": "individual"
+      },
+      "role": "initiated and guided the autonomous search and released the verified constructions",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.19872",
+      "evidenceNote": "The paper's disclosure assigns Marosi the initiating idea, methodological guidance, compute, and final responsibility around the Claude-produced search, codes, verifier, and manuscript."
+    },
+    {
       "recordKey": "math:critical-sk-overlap-distribution",
       "entity": {
         "slug": "brice-huang",
@@ -688,6 +736,42 @@
       "evidenceNote": "The report identifies Corteel and Lentfer as the problem contributors and describes the problem as arising from their research."
     },
     {
+      "recordKey": "math:fractional-coloring-shadow-tomography-counterexamples",
+      "entity": {
+        "slug": "felix-huber",
+        "name": "Felix Huber",
+        "type": "individual"
+      },
+      "role": "co-verified and contextualized the AI-derived counterexamples",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.20113",
+      "evidenceNote": "The disclosure assigns the main theorems to GPT-5.6 and verification, context, and final responsibility to the three authors."
+    },
+    {
+      "recordKey": "math:fractional-coloring-shadow-tomography-counterexamples",
+      "entity": {
+        "slug": "jedrzej-stempin",
+        "name": "Jędrzej Stempin",
+        "type": "individual"
+      },
+      "role": "co-verified and contextualized the AI-derived counterexamples",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.20113",
+      "evidenceNote": "The disclosure assigns the main theorems to GPT-5.6 and verification, context, and final responsibility to the three authors."
+    },
+    {
+      "recordKey": "math:fractional-coloring-shadow-tomography-counterexamples",
+      "entity": {
+        "slug": "santiago-llorens",
+        "name": "Santiago Llorens",
+        "type": "individual"
+      },
+      "role": "co-verified and contextualized the AI-derived counterexamples",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.20113",
+      "evidenceNote": "The disclosure assigns the main theorems to GPT-5.6 and verification, context, and final responsibility to the three authors."
+    },
+    {
       "recordKey": "math:funsearch-cap-sets",
       "entity": {
         "slug": "alexander-novikov",
@@ -952,6 +1036,42 @@
       "evidenceNote": "The paper identifies Chen's Apex system and the named authors' verification of the results."
     },
     {
+      "recordKey": "math:honeycomb-code-bounds",
+      "entity": {
+        "slug": "fernando-granha-jeronimo",
+        "name": "Fernando Granha Jeronimo",
+        "type": "individual"
+      },
+      "role": "co-designed the framework and finalized and verified every claim and proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.20287",
+      "evidenceNote": "The disclosure credits GPT-5.6 with material exploratory help while assigning final claims, proofs, and responsibility to the three authors."
+    },
+    {
+      "recordKey": "math:honeycomb-code-bounds",
+      "entity": {
+        "slug": "lenny-liu",
+        "name": "Lenny Liu",
+        "type": "individual"
+      },
+      "role": "co-designed the framework and finalized and verified every claim and proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.20287",
+      "evidenceNote": "The disclosure credits GPT-5.6 with material exploratory help while assigning final claims, proofs, and responsibility to the three authors."
+    },
+    {
+      "recordKey": "math:honeycomb-code-bounds",
+      "entity": {
+        "slug": "william-gay",
+        "name": "William Gay",
+        "type": "individual"
+      },
+      "role": "co-designed the framework and finalized and verified every claim and proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.20287",
+      "evidenceNote": "The disclosure credits GPT-5.6 with material exploratory help while assigning final claims, proofs, and responsibility to the three authors."
+    },
+    {
       "recordKey": "math:jacobian-counterexample-dimension-three",
       "entity": {
         "slug": "akhil-mathew",
@@ -1070,6 +1190,66 @@
       "creditEligible": true,
       "evidenceUrl": "https://arxiv.org/abs/2608.03635",
       "evidenceNote": "The acknowledgement says ChatGPT found the proofs and wrote a first draft while Nill is solely responsible for the final version."
+    },
+    {
+      "recordKey": "math:lichiardopol-distinct-directed-cycles",
+      "entity": {
+        "slug": "raphael-steiner",
+        "name": "Raphael Steiner",
+        "type": "individual"
+      },
+      "role": "co-developed the structural proof and checked and integrated the AI-assisted section",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.20012",
+      "evidenceNote": "The paper says the mathematics is human-authored except for one disclosed subsection whose theorem and lemma received ChatGPT assistance."
+    },
+    {
+      "recordKey": "math:lichiardopol-distinct-directed-cycles",
+      "entity": {
+        "slug": "sandra-albrechtsen",
+        "name": "Sandra Albrechtsen",
+        "type": "individual"
+      },
+      "role": "co-developed the structural proof and checked and integrated the AI-assisted section",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.20012",
+      "evidenceNote": "The paper says the mathematics is human-authored except for one disclosed subsection whose theorem and lemma received ChatGPT assistance."
+    },
+    {
+      "recordKey": "math:marton-inner-bound-suboptimality",
+      "entity": {
+        "slug": "mian-huang",
+        "name": "Mian Huang",
+        "type": "individual"
+      },
+      "role": "co-directed the counterexample program and developed and checked the final construction",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.19869",
+      "evidenceNote": "The disclosure records Huang's AI-assisted Markovity, tensorization, and additivity counterexamples and the authors' development of the final sub-optimality proof."
+    },
+    {
+      "recordKey": "math:marton-inner-bound-suboptimality",
+      "entity": {
+        "slug": "yanxiao-liu",
+        "name": "Yanxiao Liu",
+        "type": "individual"
+      },
+      "role": "co-directed the counterexample program and converted intermediate examples into the final result",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.19869",
+      "evidenceNote": "The disclosure records Liu's AI-assisted counterexample work and modification of the intermediate examples into the unconstrained Marton-inner-bound counterexample."
+    },
+    {
+      "recordKey": "math:marton-inner-bound-suboptimality",
+      "entity": {
+        "slug": "yi-liu",
+        "name": "Yi Liu",
+        "type": "individual"
+      },
+      "role": "co-developed, verified, and authored the strict sub-optimality result",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.19869",
+      "evidenceNote": "The paper lists Liu among the authors responsible for the final theorem and proof built from the disclosed human-model counterexample program."
     },
     {
       "recordKey": "math:maxwell-point-charge-counterexample",
@@ -1192,6 +1372,30 @@
       "evidenceNote": "The paper states that GPT-5.6 supplied the proof and the authors verified and prepared it."
     },
     {
+      "recordKey": "math:parallel-quantum-limited-adaptivity-simulation",
+      "entity": {
+        "slug": "qipeng-liu",
+        "name": "Qipeng Liu",
+        "type": "individual"
+      },
+      "role": "co-developed and verified the coupling and limited-adaptivity simulation theorems",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.20297",
+      "evidenceNote": "The disclosure identifies ChatGPT-assisted components while the authors present and take responsibility for the complete restricted-structure simulation framework."
+    },
+    {
+      "recordKey": "math:parallel-quantum-limited-adaptivity-simulation",
+      "entity": {
+        "slug": "saachi-mutreja",
+        "name": "Saachi Mutreja",
+        "type": "individual"
+      },
+      "role": "co-developed and verified the coupling and limited-adaptivity simulation theorems",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.20297",
+      "evidenceNote": "The disclosure identifies ChatGPT-assisted components while the authors present and take responsibility for the complete restricted-structure simulation framework."
+    },
+    {
       "recordKey": "math:pessimal-elections-lower-bound",
       "entity": {
         "slug": "kangning-wang",
@@ -1300,6 +1504,18 @@
       "evidenceNote": "The paper assigns the initial proof to GPT-5.6 and final responsibility and writing to all four authors."
     },
     {
+      "recordKey": "math:random-walk-metropolis-steep-potentials",
+      "entity": {
+        "slug": "sam-power",
+        "name": "Sam Power",
+        "type": "individual"
+      },
+      "role": "identified, refined, verified, and authored the model-assisted assumptions and analysis",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.20279",
+      "evidenceNote": "The disclosure credits Power with recognizing and refining the smoothness connection prompted by ChatGPT and taking responsibility for the quantitative proof."
+    },
+    {
       "recordKey": "math:row-pathwidth-complete-binary-trees",
       "entity": {
         "slug": "jedrzej-hodor",
@@ -1360,6 +1576,18 @@
       "evidenceNote": "The paper separates the human base counterexample from the appendices prepared with GPT-5.6."
     },
     {
+      "recordKey": "math:smooth-random-fast-dynamo-t3",
+      "entity": {
+        "slug": "keefer-rowan",
+        "name": "Keefer Rowan",
+        "type": "individual"
+      },
+      "role": "rewrote, simplified, and hand-verified the AI-originated proof",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.20105",
+      "evidenceNote": "The paper credits the central idea to ChatGPT while stating that Rowan authored and verified the manuscript."
+    },
+    {
       "recordKey": "math:sparse-lattice-eigenfunctions",
       "entity": {
         "slug": "yunlei-wang",
@@ -1370,6 +1598,18 @@
       "creditEligible": true,
       "evidenceUrl": "https://arxiv.org/abs/2608.01673",
       "evidenceNote": "The abstract and disclosure state that the Codex-generated proofs were checked by the author."
+    },
+    {
+      "recordKey": "math:stable-harmonic-maps-optimal-regularity",
+      "entity": {
+        "slug": "xuanyu-li",
+        "name": "Xuanyu Li",
+        "type": "individual"
+      },
+      "role": "directed, selected, independently verified, and authored the model-assisted strategy and proofs",
+      "creditEligible": true,
+      "evidenceUrl": "https://arxiv.org/abs/2608.20272",
+      "evidenceNote": "The disclosure states that Li directed and revised the model assistance, independently verified all proofs, and wrote the manuscript."
     },
     {
       "recordKey": "math:stepsize-acceleration-lower-bound",
@@ -2728,6 +2968,78 @@
       "evidenceNote": "The official article lists multiple authors in University of Hong Kong medical and biomedical units and reports their integrated clinical, metabolomic, and validation study."
     },
     {
+      "recordKey": "science:BIO-2026-035",
+      "entity": {
+        "slug": "moustafa-t-gabr",
+        "name": "Moustafa T. Gabr",
+        "type": "individual"
+      },
+      "role": "co-designed and trained the target models and performed prospective biochemical validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://pubs.acs.org/doi/10.1021/acs.jcim.6c01522",
+      "evidenceNote": "The paper attributes the model development, screening workflow, artifact controls, dose-response confirmation, analysis, and reporting to its two named researchers."
+    },
+    {
+      "recordKey": "science:BIO-2026-035",
+      "entity": {
+        "slug": "somaya-a-abdel-rahman",
+        "name": "Somaya A. Abdel-Rahman",
+        "type": "individual"
+      },
+      "role": "co-designed and trained the target models and performed prospective biochemical validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://pubs.acs.org/doi/10.1021/acs.jcim.6c01522",
+      "evidenceNote": "The paper attributes the model development, screening workflow, artifact controls, dose-response confirmation, analysis, and reporting to its two named researchers."
+    },
+    {
+      "recordKey": "science:BIO-2026-035",
+      "entity": {
+        "slug": "weill-cornell-medicine",
+        "name": "Weill Cornell Medicine",
+        "type": "organization"
+      },
+      "role": "conducted the model development and prospective immune-checkpoint binding study",
+      "creditEligible": true,
+      "evidenceUrl": "https://pubmed.ncbi.nlm.nih.gov/42440345/",
+      "evidenceNote": "The primary paper affiliates both researchers and the complete computational and experimental study with the Molecular Imaging Innovations Institute at Weill Cornell Medicine."
+    },
+    {
+      "recordKey": "science:BIO-2026-036",
+      "entity": {
+        "slug": "columbia-university-irving-medical-center",
+        "name": "Columbia University Irving Medical Center",
+        "type": "organization"
+      },
+      "role": "conducted the prospective immune-checkpoint binder and functional-hit study",
+      "creditEligible": true,
+      "evidenceUrl": "https://pubs.acs.org/doi/full/10.1021/acsmedchemlett.6c00289",
+      "evidenceNote": "The primary paper affiliates both researchers and the complete computational and experimental study with the Department of Radiology at Columbia University Irving Medical Center."
+    },
+    {
+      "recordKey": "science:BIO-2026-036",
+      "entity": {
+        "slug": "moustafa-t-gabr",
+        "name": "Moustafa T. Gabr",
+        "type": "individual"
+      },
+      "role": "co-developed HTS-Oracle X and performed prospective binding and functional validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://pubs.acs.org/doi/full/10.1021/acsmedchemlett.6c00289",
+      "evidenceNote": "The paper attributes the multimodal model, compound selection, affinity experiments, functional assays, analysis, and reporting to its two named researchers."
+    },
+    {
+      "recordKey": "science:BIO-2026-036",
+      "entity": {
+        "slug": "somaya-a-abdel-rahman",
+        "name": "Somaya A. Abdel-Rahman",
+        "type": "individual"
+      },
+      "role": "co-developed HTS-Oracle X and performed prospective binding and functional validation",
+      "creditEligible": true,
+      "evidenceUrl": "https://pubs.acs.org/doi/full/10.1021/acsmedchemlett.6c00289",
+      "evidenceNote": "The paper attributes the multimodal model, compound selection, affinity experiments, functional assays, analysis, and reporting to its two named researchers."
+    },
+    {
       "recordKey": "science:EAR-2020-004",
       "entity": {
         "slug": "bin-liu",
@@ -3770,6 +4082,114 @@
       "creditEligible": true,
       "evidenceUrl": "https://www.nature.com/articles/s42003-026-09519-9",
       "evidenceNote": "The contribution statement assigns conception, method development, and reproducibility verification to Takeda."
+    },
+    {
+      "recordKey": "science:SOC-2026-037",
+      "entity": {
+        "slug": "anne-marie-nussberger",
+        "name": "Anne-Marie Nussberger",
+        "type": "individual"
+      },
+      "role": "co-refined, administered, supervised, visualized, and co-wrote the human experiment",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-026-76113-2",
+      "evidenceNote": "The paper's contribution statement assigns Nussberger methodology, theory, administration, supervision, visualization, and writing roles."
+    },
+    {
+      "recordKey": "science:SOC-2026-037",
+      "entity": {
+        "slug": "iyad-rahwan",
+        "name": "Iyad Rahwan",
+        "type": "individual"
+      },
+      "role": "co-conceived the research and theory and co-wrote the paper",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-026-76113-2",
+      "evidenceNote": "The paper's contribution statement assigns Rahwan conception, experimental methodology, theoretical grounding, and writing roles."
+    },
+    {
+      "recordKey": "science:SOC-2026-037",
+      "entity": {
+        "slug": "levin-brinkmann",
+        "name": "Levin Brinkmann",
+        "type": "individual"
+      },
+      "role": "co-conceived the study, developed its theory, ran the simulation, supervised the experiment, and co-wrote the paper",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-026-76113-2",
+      "evidenceNote": "The paper's contribution statement assigns Brinkmann conception, methodology, theory, simulation, administration, supervision, visualization, and writing roles."
+    },
+    {
+      "recordKey": "science:SOC-2026-037",
+      "entity": {
+        "slug": "max-planck-institute-for-human-development",
+        "name": "Max Planck Institute for Human Development",
+        "type": "organization"
+      },
+      "role": "led the machine player, human experiment, analysis, simulation, supervision, and reporting",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-026-76113-2",
+      "evidenceNote": "Six of seven authors are affiliated with the institute's Center for Humans and Machines, including the researchers assigned the machine-player, implementation, analysis, simulation, and supervision roles."
+    },
+    {
+      "recordKey": "science:SOC-2026-037",
+      "entity": {
+        "slug": "maxime-derex",
+        "name": "Maxime Derex",
+        "type": "individual"
+      },
+      "role": "co-conceived the methodology and theory and co-wrote the paper",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-026-76113-2",
+      "evidenceNote": "The paper's contribution statement assigns Derex conception, experimental methodology, theoretical grounding, and writing roles."
+    },
+    {
+      "recordKey": "science:SOC-2026-037",
+      "entity": {
+        "slug": "sara-bonati",
+        "name": "Sara Bonati",
+        "type": "individual"
+      },
+      "role": "refined the methodology and developed the deep-Q-learning machine player",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-026-76113-2",
+      "evidenceNote": "The paper's contribution statement explicitly assigns Bonati methodology refinement and development of the machine player."
+    },
+    {
+      "recordKey": "science:SOC-2026-037",
+      "entity": {
+        "slug": "thomas-f-eisenmann",
+        "name": "Thomas F. Eisenmann",
+        "type": "individual"
+      },
+      "role": "co-conceived, preregistered, analysed, supervised, and co-wrote the human experiment",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-026-76113-2",
+      "evidenceNote": "The paper's contribution statement assigns Eisenmann conception, methodology, theory, preregistration, formal analysis, administration, supervision, visualization, and writing roles."
+    },
+    {
+      "recordKey": "science:SOC-2026-037",
+      "entity": {
+        "slug": "toulouse-school-of-economics",
+        "name": "Toulouse School of Economics",
+        "type": "organization"
+      },
+      "role": "co-developed the experimental methodology and theoretical grounding",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-026-76113-2",
+      "evidenceNote": "The paper affiliates Maxime Derex with Toulouse School of Economics and assigns him conception, methodology, theoretical grounding, and writing roles."
+    },
+    {
+      "recordKey": "science:SOC-2026-037",
+      "entity": {
+        "slug": "valerii-chirkov",
+        "name": "Valerii Chirkov",
+        "type": "individual"
+      },
+      "role": "refined the methodology and implemented the multigenerational experiment",
+      "creditEligible": true,
+      "evidenceUrl": "https://www.nature.com/articles/s41467-026-76113-2",
+      "evidenceNote": "The paper's contribution statement explicitly assigns Chirkov methodology refinement and experiment implementation."
     }
   ]
 }

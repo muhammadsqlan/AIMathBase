@@ -236,7 +236,7 @@ function ScienceHome() {
           <div className="science-home-metrics" aria-label="Registry totals">
             <span><strong>{registry?.total ?? "—"}</strong> science</span>
             <span><strong>{mathTotal ?? "—"}</strong> mathematics</span>
-            <span>{registry ? formatCutoff(registry.updatedAt) : "12 Aug 2026"}</span>
+            <span>{registry ? formatCutoff(registry.updatedAt) : "23 Aug 2026"}</span>
           </div>
           <label className="science-search">
             <Search size={20} aria-hidden="true" />
@@ -390,7 +390,7 @@ function BoardPage({ board }: { board: ScienceBoardDefinition }) {
         <section className="science-board-hero">
           <p className="science-breadcrumb"><a href="/">Boards</a><span>/</span>{board.name}</p>
           <h1>{board.name}</h1>
-          <div className="science-board-status"><span>{loading ? "— records" : recordCountLabel(boardRecords.length)}</span><span>{registry ? formatCutoff(registry.updatedAt) : "12 Aug 2026"}</span></div>
+          <div className="science-board-status"><span>{loading ? "— records" : recordCountLabel(boardRecords.length)}</span><span>{registry ? formatCutoff(registry.updatedAt) : "23 Aug 2026"}</span></div>
           <nav className="science-board-tabs" aria-label={`${board.name} views`}>
             <a href={`/boards/${board.slug}`} aria-current="page">Records</a>
             <a href={`/boards/${board.slug}/leaderboard`}>Leaderboard</a>

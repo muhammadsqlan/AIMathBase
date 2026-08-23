@@ -1,6 +1,6 @@
 # AI-enabled scientific discoveries: audit method
 
-**Cut-off:** 12 August 2026
+**Cut-off:** 23 August 2026
 
 **Status:** high-confidence seed census, not an exhaustive catalog
 
@@ -43,13 +43,13 @@ Conventional automation, simulation, database search, or optimization is not aut
 
 ## Search and source procedure
 
-The initial sweep used cross-field queries for AI- or machine-learning-enabled discovery in astronomy, planetary and Earth science, archaeology, paleontology, materials, chemistry, biology, medicine, genomics, virology, ecology, animal behaviour, neuroscience, and physics. Candidate claims were then checked against primary papers, DOI records, public scientific registries, or official scientific institutions. Review and source checking continued through the cut-off date.
+The initial sweep used cross-field queries for AI- or machine-learning-enabled discovery in astronomy, planetary and Earth science, archaeology, paleontology, materials, chemistry, biology, medicine, genomics, virology, ecology, animal behaviour, neuroscience, physics, and social and behavioural science. Candidate claims were then checked against primary papers, DOI records, public scientific registries, or official scientific institutions. Review and source checking continued through the cut-off date.
 
 The source columns in `discoveries.csv` preserve the primary URL plus one supporting URL when useful. The exclusions ledger records influential near-misses so future work does not repeatedly inflate the catalog with predictions, rediscoveries, capability demonstrations, or disputed novelty.
 
 ## Coverage and limitations
 
-The 34 included rows cover eight broad discipline groups. Biomedical science is deliberately overrepresented because it currently offers the clearest end-to-end chain from AI selection or generation to laboratory or clinical testing. Physics, botany, agriculture, climate science, oceanography, and several areas of biology remain under-audited; zero included rows means **no strict case was added in this sweep**, not that none exists.
+The 37 included rows cover nine broad discipline groups. Biomedical science is deliberately overrepresented because it currently offers the clearest end-to-end chain from AI selection or generation to laboratory or clinical testing. Social and behavioural science is represented by one controlled cultural-transmission experiment and remains under-audited, as do physics, botany, agriculture, climate science, oceanography, and several areas of biology; zero included rows means **no strict case was added in this sweep**, not that none exists.
 
 Other limitations:
 
@@ -65,7 +65,7 @@ Other limitations:
 - **Question:** Which discipline groups are represented in this reviewed seed catalog?
 - **Takeaway:** Biomedical cases dominate this first pass; the chart measures audit coverage, not scientific importance or the number of objects discovered.
 - **Form:** sorted horizontal bar chart, one measure (`included_cases`) by discipline.
-- **Data:** eight rows, retaining Tier A, Tier B, earliest-year, and latest-year context for auditability.
+- **Data:** nine rows, retaining Tier A, Tier B, earliest-year, and latest-year context for auditability.
 - **Scale:** zero baseline; exact case counts; no redundant legend.
 - **Palette:** single blue root plus neutral scaffolding; category identity comes from labels and order, not color.
 - **Delivery:** native chart in `artifact.json`, packaged into the self-contained `report.html` reader.

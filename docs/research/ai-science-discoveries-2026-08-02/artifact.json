@@ -4,8 +4,8 @@
     "version": 1,
     "surface": "report",
     "title": "AI-enabled scientific discoveries: audited seed census",
-    "description": "A provenance-first cross-science ledger through 12 August 2026, separating observed or experimentally supported findings from candidate atlases, rediscoveries, validations, and capability demonstrations.",
-    "generatedAt": "2026-08-12T20:00:54+05:00",
+    "description": "A provenance-first cross-science ledger through 23 August 2026, separating observed or experimentally supported findings from candidate atlases, rediscoveries, validations, and capability demonstrations.",
+    "generatedAt": "2026-08-23T04:06:20+05:00",
     "cards": [
       {
         "id": "reviewed_cases_card",
@@ -64,13 +64,13 @@
       {
         "id": "cases_by_discipline_chart",
         "title": "Included cases by discipline",
-        "subtitle": "Reviewed study-level cases through 12 Aug 2026; this measures audit coverage, not comparable scientific output",
+        "subtitle": "Reviewed study-level cases through 23 Aug 2026; this measures audit coverage, not comparable scientific output",
         "intent": "comparison",
         "question": "Which discipline groups are represented in this reviewed seed catalog?",
         "rationale": "A sorted horizontal bar chart makes the long discipline labels readable and exposes the seed audit's biomedical concentration without treating heterogeneous object counts as comparable.",
         "comparisonContext": {
           "baseline": "Zero included cases",
-          "denominator": "34 reviewed study-level cases",
+          "denominator": "37 reviewed study-level cases",
           "grain": "Broad discipline group",
           "normalization": "Unweighted case count",
           "semanticFamily": "Audit coverage",
@@ -137,7 +137,7 @@
           "kind": "sequential",
           "name": "blue"
         },
-        "maxRows": 8,
+        "maxRows": 9,
         "compatibleTypes": [
           "horizontalBar",
           "bar",
@@ -303,13 +303,13 @@
         "query": {
           "engine": "sqlite",
           "language": "sql",
-          "id": "discovery-summary-2026-08-12",
-          "sql": "SELECT COUNT(*) AS reviewed_cases, COUNT(DISTINCT discipline) AS discipline_groups, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, '2026-08-12' AS cut_off_date FROM discoveries;",
+          "id": "discovery-summary-2026-08-23",
+          "sql": "SELECT COUNT(*) AS reviewed_cases, COUNT(DISTINCT discipline) AS discipline_groups, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, '2026-08-23' AS cut_off_date FROM discoveries;",
           "description": "Reconciles the included row count, represented disciplines, and validation tiers.",
-          "executed_at": "2026-08-12T20:00:54+05:00",
+          "executed_at": "2026-08-23T04:06:20+05:00",
           "filters": [
             "Input table discoveries is imported from discoveries.csv with its header row",
-            "Cut-off date: 2026-08-12",
+            "Cut-off date: 2026-08-23",
             "One row per reviewed study-level case"
           ],
           "metric_definitions": [
@@ -330,13 +330,13 @@
         "query": {
           "engine": "sqlite",
           "language": "sql",
-          "id": "discipline-coverage-2026-08-12",
+          "id": "discipline-coverage-2026-08-23",
           "sql": "SELECT discipline, COUNT(*) AS included_cases, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, MIN(CAST(publication_year AS INTEGER)) AS earliest_year, MAX(CAST(publication_year AS INTEGER)) AS latest_year, ROUND(1.0 * COUNT(*) / (SELECT COUNT(*) FROM discoveries), 3) AS catalog_share_pct FROM discoveries GROUP BY discipline ORDER BY included_cases DESC, discipline ASC;",
           "description": "Aggregates reviewed cases by broad discipline while retaining tier, year-range, and catalog-share context.",
-          "executed_at": "2026-08-12T20:00:54+05:00",
+          "executed_at": "2026-08-23T04:06:20+05:00",
           "filters": [
             "Input table discoveries is imported from discoveries.csv with its header row",
-            "Cut-off date: 2026-08-12",
+            "Cut-off date: 2026-08-23",
             "Unweighted count of study-level cases"
           ],
           "metric_definitions": [
@@ -355,12 +355,12 @@
         "query": {
           "engine": "sqlite",
           "language": "sql",
-          "id": "discovery-detail-2026-08-12",
+          "id": "discovery-detail-2026-08-23",
           "sql": "SELECT id, CAST(publication_year AS INTEGER) AS publication_year, discipline, field, title, discovery_class, ai_role, human_role, evidence_stage, validation_tier, novelty_scope, reported_result, primary_source_url, supporting_source_url, caveat FROM discoveries ORDER BY publication_year DESC, id ASC;",
           "description": "Study-level cases meeting the five-part inclusion rule, with primary links and explicit evidence boundaries.",
-          "executed_at": "2026-08-12T20:00:54+05:00",
+          "executed_at": "2026-08-23T04:06:20+05:00",
           "filters": [
-            "Cut-off date: 2026-08-12",
+            "Cut-off date: 2026-08-23",
             "One row per reviewed study-level case, not per discovered object",
             "Requires a material AI role, a specific scientific novelty claim, and inspectable primary or authoritative evidence",
             "Predictions without corroboration, rediscoveries, validation-only cases, and capability demonstrations are excluded from the strict ledger"
@@ -382,12 +382,12 @@
         "query": {
           "engine": "sqlite",
           "language": "sql",
-          "id": "exclusion-detail-2026-08-12",
+          "id": "exclusion-detail-2026-08-23",
           "sql": "SELECT id, year, area, claim_or_system, classification, why_not_counted_as_a_strict_discovery, source_url, revisit_condition FROM exclusions ORDER BY year DESC, id ASC;",
           "description": "Influential claims kept outside the strict discovery count because they are validation-only, predictive, rediscovered, contested, or capability demonstrations.",
-          "executed_at": "2026-08-12T20:00:54+05:00",
+          "executed_at": "2026-08-23T04:06:20+05:00",
           "filters": [
-            "Reviewed through 2026-08-12",
+            "Reviewed through 2026-08-23",
             "Exclusion is methodological and may be revisited when evidence changes"
           ],
           "tables_used": [
@@ -402,10 +402,10 @@
         "query": {
           "engine": "sqlite",
           "language": "sql",
-          "id": "coverage-detail-2026-08-12",
+          "id": "coverage-detail-2026-08-23",
           "sql": "SELECT discipline, CAST(included_cases AS INTEGER) AS included_cases, review_status, what_was_covered, main_gap_or_next_search FROM coverage ORDER BY included_cases DESC, discipline ASC;",
           "description": "Coverage status and known gaps for this first cross-science sweep.",
-          "executed_at": "2026-08-12T20:00:54+05:00",
+          "executed_at": "2026-08-23T04:06:20+05:00",
           "filters": [
             "Included-case counts reconcile to discoveries.csv",
             "Zero means no strict case was added in this sweep, not proof that none exists"
@@ -423,7 +423,7 @@
           "engine": "document",
           "language": "markdown",
           "description": "Definitions, inclusion rule, validation tiers, source procedure, limitations, and requirements for a living registry.",
-          "executed_at": "2026-08-12T20:00:54+05:00",
+          "executed_at": "2026-08-23T04:06:20+05:00",
           "tables_used": [
             "METHODOLOGY.md"
           ]
@@ -439,13 +439,13 @@
       {
         "id": "scope_block",
         "type": "markdown",
-        "body": "**Evidence cut-off: 12 August 2026.** This is a high-confidence, cross-science seed catalog—not a claim to have found every AI-enabled discovery ever made. No exhaustive global index exists, and the meaning of both *AI* and *discovery* varies by field.",
+        "body": "**Evidence cut-off: 23 August 2026.** This is a high-confidence, cross-science seed catalog—not a claim to have found every AI-enabled discovery ever made. No exhaustive global index exists, and the meaning of both *AI* and *discovery* varies by field.",
         "sourceId": "methodology_source"
       },
       {
         "id": "executive_summary_block",
         "type": "markdown",
-        "body": "## Executive summary\n\nThe audit found **34 source-backed study-level cases across eight discipline groups**. Thirty have case-appropriate empirical or observational corroboration (Tier A); four are published computational or statistical results with partial validation (Tier B). The strongest pattern is not autonomous science: in nearly every case, AI searched or generated at scale while researchers framed the problem, ran instruments or experiments, verified candidates, and interpreted the result.",
+        "body": "## Executive summary\n\nThe audit found **37 source-backed study-level cases across nine discipline groups**. Thirty-three have case-appropriate empirical or observational corroboration (Tier A); four are published computational or statistical results with partial validation (Tier B). The strongest pattern is not autonomous science: in nearly every case, AI searched or generated at scale while researchers framed the problem, ran instruments or experiments, verified candidates, and interpreted the result.",
         "sourceId": "summary_source"
       },
       {
@@ -466,7 +466,7 @@
       {
         "id": "findings_block",
         "type": "markdown",
-        "body": "- **AI has contributed to genuine discoveries**, including planets and radio bursts, field-verified geoglyphs, a new fossil species, hidden earthquake populations, experimentally tested materials and drug candidates, and new biological or neural patterns.\n- **Evidence stage matters more than the word ‘discovered’.** A field-verified geoglyph, a mouse-tested antibiotic, a phase 2a drug candidate, and a predicted stable crystal do not carry the same evidential weight.\n- **Large headline totals are usually candidate or mapping counts.** The ledger does not add 109,956 craters, 381,000 predicted crystals, and one clinical candidate into a meaningless grand total.\n- **Human–AI attribution is inseparable.** Even the most autonomous workflow here relied on human-built instruments, datasets, objectives, safeguards, and later scientific interpretation.\n- **Biomedical science remains the largest group (14 of 34 cases).** That reflects both a dense experimental literature and this first-pass search, not proof that AI is scientifically more productive there than everywhere else.",
+        "body": "- **AI has contributed to genuine discoveries**, including planets and radio bursts, field-verified geoglyphs, a new fossil species, hidden earthquake populations, experimentally tested materials and drug candidates, new biological or neural patterns, and a machine-discovered strategy tested in human cultural transmission.\n- **Evidence stage matters more than the word ‘discovered’.** A field-verified geoglyph, a mouse-tested antibiotic, a phase 2a drug candidate, a human behavioral experiment, and a predicted stable crystal do not carry the same evidential weight.\n- **Large headline totals are usually candidate or mapping counts.** The ledger does not add 109,956 craters, 381,000 predicted crystals, and one clinical candidate into a meaningless grand total.\n- **Human–AI attribution is inseparable.** Even the most autonomous workflow here relied on human-built instruments, datasets, objectives, safeguards, and later scientific interpretation.\n- **Biomedical science remains the largest group (16 of 37 cases).** That reflects both a dense experimental literature and this first-pass search, not proof that AI is scientifically more productive there than everywhere else.",
         "sourceId": "discoveries_source"
       },
       {
@@ -488,7 +488,7 @@
       {
         "id": "selected_sources_block",
         "type": "markdown",
-        "body": "## Selected primary evidence\n\n- [Kepler neural-network planet search](https://science.nasa.gov/universe/exoplanets/discovery-of-eight-planets-makes-alien-system-the-first-to-tie-with-our-solar-system/)\n- [AI-accelerated Nazca survey](https://doi.org/10.1073/pnas.2407652121)\n- [Oldest sepioid found through zero-shot fossil mining](https://www.nature.com/articles/s42003-026-09519-9)\n- [GNoME material-stability atlas](https://www.nature.com/articles/s41586-023-06735-9)\n- [Generative de novo antibiotics](https://doi.org/10.1016/j.cell.2025.07.033)\n- [Co-Scientist biomedical validations](https://www.nature.com/articles/s41586-026-10644-y)\n- [East Antarctic upper-mantle earthquakes](https://doi.org/10.1126/science.aea9895)\n- [Sperm-whale coda structure](https://www.nature.com/articles/s41467-024-47221-8)"
+        "body": "## Selected primary evidence\n\n- [Kepler neural-network planet search](https://science.nasa.gov/universe/exoplanets/discovery-of-eight-planets-makes-alien-system-the-first-to-tie-with-our-solar-system/)\n- [AI-accelerated Nazca survey](https://doi.org/10.1073/pnas.2407652121)\n- [Oldest sepioid found through zero-shot fossil mining](https://www.nature.com/articles/s42003-026-09519-9)\n- [GNoME material-stability atlas](https://www.nature.com/articles/s41586-023-06735-9)\n- [Generative de novo antibiotics](https://doi.org/10.1016/j.cell.2025.07.033)\n- [Co-Scientist biomedical validations](https://www.nature.com/articles/s41586-026-10644-y)\n- [East Antarctic upper-mantle earthquakes](https://doi.org/10.1126/science.aea9895)\n- [Sperm-whale coda structure](https://www.nature.com/articles/s41467-024-47221-8)\n- [Machine-strategy cultural transmission](https://www.nature.com/articles/s41467-026-76113-2)"
       },
       {
         "id": "exclusions_heading_block",
@@ -521,7 +521,7 @@
       {
         "id": "questions_block",
         "type": "markdown",
-        "body": "## Questions before product integration\n\n- Should the registry include theoretical and computational discoveries before physical validation?\n- Should social and behavioural sciences be in scope, or should the first expansion stay with natural science and archaeology?\n- Which fields require a subject-matter reviewer before publication?\n- What update cadence and correction policy will keep 2026-era claims current?",
+        "body": "## Questions before product integration\n\n- Should the registry include theoretical and computational discoveries before physical validation?\n- Which additional social and behavioural fields need dedicated evidence rules?\n- Which fields require a subject-matter reviewer before publication?\n- What update cadence and correction policy will keep 2026-era claims current?",
         "sourceId": "methodology_source"
       },
       {
@@ -540,27 +540,27 @@
   },
   "snapshot": {
     "version": 1,
-    "generatedAt": "2026-08-12T20:00:54+05:00",
+    "generatedAt": "2026-08-23T04:06:20+05:00",
     "status": "ready",
     "datasets": {
       "summary": [
         {
-          "reviewed_cases": 34,
-          "discipline_groups": 8,
-          "tier_a_cases": 30,
+          "reviewed_cases": 37,
+          "discipline_groups": 9,
+          "tier_a_cases": 33,
           "tier_b_cases": 4,
-          "cut_off_date": "2026-08-12"
+          "cut_off_date": "2026-08-23"
         }
       ],
       "discipline_summary": [
         {
           "discipline": "Biomedical science",
-          "included_cases": 14,
-          "tier_a_cases": 14,
+          "included_cases": 16,
+          "tier_a_cases": 16,
           "tier_b_cases": 0,
           "earliest_year": 2020,
           "latest_year": 2026,
-          "catalog_share_pct": 0.412
+          "catalog_share_pct": 0.432
         },
         {
           "discipline": "Materials and chemistry",
@@ -569,7 +569,7 @@
           "tier_b_cases": 2,
           "earliest_year": 2020,
           "latest_year": 2026,
-          "catalog_share_pct": 0.176
+          "catalog_share_pct": 0.162
         },
         {
           "discipline": "Neuroscience",
@@ -578,7 +578,7 @@
           "tier_b_cases": 0,
           "earliest_year": 2024,
           "latest_year": 2026,
-          "catalog_share_pct": 0.118
+          "catalog_share_pct": 0.108
         },
         {
           "discipline": "Astronomy",
@@ -587,7 +587,7 @@
           "tier_b_cases": 0,
           "earliest_year": 2017,
           "latest_year": 2024,
-          "catalog_share_pct": 0.088
+          "catalog_share_pct": 0.081
         },
         {
           "discipline": "Archaeology and paleontology",
@@ -596,7 +596,7 @@
           "tier_b_cases": 0,
           "earliest_year": 2024,
           "latest_year": 2026,
-          "catalog_share_pct": 0.059
+          "catalog_share_pct": 0.054
         },
         {
           "discipline": "Ecology and animal behaviour",
@@ -605,7 +605,7 @@
           "tier_b_cases": 0,
           "earliest_year": 2024,
           "latest_year": 2026,
-          "catalog_share_pct": 0.059
+          "catalog_share_pct": 0.054
         },
         {
           "discipline": "Planetary and Earth science",
@@ -614,7 +614,7 @@
           "tier_b_cases": 1,
           "earliest_year": 2020,
           "latest_year": 2026,
-          "catalog_share_pct": 0.059
+          "catalog_share_pct": 0.054
         },
         {
           "discipline": "Genomics and virology",
@@ -623,7 +623,16 @@
           "tier_b_cases": 1,
           "earliest_year": 2024,
           "latest_year": 2024,
-          "catalog_share_pct": 0.029
+          "catalog_share_pct": 0.027
+        },
+        {
+          "discipline": "Other social and behavioural sciences",
+          "included_cases": 1,
+          "tier_a_cases": 1,
+          "tier_b_cases": 0,
+          "earliest_year": 2026,
+          "latest_year": 2026,
+          "catalog_share_pct": 0.027
         }
       ],
       "discoveries": [
@@ -1204,6 +1213,57 @@
           "primary_source_url": "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1828806/full",
           "supporting_source_url": "https://doi.org/10.5281/zenodo.21447176",
           "caveat": "The findings are hypothesis-generating associations: qPCR measured transcription in one male rat stress model with six animals per group, not mitochondrial function, and no experiment showed that DCHS1 or HS3ST2 causally regulates mitochondrial quality control or human depression."
+        },
+        {
+          "id": "BIO-2026-035",
+          "publication_year": 2026,
+          "discipline": "Biomedical science",
+          "field": "Immunotherapy drug discovery",
+          "title": "HTS-Oracle v2 immune-checkpoint binders across four targets",
+          "discovery_class": "prospective AI-guided small-molecule binder discovery",
+          "ai_role": "Target-specific scaffold-aware models ranked an 8,960-compound protein-mimetic library for CD28, ICOS, LAG-3, and TIGIT and selected 25 compounds per target for prospective testing.",
+          "human_role": "Somaya A. Abdel-Rahman and Moustafa T. Gabr designed and trained the models, performed full-library and selected-compound TRIC screening, removed fluorescence and aggregation artifacts, confirmed dose-response binding affinities, and interpreted the results.",
+          "evidence_stage": "prospective biochemical binding screens with orthogonal dose-response confirmation",
+          "validation_tier": "A",
+          "novelty_scope": "experimentally validated small-molecule binders for four immune-checkpoint targets from one bounded library",
+          "reported_result": "Of 25 AI-selected compounds per target, 4 CD28, 5 ICOS, 4 LAG-3, and 6 TIGIT binders were dose-response validated, corresponding to 16%, 20%, 16%, and 24% hit rates and capturing 67-80% of the confirmed hits in the full 8,960-compound screens.",
+          "primary_source_url": "https://pubs.acs.org/doi/10.1021/acs.jcim.6c01522",
+          "supporting_source_url": "https://pubmed.ncbi.nlm.nih.gov/42440345/",
+          "caveat": "These are biochemically validated protein binders from one library, not proven functional modulators, therapeutic candidates with cellular or animal efficacy, safe drugs, or clinical treatments."
+        },
+        {
+          "id": "BIO-2026-036",
+          "publication_year": 2026,
+          "discipline": "Biomedical science",
+          "field": "Immunotherapy drug discovery",
+          "title": "HTS-Oracle X binders for CD28, TIM-3, and VISTA",
+          "discovery_class": "prospective AI-guided small-molecule binder and functional-hit discovery",
+          "ai_role": "A multimodal ChemBERTa and RDKit cross-attention model trained on continuous TRIC signals and uncertainty-ranked a prospective 100,160-compound library for CD28, TIM-3, and VISTA.",
+          "human_role": "Somaya A. Abdel-Rahman and Moustafa Gabr designed and trained the system, selected and tested 150 ranked compounds, confirmed dose-response affinity, and performed immune-cell and tumour co-culture functional assays.",
+          "evidence_stage": "prospective biochemical binding, affinity measurement, and in-vitro functional co-culture validation",
+          "validation_tier": "A",
+          "novelty_scope": "new nanomolar immune-checkpoint binders with on-target in-vitro functional activity",
+          "reported_result": "Forty-five of 150 selected compounds were dose-response-confirmed binders, including 16 sub-micromolar hits; the top CD28, TIM-3, and VISTA hits had affinities of 233, 249, and 345 nM and showed on-target activity in immune-cell and tumour co-culture assays.",
+          "primary_source_url": "https://pubs.acs.org/doi/full/10.1021/acsmedchemlett.6c00289",
+          "supporting_source_url": "https://doi.org/10.1021/acsmedchemlett.6c00289",
+          "caveat": "The findings establish binding and in-vitro functional activity, not animal efficacy, safety, therapeutic benefit, or clinical validation; they cover three targets and one prospective library."
+        },
+        {
+          "id": "SOC-2026-037",
+          "publication_year": 2026,
+          "discipline": "Other social and behavioural sciences",
+          "field": "Cultural evolution and decision making",
+          "title": "Propagation and preservation of an AI-discovered problem-solving strategy in human culture",
+          "discovery_class": "machine-strategy discovery and cultural-transmission finding",
+          "ai_role": "A deep-Q-learning agent explored 1,000 reward networks over 20,000 epochs and discovered a counterintuitive optimal strategy—accepting early losses to reach larger later rewards—in less than five minutes.",
+          "human_role": "Levin Brinkmann, Thomas F. Eisenmann, Anne-Marie Nussberger, Maxime Derex, Sara Bonati, Valerii Chirkov, and Iyad Rahwan designed, preregistered, implemented, analysed, simulated, and supervised a 1,155-participant multigenerational experiment and interpreted the cultural-transmission results.",
+          "evidence_stage": "peer-reviewed preregistered human experiment with agent-based simulation and public code and data",
+          "validation_tier": "A",
+          "novelty_scope": "machine-discovered strategy plus experimentally measured human transmission and preservation pattern",
+          "reported_result": "Only one of 600 participants in human-only populations independently discovered the optimal strategy. All 15 human-machine populations transmitted it to the next generation, nine preserved it through every human generation, and every final-generation participant in those populations descended through a machine-origin cultural lineage.",
+          "primary_source_url": "https://www.nature.com/articles/s41467-026-76113-2",
+          "supporting_source_url": "https://doi.org/10.5281/zenodo.18547122",
+          "caveat": "The result is confined to a controlled online reward-network task with asymmetric exploration budgets: the strategy was rare rather than impossible for humans, six of 15 human-machine populations lost it before the final generation, and the agent-based simulation is exploratory rather than a real-world cultural replication."
         }
       ],
       "exclusions": [
@@ -1476,85 +1536,155 @@
           "why_not_counted_as_a_strict_discovery": "Researchers fabricated and measured the composite first; machine-learning models were then developed to predict its already measured electrochemical waveform, so AI did not materially produce the material or a new scientific relationship.",
           "source_url": "https://link.springer.com/article/10.1007/s10853-026-13465-6",
           "revisit_condition": "Reassess if AI prospectively selects a new composition or condition that is then independently fabricated and tested."
+        },
+        {
+          "id": "EX-028",
+          "year": "2026",
+          "area": "Atmospheric science",
+          "claim_or_system": "AIFS-TC tropical-cyclone intensity correction",
+          "classification": "prediction capability",
+          "why_not_counted_as_a_strict_discovery": "Claude Fable 5 autonomously designed a post-processing correction that reaches a strong forecasting benchmark, but the work predicts established future wind-speed and pressure quantities and does not report a new natural object, mechanism, or independently validated relationship.",
+          "source_url": "https://arxiv.org/abs/2608.09959",
+          "revisit_condition": "Include in a capability or forecasting-method registry, or reassess if the system reveals and independently validates a previously unknown cyclone mechanism or precursor."
+        },
+        {
+          "id": "EX-029",
+          "year": "2026",
+          "area": "Solar physics",
+          "claim_or_system": "EarlyDetect active-region emergence forecast",
+          "classification": "prediction benchmark",
+          "why_not_counted_as_a_strict_discovery": "The Transformer improves forecasting of an already studied continuum-intensity decrease and is tested on five held-out active regions, but the paper builds on established LSTM and helioseismic precursor work and does not independently establish a new solar object, mechanism, or physical relationship.",
+          "source_url": "https://doi.org/10.1029/2025JH001207",
+          "revisit_condition": "Reassess if a model-originated precursor relationship is independently corroborated as new solar physics; keep the present work in a forecasting-capability registry."
+        },
+        {
+          "id": "EX-030",
+          "year": "2026",
+          "area": "Materials science",
+          "claim_or_system": "MatEvolve agentic permanent-magnet crystal candidates",
+          "classification": "computational candidates",
+          "why_not_counted_as_a_strict_discovery": "The agent proposed rare-earth-lean crystal structures and six property-targeted candidates were on the computed convex hull with predicted saturation magnetization above one tesla, but the evidence is DFT-only and the paper explicitly describes computational discoveries.",
+          "source_url": "https://arxiv.org/abs/2608.15900",
+          "revisit_condition": "Reassess a specific structure after synthesis, structural characterization, and direct magnetic-property measurement."
+        },
+        {
+          "id": "EX-031",
+          "year": "2026",
+          "area": "Materials science",
+          "claim_or_system": "ALKEMIE Agent autonomous computational-materials workflow",
+          "classification": "capability demonstration",
+          "why_not_counted_as_a_strict_discovery": "The source demonstrates an agentic platform across computational-materials tasks but does not isolate a specific new material, mechanism, or empirically verified scientific finding attributable to the agent.",
+          "source_url": "https://arxiv.org/abs/2608.15776",
+          "revisit_condition": "Reassess a named agent-originated object or relationship after explicit novelty analysis and physical validation."
+        },
+        {
+          "id": "EX-032",
+          "year": "2026",
+          "area": "Materials science",
+          "claim_or_system": "Deep-learning prediction of carrier mobility in strongly anharmonic materials",
+          "classification": "prediction benchmark",
+          "why_not_counted_as_a_strict_discovery": "The aiKG surrogate reproduces an established ab-initio carrier-mobility calculation at lower stated cost; the source does not identify a newly discovered material, object, or independently validated physical relationship.",
+          "source_url": "https://arxiv.org/abs/2608.19053",
+          "revisit_condition": "Reassess a specific model-originated material or relationship after independent calculation and experimental validation."
+        },
+        {
+          "id": "EX-033",
+          "year": "2026",
+          "area": "Quantitative linguistics",
+          "claim_or_system": "Zipf abbreviation bounds for Chinese character stroke counts",
+          "classification": "evidence boundary",
+          "why_not_counted_as_a_strict_discovery": "Claude reportedly performed the analysis and people recomputed the numerics, but the result is an arXiv-only statistical pattern study without the peer review, independent replication, or human experimental corroboration required for the new social and behavioural board.",
+          "source_url": "https://arxiv.org/abs/2608.15229",
+          "revisit_condition": "Reassess after peer review or independent replication confirms the model-originated linguistic relationship."
+        },
+        {
+          "id": "EX-034",
+          "year": "2026",
+          "area": "Materials science",
+          "claim_or_system": "JANUS disordered-material and defect candidates",
+          "classification": "computational candidates",
+          "why_not_counted_as_a_strict_discovery": "The neural sampler and LLM-guided workflow proposed previously unexplored diamond and silicon defect complexes and alloy tradeoffs that received hybrid-functional DFT checks, but none was synthesized or experimentally characterized and the authors do not claim definitive quantum-engineering candidates.",
+          "source_url": "https://arxiv.org/abs/2608.19116",
+          "revisit_condition": "Reassess a named defect or alloy after synthesis or observation and direct optical, spin, structural, or mechanical measurement."
         }
       ],
       "coverage": [
         {
           "discipline": "Astronomy",
           "included_cases": 3,
-          "review_status": "seed audit complete",
-          "what_was_covered": "Exoplanets, radio transients, autonomous transient classification",
+          "review_status": "seed audit partial; refreshed through 2026-08-23",
+          "what_was_covered": "Exoplanets, radio transients, autonomous transient classification, and active-region forecasting screened",
           "main_gap_or_next_search": "Systematic sweep of stellar, galactic, gravitational-wave, and cosmology literature."
         },
         {
           "discipline": "Planetary and Earth science",
           "included_cases": 2,
-          "review_status": "seed audit partial",
-          "what_was_covered": "Lunar mapping and seismology",
+          "review_status": "seed audit partial; refreshed through 2026-08-23",
+          "what_was_covered": "Lunar mapping and seismology; tropical-cyclone forecasting screened",
           "main_gap_or_next_search": "Climate, oceanography, atmospheric chemistry, hydrology, mineralogy, and remote-sensing discoveries need dedicated reviews."
         },
         {
           "discipline": "Archaeology and paleontology",
           "included_cases": 2,
-          "review_status": "seed audit partial",
+          "review_status": "seed audit partial; refreshed through 2026-08-23",
           "what_was_covered": "Nazca survey and fossil segmentation",
           "main_gap_or_next_search": "Broader satellite archaeology, paleoanthropology, and fossil-tomography literature needs systematic screening."
         },
         {
           "discipline": "Materials and chemistry",
           "included_cases": 6,
-          "review_status": "seed audit partial; refreshed through 2026-08-12",
-          "what_was_covered": "Closed-loop formulation and synthesis, crystal prediction, generative material design, ML-guided aerogels, and catalyst screening",
+          "review_status": "seed audit partial; refreshed through 2026-08-23",
+          "what_was_covered": "Closed-loop formulation and synthesis, crystal prediction, generative material design, ML-guided aerogels, catalyst screening, and recent computational-agent candidates",
           "main_gap_or_next_search": "Catalysis, reaction discovery, polymers, batteries, and contested autonomous-lab claims still need target-by-target novelty audits."
         },
         {
           "discipline": "Biomedical science",
-          "included_cases": 14,
-          "review_status": "seed audit strong but not exhaustive; refreshed through 2026-08-12",
-          "what_was_covered": "Antibiotics, senolytics, fibrosis, cancer, ophthalmology, trauma endotypes, reproductive genomics, and cardiometabolic signatures",
+          "included_cases": 16,
+          "review_status": "seed audit strong but not exhaustive; refreshed through 2026-08-23",
+          "what_was_covered": "Antibiotics, senolytics, fibrosis, cancer, ophthalmology, trauma endotypes, reproductive genomics, cardiometabolic signatures, and prospective immune-checkpoint binders",
           "main_gap_or_next_search": "Cancer targets, rare disease, immunology, protein and peptide design, diagnostics, and later-stage replication need systematic expansion."
         },
         {
           "discipline": "Genomics and virology",
           "included_cases": 1,
-          "review_status": "seed audit partial",
+          "review_status": "seed audit partial; refreshed through 2026-08-23",
           "what_was_covered": "Metatranscriptomic RNA-virus discovery",
           "main_gap_or_next_search": "Gene regulation, microbiome, protein function, genome annotation, and synthetic biology remain under-covered."
         },
         {
           "discipline": "Ecology and animal behaviour",
           "included_cases": 2,
-          "review_status": "seed audit partial; refreshed through 2026-08-12",
+          "review_status": "seed audit partial; refreshed through 2026-08-23",
           "what_was_covered": "Sperm-whale communication structure and field-observed bomb-fishing patterns",
           "main_gap_or_next_search": "Biodiversity surveys, conservation, species discovery, migration, and ecosystem mechanisms need dedicated review."
         },
         {
           "discipline": "Neuroscience",
           "included_cases": 4,
-          "review_status": "seed audit partial; refreshed through 2026-08-12",
+          "review_status": "seed audit partial; refreshed through 2026-08-23",
           "what_was_covered": "Connectomics, circuit wiring rules, and two human molecular-psychiatry signatures",
           "main_gap_or_next_search": "Human, vertebrate, molecular, cognitive, and clinical neuroscience remain under-covered."
         },
         {
           "discipline": "Physics",
           "included_cases": 0,
-          "review_status": "no strict empirical case included",
-          "what_was_covered": "Quantum-design and theory examples were screened but did not meet the empirical rule",
+          "review_status": "no strict empirical case included; refreshed through 2026-08-23",
+          "what_was_covered": "Quantum-design, theory, and recent computational materials examples were screened but did not meet the empirical rule",
           "main_gap_or_next_search": "Search experimental particle, condensed-matter, plasma, fusion, optics, and quantum laboratories for AI-originated and physically validated novelty."
         },
         {
           "discipline": "Botany and agricultural science",
           "included_cases": 0,
-          "review_status": "not yet systematically audited",
-          "what_was_covered": "No claim was counted from the initial broad sweep",
+          "review_status": "not yet systematically audited; refreshed through 2026-08-23",
+          "what_was_covered": "No claim was counted from the current broad sweep",
           "main_gap_or_next_search": "Review plant genomics, crop breeding, phenotyping, soil science, and automated greenhouse laboratories."
         },
         {
           "discipline": "Other social and behavioural sciences",
-          "included_cases": 0,
-          "review_status": "outside initial natural-science emphasis",
-          "what_was_covered": "Archaeology was included because it produced field-verified physical discoveries",
-          "main_gap_or_next_search": "Define whether the future registry should include economics, psychology, linguistics, and computational social science."
+          "included_cases": 1,
+          "review_status": "seed audit partial; opened 2026-08-23",
+          "what_was_covered": "Cultural evolution, decision making, machine-strategy discovery, and multigenerational transmission",
+          "main_gap_or_next_search": "Psychology, economics, linguistics, education, political science, and wider computational social science need dedicated protocols and reviews."
         }
       ]
     }
@@ -1567,13 +1697,13 @@
       "query": {
         "engine": "sqlite",
         "language": "sql",
-        "id": "discovery-summary-2026-08-12",
-        "sql": "SELECT COUNT(*) AS reviewed_cases, COUNT(DISTINCT discipline) AS discipline_groups, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, '2026-08-12' AS cut_off_date FROM discoveries;",
+        "id": "discovery-summary-2026-08-23",
+        "sql": "SELECT COUNT(*) AS reviewed_cases, COUNT(DISTINCT discipline) AS discipline_groups, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, '2026-08-23' AS cut_off_date FROM discoveries;",
         "description": "Reconciles the included row count, represented disciplines, and validation tiers.",
-        "executed_at": "2026-08-12T20:00:54+05:00",
+        "executed_at": "2026-08-23T04:06:20+05:00",
         "filters": [
           "Input table discoveries is imported from discoveries.csv with its header row",
-          "Cut-off date: 2026-08-12",
+          "Cut-off date: 2026-08-23",
           "One row per reviewed study-level case"
         ],
         "metric_definitions": [
@@ -1594,13 +1724,13 @@
       "query": {
         "engine": "sqlite",
         "language": "sql",
-        "id": "discipline-coverage-2026-08-12",
+        "id": "discipline-coverage-2026-08-23",
         "sql": "SELECT discipline, COUNT(*) AS included_cases, SUM(CASE WHEN validation_tier = 'A' THEN 1 ELSE 0 END) AS tier_a_cases, SUM(CASE WHEN validation_tier = 'B' THEN 1 ELSE 0 END) AS tier_b_cases, MIN(CAST(publication_year AS INTEGER)) AS earliest_year, MAX(CAST(publication_year AS INTEGER)) AS latest_year, ROUND(1.0 * COUNT(*) / (SELECT COUNT(*) FROM discoveries), 3) AS catalog_share_pct FROM discoveries GROUP BY discipline ORDER BY included_cases DESC, discipline ASC;",
         "description": "Aggregates reviewed cases by broad discipline while retaining tier, year-range, and catalog-share context.",
-        "executed_at": "2026-08-12T20:00:54+05:00",
+        "executed_at": "2026-08-23T04:06:20+05:00",
         "filters": [
           "Input table discoveries is imported from discoveries.csv with its header row",
-          "Cut-off date: 2026-08-12",
+          "Cut-off date: 2026-08-23",
           "Unweighted count of study-level cases"
         ],
         "metric_definitions": [
@@ -1619,12 +1749,12 @@
       "query": {
         "engine": "sqlite",
         "language": "sql",
-        "id": "discovery-detail-2026-08-12",
+        "id": "discovery-detail-2026-08-23",
         "sql": "SELECT id, CAST(publication_year AS INTEGER) AS publication_year, discipline, field, title, discovery_class, ai_role, human_role, evidence_stage, validation_tier, novelty_scope, reported_result, primary_source_url, supporting_source_url, caveat FROM discoveries ORDER BY publication_year DESC, id ASC;",
         "description": "Study-level cases meeting the five-part inclusion rule, with primary links and explicit evidence boundaries.",
-        "executed_at": "2026-08-12T20:00:54+05:00",
+        "executed_at": "2026-08-23T04:06:20+05:00",
         "filters": [
-          "Cut-off date: 2026-08-12",
+          "Cut-off date: 2026-08-23",
           "One row per reviewed study-level case, not per discovered object",
           "Requires a material AI role, a specific scientific novelty claim, and inspectable primary or authoritative evidence",
           "Predictions without corroboration, rediscoveries, validation-only cases, and capability demonstrations are excluded from the strict ledger"
@@ -1646,12 +1776,12 @@
       "query": {
         "engine": "sqlite",
         "language": "sql",
-        "id": "exclusion-detail-2026-08-12",
+        "id": "exclusion-detail-2026-08-23",
         "sql": "SELECT id, year, area, claim_or_system, classification, why_not_counted_as_a_strict_discovery, source_url, revisit_condition FROM exclusions ORDER BY year DESC, id ASC;",
         "description": "Influential claims kept outside the strict discovery count because they are validation-only, predictive, rediscovered, contested, or capability demonstrations.",
-        "executed_at": "2026-08-12T20:00:54+05:00",
+        "executed_at": "2026-08-23T04:06:20+05:00",
         "filters": [
-          "Reviewed through 2026-08-12",
+          "Reviewed through 2026-08-23",
           "Exclusion is methodological and may be revisited when evidence changes"
         ],
         "tables_used": [
@@ -1666,10 +1796,10 @@
       "query": {
         "engine": "sqlite",
         "language": "sql",
-        "id": "coverage-detail-2026-08-12",
+        "id": "coverage-detail-2026-08-23",
         "sql": "SELECT discipline, CAST(included_cases AS INTEGER) AS included_cases, review_status, what_was_covered, main_gap_or_next_search FROM coverage ORDER BY included_cases DESC, discipline ASC;",
         "description": "Coverage status and known gaps for this first cross-science sweep.",
-        "executed_at": "2026-08-12T20:00:54+05:00",
+        "executed_at": "2026-08-23T04:06:20+05:00",
         "filters": [
           "Included-case counts reconcile to discoveries.csv",
           "Zero means no strict case was added in this sweep, not proof that none exists"
@@ -1687,7 +1817,7 @@
         "engine": "document",
         "language": "markdown",
         "description": "Definitions, inclusion rule, validation tiers, source procedure, limitations, and requirements for a living registry.",
-        "executed_at": "2026-08-12T20:00:54+05:00",
+        "executed_at": "2026-08-23T04:06:20+05:00",
         "tables_used": [
           "METHODOLOGY.md"
         ]

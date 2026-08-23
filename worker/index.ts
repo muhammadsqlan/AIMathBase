@@ -48,7 +48,7 @@ interface ScienceArtifact {
 
 const LEGACY_HOST = "aimathbase.sqlan.workers.dev";
 const SCIENCE_ORIGIN = "https://scienceboard.sqlan.workers.dev";
-const SCIENCE_UPDATED_AT = "2026-08-12";
+const SCIENCE_UPDATED_AT = "2026-08-23";
 const SCIENCE_SCOPE_NOTE = "Reviewed seed census, not a systematic review or a claim of completeness.";
 
 const BOARD_DISCIPLINES: Record<string, string> = {
@@ -60,6 +60,7 @@ const BOARD_DISCIPLINES: Record<string, string> = {
   neuroscience: "Neuroscience",
   "genomics-virology": "Genomics and virology",
   "ecology-animal-behaviour": "Ecology and animal behaviour",
+  "social-behavioural": "Other social and behavioural sciences",
 };
 
 const JSON_HEADERS = {
@@ -217,15 +218,15 @@ export async function handleApi(request: Request, env: Env, url: URL): Promise<R
       total: count?.count ?? 0,
       latestEventDate: count?.latest ?? null,
       domains: domains.results,
-      methodologyVersion: "1.3",
+      methodologyVersion: "1.5",
     });
   }
 
   if (url.pathname === "/api/records" || url.pathname === "/api/export.json") {
     const records = await loadRecords(env.DB);
-    const payload: RegistryResponse = { records, total: records.length, updatedAt: "2026-08-12" };
+    const payload: RegistryResponse = { records, total: records.length, updatedAt: "2026-08-23" };
     const disposition: Record<string, string> = url.pathname.endsWith("export.json")
-      ? { "content-disposition": 'attachment; filename="aimathbase-export-2026-08-12.json"' }
+      ? { "content-disposition": 'attachment; filename="aimathbase-export-2026-08-23.json"' }
       : {};
     return json(payload, 200, disposition);
   }

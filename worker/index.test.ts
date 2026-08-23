@@ -47,7 +47,7 @@ describe("science export API", () => {
     const payload = await response.json() as { total: number };
 
     expect(response.status).toBe(200);
-    expect(payload.total).toBe(34);
+    expect(payload.total).toBe(37);
     expect(response.headers.get("content-disposition")).toContain("science-board-all-");
   });
 });

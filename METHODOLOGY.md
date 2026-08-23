@@ -1,6 +1,6 @@
 # Math Board methodology
 
-Version 1.3 — August 12, 2026
+Version 1.5 — August 23, 2026
 
 ## Inclusion rule
 
@@ -61,6 +61,6 @@ Global and board-local leaderboards rank explicitly attributed labs, organizatio
 
 ## Coverage limits
 
-This is an expanding curated registry, not an exhaustive census. The initial research sweep prioritizes public English-language claims with accessible evidence and includes foundational pre-2025 work plus a larger 2025–2026 sample. The current dated refresh screened public evidence available through August 12, 2026. Missing records should be submitted through GitHub. Priority judgments remain provisional when the source itself has not completed a literature review.
+This is an expanding curated registry, not an exhaustive census. The initial research sweep prioritizes public English-language claims with accessible evidence and includes foundational pre-2025 work plus a larger 2025–2026 sample. The current dated refresh screened public evidence available through August 23, 2026. Missing records should be submitted through GitHub. Priority judgments remain provisional when the source itself has not completed a literature review.
 
 The community-maintained [Erdős Problems AI ledger](https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems) was used to cross-check tracked problem statuses. The independent [AI Math Index](https://aimath.robertj1.com/) was used as a discovery lead only; summaries in Math Board were checked against direct artifacts rather than copied from that index.
